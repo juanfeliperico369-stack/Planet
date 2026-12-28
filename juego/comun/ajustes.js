@@ -11,7 +11,7 @@ function hojaAjustes(){
     elige('idioma',Object.entries(LENGUAS),()=>{const v=[...document.querySelectorAll('.velo')].pop();v&&v.cerrar&&v.cerrar();alCambiarIdioma()}),
     sec('s_sonido',true,barra('musica',0,1,.05),barra('sonido',0,1,.05)),
     sec('s_ver',true,barra('texto',.85,1.6,.05),si('contraste'),elige('paleta',[[0,T('p_0')],[1,T('p_1')],[2,T('p_2')]]),si('calma','ay_calma'),elige('calidad',[['auto','Auto'],['alta',T('alta')],['baja',T('baja')]])),
-    sec('s_jugar',true,barra('velocidad',.5,1.2,.05),si('autoFuego','ay_fuego'),si('autoMira','ay_mira'),si('escudo','ay_escudo'),si('vibra')),
+    sec('s_jugar',true,barra('velocidad',.5,1.2,.05),JUEGO.id==='planetsatwar'&&si('autoFuego','ay_fuego'),si('autoMira','ay_mira'),si('escudo','ay_escudo'),si('vibra')),
     sec('s_tactil',false,barra('botones',.8,1.6,.05),si('zurdo')),
     sec('s_teclas',false,h('p',{class:'suave'},T('ay_mando')),lista));
 }

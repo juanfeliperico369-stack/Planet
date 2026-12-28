@@ -34,3 +34,4 @@ addEventListener('keyup',e=>{Control.tec[e.code]=false});addEventListener('blur'
 addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!Control.tactil){Control.tactil=true}document.body.classList.toggle('dedos',Control.tactil)},true);
 addEventListener('contextmenu',e=>{if(e.target.closest('canvas,.tactil'))e.preventDefault()});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&enJuego()&&!Reloj.escena.enRed)Reloj.escena.pausar(true)});
+window.alAtras=()=>!!atras();
