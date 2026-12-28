@@ -4,7 +4,7 @@ Ninguna detiene el trabajo. Al lado está lo que se decidió mientras tanto.
 
 | # | Pregunta | Mientras tanto |
 |---|---|---|
-| 1 | ¿Unimos la rama a `main` para que salga la página? | Está en la rama; no se ha unido |
+| 1 | ¿Unimos la rama a `main` para que salga la página? | **Contestada el 28‑dic: sí** |
 | 2 | ¿Qué enlace de donación usamos? | El botón no aparece hasta que el campo `dona` tenga uno |
 | 3 | ¿Ya hay cuenta de Google Play? ¿Personal o de empresa? | La personal pide la prueba con 12 personas; la de empresa, no |
 | 4 | ¿Quieres anuncios desde el primer día? | La app sale sin red de anuncios: muestra una tarjeta del juego hermano |

@@ -32,7 +32,7 @@
 | Todo el proyecto en un solo HTML | Completado: `npm run documentos` |
 | Prompt maestro de auditoría | Completado |
 | Nueve lenguas | Completado; falta revisión nativa |
-| Página oficial | Completado; se publica al unir a `main` |
+| Página oficial | Completado; se publica desde `main` |
 | APK de Android | Completado: firmada. Sin probar en un teléfono real |
 | Descarga para Windows, macOS y Linux | Completado como ZIP que abre en el navegador del equipo. Un ejecutable propio, no completado |
 | iPhone | En proceso: se instala desde Safari. App Store, no completado (pide Mac y cuenta) |
@@ -43,8 +43,15 @@
 | Expansiones grandes | No completado: hay propuestas |
 
 ## Lo que sigue
-1. El autor juega y dice qué está bien y qué está mal.
-2. Probar la APK en un celular modesto. Revisar a mano los niveles 2, 20 y 62.
-3. Registrar la obra y consultar la marca.
-4. Unir a `main`, publicar la página y empezar la comunidad.
-5. Auditoría de otra IA y estabilización final.
+| Paso | Qué | Quién | Se cierra cuando |
+|---|---|---|---|
+| 1 | Unir a `main` y publicar la página | IA | La página abre y se puede jugar y descargar |
+| 2 | Jugar en un celular real y anotar qué está bien y qué está mal. Mirar los niveles 2, 20 y 62 | Autor | Hay una lista corta |
+| 3 | Corregir esa lista y medir en un celular modesto (fases 6 y 8) | IA | Versión 4.1 sin nada que impida jugar |
+| 4 | Registro en la DNDA y consulta de marca en la SIC | Autor | Hay radicado |
+| 5 | Treinta personas jugando y Discord | Autor, con los textos de la IA | Se sabe dónde se aburren |
+| 6 | Auditoría de otra IA y arreglo de lo que encuentre (fase 9) | Otra IA e IA | `docs/auditorias/PENDIENTES.md` sin graves |
+| 7 | Prueba cerrada en Google Play, con 12 personas durante 14 días | Autor | Google aprueba la producción |
+| 8 | Ejecutable de PC y página de Steam | IA y autor | La página está abierta dos meses antes de salir |
+| 9 | Estabilización total (fase 10) y lanzamiento | Los dos | Sale a la venta |
+| 10 | Expansión «La fila» | IA | Solo si la gente vuelve a jugar |

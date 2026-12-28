@@ -15,7 +15,7 @@ Copia esto:
 |---|---|
 | Juego: cien niveles, historia y modo sin fin | Completo |
 | Nueve lenguas | Escritas y completas. Falta revisión nativa |
-| Página oficial en español e inglés | Lista. Sale al unir a `main` |
+| Página oficial en español e inglés | Lista. Sale sola con cada cambio en `main` |
 | Android | APK y AAB firmadas. **Sin probar en un teléfono real** |
 | PC (ZIP para Windows, macOS y Linux) | Lista. **Sin probar en esos sistemas** |
 | iPhone y Steam | Sin empaquetar (`PUBLICAR.md`) |
