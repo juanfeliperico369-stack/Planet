@@ -49,10 +49,11 @@ class Suelo{
   rompe(i,j){this.g[j*G+i]=0;this.pinta1(i,j);this.lee();for(let n=0;n<8;n++)this.chispa(i+.5,j+.5,ERAS[this.era].c[3]);Son.golpe();if(azar()<.14+this.H.suerte)this.cosas.push({k:'vida',x:i+.5,y:j+.5})}
   /* ---- población ---- */
   tipo(){const d=this.dif,r=this.r,p=[[0,10],[1,d>2?7:2],[3,d>6?7:0],[2,d>12?4:0],[4,d>20?5:0],[7,d>32?3:0],[5,d>40?4:0],[6,d>52?2.4:0]];let s=p.reduce((a,b)=>a+b[1],0)*r();for(const[k,w]of p)if((s-=w)<0)return k;return 0}
-  crea(t,x,y,extra={}){const f=1+this.dif*.033,B=[[20,2.4,.36],[15,3.9,.34],[36,0,.42],[32,2.5,.38],[24,2,.36],[78,1.5,.46],[58,1.1,.45],[26,1.6,.34]][t];const e={t,x,y,v:B[0]*f,mv:B[0]*f,ve:B[1],r:B[2],a:0,ca:this.r.n(.6,2),es:0,g:0,dor:true,tel:0,...extra};e.mv=e.v;this.ene.push(e);return e}
+  crea(t,x,y,extra={}){const f=1+this.dif*.029,B=[[20,2.4,.36],[15,3.9,.34],[36,0,.42],[32,2.5,.38],[24,2,.36],[78,1.5,.46],[58,1.1,.45],[26,1.6,.34]][t];const e={t,x,y,v:B[0]*f,mv:B[0]*f,ve:B[1],r:B[2],a:0,ca:this.r.n(.6,2),es:0,g:0,dor:true,tel:0,...extra};e.mv=e.v;this.ene.push(e);return e}
   sitio(s,lejos=0){for(let i=0;i<60;i++){const x=this.r.n(s.x+1,s.x+s.w-1),y=this.r.n(s.y+1,s.y+s.h-1);if(!this.choca(x,y,.45)&&this.g[piso(y)*G+piso(x)]===0&&(!lejos||hyp(x-this.ini.x,y-this.ini.y)>lejos))return{x,y}}return{x:s.cx,y:s.cy}}
   poblar(){const r=this.r,d=this.dif,S2=this.sal.slice(1);if(this.k==='jefe'){const z=this.sal[2]||this.sal[1];this.boss=this.crea(6,z.cx,z.cy,{t:'j',v:(260+d*16)*(this.exp?.75:1),ve:1.5,r:.95,fase:0});for(let i=0;i<3+d/30;i++){const p=this.sitio(this.sal[1]);this.crea(this.tipo(),p.x,p.y)}}
-    else if(this.k!=='resistir')S2.forEach((s,i)=>{const n=min(7,2+piso(d/16)+r.e(0,1));for(let k=0;k<n;k++){const p=this.sitio(s,5);this.crea(this.tipo(),p.x,p.y)}if(i%2===1||S2.length<3){const p=this.sitio(s);this.cosas.push({k:'cofre',...p})}else if(r()<.6){const p=this.sitio(s);this.cosas.push({k:'vida',...p})}});
+    else if(this.k!=='resistir')S2.forEach((s,i)=>{const n=min(6,2+piso(d/22)+r.e(0,1));for(let k=0;k<n;k++){const p=this.sitio(s,5);this.crea(this.tipo(),p.x,p.y)}if(i%2===1||S2.length<3){const p=this.sitio(s);this.cosas.push({k:'cofre',...p})}else if(r()<.6){const p=this.sitio(s);this.cosas.push({k:'vida',...p})}});
+    if(this.k==='resistir')for(let i=0;i<2;i++)this.cosas.push({k:'cofre',...this.sitio(this.sal[0],4)});
     if(this.k==='fragmentos'||this.k==='rescate')for(let i=0;i<this.meta;i++){const p=this.sitio(S2[i%S2.length]);this.cosas.push({k:this.k==='rescate'?'gente':'frag',...p})}
     if(this.k==='limpiar')this.meta=this.ene.length}
   /* ---- acción ---- */
@@ -81,7 +82,7 @@ class Suelo{
     this.enemigos(D);this.vuelo(D);this.objetos(D);
     for(const p of this.part){p.x+=p.vx*D;p.y+=p.vy*D;p.v-=D}this.part=this.part.filter(p=>p.v>0);for(const n of this.nums){n.t-=D;n.y-=D}this.nums=this.nums.filter(n=>n.t>0);if(this.onda){this.onda.r+=22*D;if(this.onda.r>8)this.onda=null}
     this.meteMeta(D)}
-  enemigos(D){const j=this.j,dd=6+this.dif*.13;for(const e of this.ene){e.g-=D;if(e.fr>0)e.fr-=D;const dx=j.x-e.x,dy=j.y-e.y,d=hyp(dx,dy)||.01;e.cv=(e.cv||azar()*.3)-D;if(e.cv<=0){e.cv=.3;e.lo=d<12&&this.ve(e.x,e.y,j.x,j.y)}if(e.dor){if(e.lo&&d<8.5){e.dor=false;for(const o of this.ene)if(hyp(o.x-e.x,o.y-e.y)<5)o.dor=false}else continue}
+  enemigos(D){const j=this.j,dd=6+this.dif*.1;for(const e of this.ene){e.g-=D;if(e.fr>0)e.fr-=D;const dx=j.x-e.x,dy=j.y-e.y,d=hyp(dx,dy)||.01;e.cv=(e.cv||azar()*.3)-D;if(e.cv<=0){e.cv=.3;e.lo=d<12&&this.ve(e.x,e.y,j.x,j.y)}if(e.dor){if(e.lo&&d<8.5){e.dor=false;for(const o of this.ene)if(hyp(o.x-e.x,o.y-e.y)<5)o.dor=false}else continue}
       const len=e.fr>0?.55:1;let vx=0,vy=0;const sig=()=>{if(e.lo&&d<5){vx=dx/d;vy=dy/d;return}const X=piso(e.x),Y=piso(e.y);let b=this.f[Y*G+X],bx=0,by=0;for(const[a,c]of[[1,0],[-1,0],[0,1],[0,-1],[1,1],[1,-1],[-1,1],[-1,-1]]){const v=this.f[(Y+c)*G+X+a];if(v<b&&(!a||!c||(this.f[Y*G+X+a]<999&&this.f[(Y+c)*G+X]<999))){b=v;bx=X+a+.5-e.x;by=Y+c+.5-e.y}}const n=hyp(bx,by)||1;vx=bx/n;vy=by/n};
       const tira=(a,v,dm=dd)=>this.balas.push({x:e.x+cos(a)*.4,y:e.y+sin(a)*.4,vx:cos(a)*v,vy:sin(a)*v,d:dm,mio:false,v:3.2,r:.15,ya:[]}),an=Math.atan2(dy,dx);e.a=an;e.ca-=D*len;
       if(e.t==='j'){this.jefe(e,D,d,an,tira,sig);if(e.mov){sig();vx*=e.mov;vy*=e.mov}}
@@ -91,7 +92,7 @@ class Suelo{
       else if(e.t===3){if(d>6||!e.lo)sig();else{const s=sin(this.t*1.3+e.mv)>0?1:-1;vx=-dy/d*s;vy=dx/d*s}if(e.ca<=0&&e.lo){e.ca=azar.n(1.3,2);tira(an-.12,6);tira(an+.12,6)}}
       else if(e.t===4){if(e.tel>0){e.tel-=D;if(e.tel<=0){e.sal=.32;e.sa=an}}else if(e.sal>0){e.sal-=D;this.mueve(e,cos(e.sa)*12*D*len,sin(e.sa)*12*D*len,e.r);if(d<.85)this.dano(dd*1.2);continue}else{sig();if(e.ca<=0&&d<5&&e.lo){e.tel=.45;e.ca=2.3}}if(e.tel>0)vx=vy=0}
       else if(e.t===5){sig();if(d<1)this.dano(dd*1.3);if(e.ca<=0&&e.lo){e.ca=2.4;for(const s of[-.25,0,.25])tira(an+s,4.5)}}
-      else if(e.t===6){if(d<6&&e.lo){vx=-dx/d;vy=-dy/d}if(e.ca<=0&&this.ene.length<26){e.ca=4;this.crea(1,e.x+.1,e.y,{v:9*(1+this.dif*.03),dor:false,cria:1});if(this.k==='limpiar')this.meta++}}
+      else if(e.t===6){if(d<6&&e.lo){vx=-dx/d;vy=-dy/d}if(e.ca<=0&&(e.crias||0)<4&&this.ene.length<26){e.ca=4;e.crias=(e.crias||0)+1;this.crea(1,e.x+.1,e.y,{v:9*(1+this.dif*.03),dor:false,cria:1});if(this.k==='limpiar')this.meta++}}
       else if(e.t===7){if(e.tel>0){e.tel-=D;if(e.tel<=0)tira(e.sa,15,dd*1.7)}else if(e.ca<=0&&e.lo){e.tel=.85;e.sa=an;e.ca=2.8}else if(d<5&&e.lo){vx=-dx/d;vy=-dy/d}else if(!e.lo)sig();if(e.tel>.25)e.sa=an}
       if(vx||vy){for(const o of this.ene)if(o!==e){const ox=e.x-o.x,oy=e.y-o.y,q=ox*ox+oy*oy;if(q<.6&&q>0){vx+=ox*.8;vy+=oy*.8}}this.mueve(e,vx*e.ve*D*len,vy*e.ve*D*len,min(.42,e.r))}}
     this.ene=this.ene.filter(e=>e.v>0)}
@@ -105,7 +106,7 @@ class Suelo{
       if(b.ex&&b.v<=0&&b.boom){Son.estalla(.6);for(let i=0;i<12;i++)this.chispa(b.x,b.y,C.a,1.6);for(const e of this.ene)if(e.v>0&&!b.ya.includes(e)&&hyp(e.x-b.x,e.y-b.y)<b.ex)this.hiere(e,b.d*.7)}}this.balas=this.balas.filter(b=>b.v>0)}
   objetos(D){const j=this.j,im=this.mods.iman?3.5:1;for(const c of this.cosas){const d=hyp(c.x-j.x,c.y-j.y);if(c.k==='vida'&&j.v>=this.max)continue;if(d<im&&d>.5&&(c.k==='vida'||c.k==='frag')){c.x+=(j.x-c.x)*4*D;c.y+=(j.y-c.y)*4*D}if(d<.75){if(c.k==='sal'){this.acaba(true);continue}c.x0=1;Son.coge();if(c.k==='vida')this.cura(this.max*.2);else if(c.k==='frag')this.hecho++;else if(c.k==='gente'){this.hecho++;S.stats.rescates++}else if(c.k==='cofre')this.alCofre&&this.alCofre(this)}}this.cosas=this.cosas.filter(c=>!c.x0)}
   meteMeta(D){if(this.k==='limpiar')this.hecho=this.meta-this.ene.length;if(this.k==='jefe'&&this.boss.v<=0)return this.acaba(true);
-    if(this.k==='resistir'){this.hecho=min(this.meta,this.t);this._o=(this._o??1)-D;if(this._o<=0&&this.ene.length<8+this.dif/8){this._o=max(1.1,3.4-this.dif*.02);const s=this.sal[0];for(let i=0;i<1+this.dif/45;i++){const p=this.sitio(s,0);if(hyp(p.x-this.j.x,p.y-this.j.y)>4){this.crea(this.tipo(),p.x,p.y,{dor:false});for(let q=0;q<6;q++)this.chispa(p.x,p.y,C.r)}}if(azar()<.16)this.cosas.push({k:'vida',...this.sitio(s)})}if(this.t>=this.meta)this.acaba(true);return}
+    if(this.k==='resistir'){this.hecho=min(this.meta,this.t);this._o=(this._o??1)-D;if(this._o<=0&&this.ene.length<6+this.dif/14){this._o=max(1.7,3.4-this.dif*.017);const s=this.sal[0];for(let i=0;i<1+this.dif/80;i++){const p=this.sitio(s,0);if(hyp(p.x-this.j.x,p.y-this.j.y)>4){this.crea(this.tipo(),p.x,p.y,{dor:false});for(let q=0;q<6;q++)this.chispa(p.x,p.y,C.r)}}if(azar()<.24)this.cosas.push({k:'vida',...this.sitio(s)})}if(this.t>=this.meta)this.acaba(true);return}
     if(this.hecho>=this.meta&&!this.abierta&&this.k!=='jefe'){this.abierta=true;this.cosas.push({k:'sal',...this.sld});Son.bien();aviso(T('salidaAbierta'))}}
   rumbo(){const j=this.j;let l=this.abierta?this.cosas.filter(c=>c.k==='sal'):this.k==='fragmentos'?this.cosas.filter(c=>c.k==='frag'):this.k==='rescate'?this.cosas.filter(c=>c.k==='gente'):this.ene;let m=null,d=1e9;for(const o of l){const q=hyp(o.x-j.x,o.y-j.y);if(q<d){d=q;m=o}}return m&&d>3?m:null}
   /* ---- pintar ---- */
