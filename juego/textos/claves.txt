@@ -1,0 +1,16 @@
+nav: campana|planeta|galaxia|ciencia|hangar|expedicion|cronica|lema|nuevaPartida|record|hermanoTxt
+camp: era|masAlla|final|logrado|caida|caidaTxt|caidaAyuda|ayudaMe|pasar|subes|nuevo|cienciaReal|suceso|salidaAbierta|nucleo|elige|eligeTxt|piso|finExp
+civ: entregar|firmar|pasaCiclo|cicloN|ciclo|vacio|construir|mejorar|quitar|mercadoT|mercadoTxt|vender|noAlcanza|pob|moral|flota|defensa|eco|luzSol
+gal: irA|guerra|trato|paz|relacion|regalar|explorar|colonizar|despejar|comerciar|atacar|rompeTrato|tuyo|libre|sinExplorar|erebosTxt|conquista
+han: rango|atributos|at_vida|at_dano|at_vel|at_suerte|armasT|ranura|traje|nave|piel|registro|cienciaTxt|todoP|casco|velNave|finalFalta|seGana
+rec: r_cr|r_en|r_mi|r_al|r_ci
+mis: m_limpiar|m_caza|m_fragmentos|m_entrega|m_escolta|m_rescate|m_carrera|m_acuerdo|m_resistir|m_jefe|m_nodriza
+des: d_limpiar|d_caza|d_fragmentos|d_entrega|d_escolta|d_rescate|d_carrera|d_acuerdo|d_resistir|d_jefe|d_nodriza
+obj: o_limpiar|o_caza|o_fragmentos|o_escolta|o_rescate|o_carrera|o_resistir|o_jefe|o_nodriza|o_salida
+edi: b_solar|b_mina|b_huerto|b_lab|b_habitat|b_mercado|b_almacen|b_bosque|b_escudo|b_astillero
+edd: bd_solar|bd_mina|bd_huerto|bd_lab|bd_habitat|bd_mercado|bd_almacen|bd_bosque|bd_escudo|bd_astillero
+kla: k_hogar|k_mineral|k_ruinas|k_habitable|k_cinturon|k_helado|k_estelar|k_anomalia
+mod: mod_fuerza|mod_ritmo|mod_piel|mod_venda|mod_pies|mod_doble|mod_rebote|mod_frio|mod_iman|mod_escudo|mod_eco|mod_critico|mod_furia
+tec: tn_cult|tn_fusion|tn_suelo|tn_clima|tn_forja|tn_casco|tn_motor|tn_canon|tn_mapas|tn_lengua|tn_archivo|tn_mareas|tn_traje|tn_reflejo|tn_prisma|tn_eco
+ev: e_hambre|e_luz|e_crece|e_guerra|e_paz|e_ataque|e_defensa|e_decide|e_explora|e_colonia|e_tec
+fi: fin1t|fin2t|fin3t

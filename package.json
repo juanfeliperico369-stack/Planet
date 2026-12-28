@@ -1,0 +1,14 @@
+{
+  "name": "planets-at-war",
+  "version": "4.0.0",
+  "nombre": "Planets At War",
+  "private": true,
+  "type": "module",
+  "description": "Estrategia, rol y acción espacial en un solo HTML sin internet.",
+  "scripts": {
+    "construir": "node tools/construir.mjs",
+    "prueba": "node tools/prueba.mjs",
+    "humo": "node tools/humo.mjs",
+    "documentos": "node tools/ganancias.mjs && node tools/compendio.mjs"
+  }
+}
