@@ -1,0 +1,8 @@
+// Reglas propias de Planets At War, sin pantalla.
+import{readFileSync as lee}from'node:fs';import vm from'node:vm';
+export async function propias(ok,R){const f=n=>lee(R+`juego/${n}.js`,'utf8'),mem={};const ctx=vm.createContext({console,JUEGO:{id:'x',canal:'web'},TEXTOS:{claves:''},document:{querySelector(){},addEventListener(){},documentElement:{style:{setProperty(){}},classList:{toggle(){}}}},navigator:{language:'es'},matchMedia:()=>({matches:false}),localStorage:{getItem:k=>mem[k]??null,setItem:(k,v)=>mem[k]=v},window:{},Intl,btoa,atob,Date,performance});
+  vm.runInContext(f('comun/nucleo').replace('PALETAS[A.paleta]','PALETAS[0]')+f('src/datos')+f('src/estado')+`
+  globalThis.prueba=()=>{const r={};S=nueva();r.sis=S.sis.length;for(let i=0;i<400;i++)ciclo();r.finito=Object.values(S.res).every(Number.isFinite)&&Number.isFinite(S.pob);r.res={...S.res};r.pob=S.pob;r.cap=S.res.mi<=capa();
+    S=nueva();let c=0;for(let n=1;n<=100;n++){const m=mision(n);if(m.k==='entrega')r.tope=Math.max(r.tope||0,...Object.values(m.pide));premio(m);ciclo();c++}r.nivel=S.nivel;r.armas=S.armas.length;r.t=S.tiene.t.length===TRAJES.length&&S.tiene.n.length===NAVES.length&&S.tiene.p.length===PIELES.length;r.luces=S.luces;r.rango=S.rango;r.m140=mision(140).k;
+    const t=cifra(S);importar(t);r.imp=S.nivel===101;try{importar(cifra({v:4}));r.rech=false}catch(e){r.rech=true}return r}`,ctx);
+  const r=ctx.prueba();console.log(JSON.stringify(r));ok(r.sis===24,'sistemas');ok(r.finito,'números finitos');ok(r.cap,'tope de almacén');ok(r.nivel===101,'cien niveles');ok(r.armas===10,'todas las armas se ganan');ok(r.t,'todos los cosméticos se ganan jugando');ok(r.imp&&r.rech,'copia de la partida');ok(r.tope<=300,'las entregas caben sin almacén: '+r.tope)}

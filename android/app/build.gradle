@@ -1,0 +1,31 @@
+plugins { id 'com.android.application' }
+def pkg = new groovy.json.JsonSlurper().parse(file('../../package.json'))
+def partes = pkg.version.tokenize('.')*.toInteger()
+def llave = System.getenv('JUEGO_LLAVE')
+// El juego se copia desde dist/tienda: antes hay que correr «npm run construir».
+def copiar = tasks.register('copiarJuego', Copy) { from '../../dist/tienda'; into 'src/main/assets'; doFirst { if (!file('../../dist/tienda/index.html').exists()) throw new GradleException('Falta dist/tienda: corre npm run construir') } }
+android {
+    bundle { language { enableSplit = false } }
+    namespace 'com.onezero.planetas'
+    compileSdk 36
+    defaultConfig {
+        // Sin el nombre comercial: el nombre puede cambiar y las copias instaladas se siguen actualizando.
+        applicationId 'com.onezero.planetas'
+        minSdk 24
+        targetSdk 36
+        versionName pkg.version
+        resValue 'string', 'app', pkg.nombre
+        versionCode partes[0] * 10000 + partes[1] * 100 + partes[2]
+    }
+    signingConfigs {
+        // La llave jamás va en el repositorio: llega por variables de entorno (docs/LLAVES-Y-SECRETOS.md).
+        if (llave) oficial { storeFile file(llave); storePassword System.getenv('JUEGO_CLAVE'); keyAlias System.getenv('JUEGO_ALIAS'); keyPassword System.getenv('JUEGO_CLAVE') }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.prueba'; versionNameSuffix '-prueba' }
+        release { minifyEnabled true; shrinkResources true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'reglas.pro'; if (llave) signingConfig signingConfigs.oficial }
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    lint { checkReleaseBuilds false; checkOnly 'NewApi', 'InlinedApi', 'MissingPermission'; abortOnError true }
+}
+tasks.named('preBuild') { dependsOn copiar }

@@ -1,0 +1,5 @@
+ui: ok|seguir|volver|listo|cargar|borrar|copiar|copiado|cargada|noVale|menu|ajustes|partida|tienda|inicio|creditos|ayuda|pausa|reintentar|salir|controles|jugar|continuar|nivel|luces|comprar|donar|gracias|puesto|tienes|sello|yaHecha
+tx: copia|partidaTxt|borrarTxt|casaTit|casaTxt|creditosTxt|tiendaTxt|abreTodo|abreTodoWeb|abreTodoPago|selloTxt
+aj: s_sonido|s_ver|s_jugar|s_tactil|s_teclas|a_idioma|a_musica|a_sonido|a_texto|a_contraste|a_paleta|p_0|p_1|p_2|a_calma|ay_calma|a_calidad|alta|baja
+aj2: a_velocidad|a_autoFuego|ay_fuego|a_autoMira|ay_mira|a_escudo|ay_escudo|a_vibra|a_botones|a_zurdo|ay_mando
+te: t_arriba|t_abajo|t_izq|t_der|t_fuego|t_dash|t_cambio|t_bomba|t_vista|t_pausa

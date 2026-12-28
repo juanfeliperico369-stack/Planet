@@ -1,0 +1,14 @@
+dist/
+node_modules/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/src/main/assets/
+# Llaves: jamás en el repositorio
+*.jks
+*.keystore
+*.p12
+firma.properties
+llaves*
+.env*
