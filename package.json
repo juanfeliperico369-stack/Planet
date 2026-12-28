@@ -1,6 +1,6 @@
 {
   "name": "planets-at-war",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "nombre": "Planets At War",
   "private": true,
   "type": "module",
@@ -9,6 +9,8 @@
     "construir": "node tools/construir.mjs",
     "prueba": "node tools/prueba.mjs",
     "humo": "node tools/humo.mjs",
+    "dificultad": "node tools/dificultad.mjs",
+    "fluidez": "node tools/fluidez.mjs",
     "documentos": "node tools/ganancias.mjs && node tools/compendio.mjs"
   }
 }

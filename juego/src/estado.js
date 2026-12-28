@@ -52,7 +52,7 @@ function mision(n){const e=eraDe(n),i=(n-1)%10,[k,m]=PLAN[i],dif=n<=100?n:100+(n
   if(k==='acuerdo'){o.fac=[1,0,1,1,2,2,0,2,2,1][e]??n%3;o.rel=min(85,46+piso(dif/3))}return o}
 const xpDe=r=>60+r*34;
 function premio(m,lim2){const luces=14+piso(m.dif*.5),xp=45+m.dif*3,rec={cr:60+m.dif*4,mi:20+m.dif,ci:10+m.dif*.8};suma(rec);S.luces+=luces;S.xp+=xp;let sube=0;while(S.xp>=xpDe(S.rango)){S.xp-=xpDe(S.rango);S.rango++;S.puntos++;sube++}
-  const nuevos=[];if(m.n===S.nivel){S.nivel++;S.fallos=0;S.stats.hechas++;const L=S.nivel;if(m.i===9&&m.n<=100){const a=ERAS[m.e].arma;if(a!=null&&!S.armas.includes(a)){S.armas.push(a);nuevos.push(['arma',a])}const s=S.sis[min(7,m.e+1)];if(s)s.vis=true;if(m.e<7&&S.sis[m.e]&&S.sis[m.e].dueno===-1){S.sis[m.e].dueno=0;nuevos.push(['mundo',S.sis[m.e].n])}}
+  const nuevos=[];if(m.n===S.nivel){S.nivel++;S.fallos=0;S.stats.hechas++;const L=S.nivel;if(m.i===9&&m.n<=100){const a=ERAS[m.e].arma;if(a!=null&&!S.armas.includes(a)){S.armas.push(a);/* Se estrena sola: la nueva en la primera ranura y la anterior en la segunda */S.arma=[a,S.arma[0]];nuevos.push(['arma',a])}const s=S.sis[min(7,m.e+1)];if(s)s.vis=true;if(m.e<7&&S.sis[m.e]&&S.sis[m.e].dueno===-1){S.sis[m.e].dueno=0;nuevos.push(['mundo',S.sis[m.e].n])}}
     TRAJES.forEach((t,i)=>{if(t[1]&&t[1]<=L-1&&!S.tiene.t.includes(i)){S.tiene.t.push(i);nuevos.push(['t',i])}});NAVES.forEach((t,i)=>{if(t[1]&&t[1]<=L-1&&!S.tiene.n.includes(i)){S.tiene.n.push(i);nuevos.push(['n',i])}});PIELES.forEach((t,i)=>{if(t[1]&&t[1]<=L-1&&!S.tiene.p.includes(i)){S.tiene.p.push(i);nuevos.push(['p',i])}})}
   return{luces,xp,rec,sube,nuevos}}
 function abrirTodo(){S.todo=true;S.armas=ARMAS.map((_,i)=>i);S.tiene={t:TRAJES.map((_,i)=>i),n:NAVES.map((_,i)=>i),p:PIELES.map((_,i)=>i)};guardar()}
