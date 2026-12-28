@@ -1,0 +1,50 @@
+# Planets At War · plan vivo
+*Al día: 28 de diciembre de 2026. Una línea por pedido, con su estado. El plan cambia: se vuelve atrás cuando haga falta.*
+
+## Las diez fases
+| # | Fase | Estado | Qué dejó |
+|---|---|---|---|
+| 1 | Investigación | Completado | `INVESTIGACION.md`, `REPORTE-DE-ACTUALIDAD.md` |
+| 2 | Plan | Completado | Este documento, `PROPUESTAS.md`, `BIBLIA.md` |
+| 3 | Desarrollo principal | Completado | El juego entero |
+| 4 | Accesibilidad | Completado | Un dedo, teclado, mando, paletas de visión, texto y botones grandes, velocidad, movimiento reducido |
+| 5 | Segundo desarrollo: estabilizar | Completado | Guardado, importación con validación, calidad que se acomoda al equipo |
+| 6 | Errores | Completado | Pruebas propias en orden y recorrido sin errores |
+| 7 | Tercer desarrollo: detalles | Completado | Novela gráfica, ciencia real por era, sucesos y tres finales |
+| 8 | Optimización | En proceso | Liviano y fluido en simulación. Falta medir en un celular modesto real |
+| 9 | Reimaginar | En proceso | Las ideas están en `PROPUESTAS.md`. Se eligen después de ver jugar a la gente |
+| 10 | Estabilización total | No completado | Necesita la auditoría externa (`PROMPT-AUDITORIA.md`) y pruebas en teléfonos |
+
+## Los pedidos del autor
+| Pedido | Estado |
+|---|---|
+| Convertir la V3 en un juego completo, hermano de Duo Blaster | Completado |
+| Vistas panorámica, cenital, primera y tercera persona | Completado: planeta panorámico, incursión cenital o en primera persona, nave en tercera |
+| 2D, vectorial, 3D, texto y pixel juntos | Completado |
+| Gestión, economía, estrategia, rol, bases, exploración y misterio | Completado |
+| Roguelite y contenido que no se acaba | Completado: Expedición y niveles después del cien |
+| Mundo abierto | En proceso: la galaxia se explora con libertad por mapa. No es un mundo continuo que se camine de punta a punta |
+| Cooperativo | En proceso: el juego de a dos vive en Duo Blaster |
+| Historia de novela gráfica con causa para cada cosa | Completado |
+| Todo se gana jugando | Completado |
+| Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |
+| Documentos: negocio, comunidad, ganancias, llaves, biblia, patentes, derechos, investigación, relevo, actualidad, preguntas, archivo privado, arte | Completado |
+| Todo el proyecto en un solo HTML | Completado: `npm run documentos` |
+| Prompt maestro de auditoría | Completado |
+| Nueve lenguas | Completado; falta revisión nativa |
+| Página oficial | Completado; se publica al unir a `main` |
+| APK de Android | Completado: firmada. Sin probar en un teléfono real |
+| Descarga para Windows, macOS y Linux | Completado como ZIP que abre en el navegador del equipo. Un ejecutable propio, no completado |
+| iPhone | En proceso: se instala desde Safari. App Store, no completado (pide Mac y cuenta) |
+| Steam, Epic, Microsoft, Amazon y GOG | No completado: la versión de pago está lista; faltan el ejecutable y las cuentas |
+| Un anuncio por nivel y desbloqueo de US$ 5 | En proceso: el juego ya los llama; faltan las cuentas del autor |
+| Donación | En proceso: falta el enlace |
+| Compartir la skill con los otros repositorios | Completado en `motorcity` y `Todo` |
+| Expansiones grandes | No completado: hay propuestas |
+
+## Lo que sigue
+1. El autor juega y dice qué está bien y qué está mal.
+2. Probar la APK en un celular modesto. Revisar a mano los niveles 2, 20 y 62.
+3. Registrar la obra y consultar la marca.
+4. Unir a `main`, publicar la página y empezar la comunidad.
+5. Auditoría de otra IA y estabilización final.

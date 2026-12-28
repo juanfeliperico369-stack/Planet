@@ -1,0 +1,6 @@
+{"precioDesbloqueo":5,"comisionMovil":0.15,"comisionPC":0.30,"impuestos":0.12,"devoluciones":0.10,"descuentoMedio":0.70,"precioPC":9.99,"donacionMedia":4,"caida":0.88,"caidaPC":0.80,"piso":0.12,"mesPC":7,"costoInicial":45,"costoPC":120,"costoMes":12,
+"lectura":"El plan de 2024 calculaba US$ 126.000 netos al año con 50.000 descargas y US$ 1 por jugador activo al mes. Con un anuncio por nivel y un solo pago, esa cifra **no es realista**: 50.000 descargas dejan unos pocos miles de dólares. Para acercarse a ella harían falta más de un millón de descargas o un éxito en PC.",
+"escenarios":{
+"Prudente":{"descargasMes1":600,"nivelesPorPersona":5,"anunciosServidos":0.55,"ecpm":1.5,"compraDesbloqueo":0.004,"visitasWebMes1":800,"donan":0.001,"ventasPCMes1":40},
+"Medio":{"descargasMes1":5000,"nivelesPorPersona":8,"anunciosServidos":0.65,"ecpm":2.5,"compraDesbloqueo":0.008,"visitasWebMes1":5000,"donan":0.002,"ventasPCMes1":350},
+"Bueno":{"descargasMes1":40000,"nivelesPorPersona":12,"anunciosServidos":0.75,"ecpm":4,"compraDesbloqueo":0.015,"visitasWebMes1":30000,"donan":0.003,"ventasPCMes1":2500}}}

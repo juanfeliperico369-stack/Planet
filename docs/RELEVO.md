@@ -1,0 +1,56 @@
+# Planets At War · relevo
+*Al día: 28 de diciembre de 2026 · versión 4.0.0*
+
+## 0. Prompt para la IA que sigue
+Copia esto:
+
+> Continúas **Planets At War**, de Juan Felipe Rico Vieira (Infinite Tree / OneZero), en `juanfeliperico369-stack/Planet`. Lee `docs/RELEVO.md`, `docs/PLAN-VIVO.md` y la skill `planets-at-war-desarrollo`. Su juego hermano es Duo Blaster (`juanfeliperico369-stack/Duo`) y comparten `juego/comun/`.
+> El autor quiere tres cosas siempre: (1) versiones completas, nunca demos; (2) diseño original: se investiga, no se copia, y no entra material ajeno; (3) que sea divertido, atractivo, intuitivo y profundo.
+> Trabaja con poco chat y casi sin capturas. Comprueba con `npm run construir && npm run prueba`; las pruebas largas, solo cuando él las pida. Anota cada pedido con su estado en el plan vivo.
+> Nadie sube directo a `main`, nunca `push --force`, nunca llaves ni datos personales. No finjas anuncios, ventas ni pruebas que no se hicieron.
+> Empieza por: `docs/PREGUNTAS-PENDIENTES.md` y la primera tarea sin terminar de `docs/PLAN-VIVO.md`.
+
+## 1. Estado
+| Parte | Estado |
+|---|---|
+| Juego: cien niveles, historia y modo sin fin | Completo |
+| Nueve lenguas | Escritas y completas. Falta revisión nativa |
+| Página oficial en español e inglés | Lista. Sale al unir a `main` |
+| Android | APK y AAB firmadas. **Sin probar en un teléfono real** |
+| PC (ZIP para Windows, macOS y Linux) | Lista. **Sin probar en esos sistemas** |
+| iPhone y Steam | Sin empaquetar (`PUBLICAR.md`) |
+| Anuncios y compras | El puente existe. Faltan las cuentas del autor |
+
+## 2. Lo comprobado
+- `npm run prueba`: todo en orden en nueve lenguas, economía y cien niveles.
+- `npm run humo`: sin errores en celular y PC simulados. El piloto automático superó los niveles 1, 3, 5, 6, 7, 9, 10 y 45. En el 2, el 20 y el 62 no terminó a tiempo; no hubo error, pero conviene que una persona los juegue.
+- **No comprobado:** teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
+
+## 3. Comandos
+| Comando | Qué hace | Tarda |
+|---|---|---|
+| `npm run construir` | Arma `dist/` | 1 s |
+| `npm run prueba` | Textos, guardado, equilibrio y niveles | Unos segundos |
+| `npm run humo` | Abre el juego en Chromium y recorre las pantallas | Menos de 1 min |
+| `npm run documentos` | Ganancias y todo el proyecto en `dist/todo-el-proyecto.html` | 1 s |
+| `node tools/iconos.mjs` | Iconos y láminas de la página | 20 s |
+
+## 4. El mapa
+| Ruta | Qué hay |
+|---|---|
+| `juego/comun/` | Núcleo, audio, control, ajustes y estilo. **Es igual en los dos juegos**: si cambia aquí, se copia allá |
+| `juego/src/datos.js` | Eras, misiones, armas, ciencia, edificios y cosméticos |
+| `juego/src/estado.js` | Partida, economía, potencias y premios |
+| `juego/src/suelo.js` | Incursiones a pie, desde arriba y en primera persona |
+| `juego/src/vuelo.js` | Misiones en nave |
+| `juego/src/pixel.js`, `dibujo.js` | Sprites en pixel, viñetas y planetas |
+| `juego/src/pantallas.js` | Menús, planeta, galaxia, ciencia, hangar y crónica |
+| `juego/textos/` | `claves.txt` y un archivo por lengua, alineados por posición |
+| `web/` | La página, el arte y la APK |
+| `android/` | La app |
+
+## 5. Cuidados
+- La partida vive en `planetsatwar.v4`. No cambies la llave ni borres campos: se agregan con valor por defecto.
+- Una línea de texto nueva va en `claves.txt` y en las nueve lenguas; la prueba falla si falta una.
+- La política de contenido bloquea toda conexión. Es a propósito.
+- Lo que entra de afuera (partidas importadas) se valida antes de usarse.
