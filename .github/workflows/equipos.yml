@@ -3,7 +3,7 @@ name: Equipos
 on:
   workflow_dispatch:
   push:
-    paths: ['pc/**', 'tools/pc*.mjs', 'tools/luz-tiempo.mjs', '.github/workflows/equipos.yml', 'juego/comun/luz.js']
+    paths: ['pc/**', 'tools/pc*.mjs', 'tools/luz-tiempo.mjs', '.github/workflows/equipos.yml', 'juego/comun/luz.js', 'juego/src/luz3d.js']
 permissions:
   contents: read
 concurrency:
