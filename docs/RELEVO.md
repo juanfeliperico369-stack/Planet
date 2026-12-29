@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 29 de diciembre de 2026 · versión 5.1.0*
+*Al día: 29 de diciembre de 2026 · versión 5.2.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -8,6 +8,7 @@ Copia esto:
 
 > Continúas **Planets At War**, de Juan Felipe Rico Vieira (Infinite Tree / OneZero), en `juanfeliperico369-stack/Planet`. Lee `docs/RELEVO.md`, `docs/PLAN-VIVO.md` y la skill `planets-at-war-desarrollo`. Su juego hermano es Duo Blaster (`juanfeliperico369-stack/Duo`) y comparten `juego/comun/`.
 > El autor quiere tres cosas siempre: (1) versiones completas, nunca demos; (2) diseño original: se investiga, no se copia, y no entra material ajeno; (3) que sea divertido, atractivo, intuitivo y profundo.
+> La historia es madura y seria, no para niños. Antes de tocar un eco de otro juego, lee `docs/PUENTE.md`: cada historia se entiende sola.
 > Trabaja con poco chat y casi sin capturas. Comprueba con `npm run construir && npm run prueba`; las pruebas largas, solo cuando él las pida. Anota cada pedido con su estado en el plan vivo.
 > Nadie sube directo a `main`, nunca `push --force`, nunca llaves ni datos personales. No finjas anuncios, ventas ni pruebas que no se hicieron.
 > Empieza por: `docs/PREGUNTAS-PENDIENTES.md` y la primera tarea sin terminar de `docs/PLAN-VIVO.md`.

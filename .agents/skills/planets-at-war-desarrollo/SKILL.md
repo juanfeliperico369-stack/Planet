@@ -24,6 +24,7 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Naves, torretas y cabina por dentro en 3D | `juego/src/naves.js` |
 | Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
 | **Caras: la ilustración manda.** Rasgos, piel, ánimos (`ANIMO`) y su paso al 3D (`Caras`) | `juego/src/ilustra.js` |
+| **El puente con las otras historias** (`docs/PUENTE.md`): seis objetos; nunca nombran otro juego ni hacen falta | `juego/src/piezas.js`, textos `pz…` |
 | Sprites de píxel sacados de la ilustración | `juego/src/sprites.js` |
 | Personajes: medidas, trajes, pelo y armas | `juego/src/figuras.js` |
 | Personajes: marcha, gestos, ánimo y caras (`Cuerpos.emo(u,'feliz',2)`) | `juego/src/vida.js` |

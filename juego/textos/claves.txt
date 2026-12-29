@@ -26,3 +26,4 @@ gr: grieta|grietaTxt|grietaCorto|expCorto|tuHabil|compania|puesto|puestoTxt|gCur
 gh: g_doble|g_reves|g_lento|g_torre|gd_doble|gd_reves|gd_lento|gd_torre|p_tuerca|p_musgo|p_chispa|pd_tuerca|pd_musgo|pd_chispa
 ob: o_anclas|d_anclas|o_grieta|d_grieta
 th: t_hab2|t_hab3|t_hab4
+pz: pzT|pzTxt|pzFalta|pzNueva
