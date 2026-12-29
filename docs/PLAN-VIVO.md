@@ -26,7 +26,7 @@
 | Mundo abierto | En proceso: la galaxia se explora con libertad por mapa. No es un mundo continuo que se camine de punta a punta |
 | Cooperativo | En proceso: el juego de a dos vive en Duo Blaster |
 | Personaje modelado en 3D y no como un plano (29‑dic) | Completado: personaje, manos, gente, máquinas, guardianes, objetos y hangar |
-| Seguir mejorando y ampliando los dos juegos (29‑dic) | En proceso: Planets At War 4.2.0 hecha; sigue Duo Blaster 1.2.0 |
+| Seguir mejorando y ampliando los dos juegos (29‑dic) | Completado: Planets At War 4.3.0 y Duo Blaster 1.2.0 |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |
@@ -81,3 +81,6 @@ Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Est
 | 8 | Ejecutable de PC (**completado el 29‑dic**) y página de Steam | IA y autor | La página está abierta dos meses antes de salir |
 | 9 | Estabilización total (fase 10) y lanzamiento | Los dos | Sale a la venta |
 | 10 | Expansión «La fila» | IA | Solo si la gente vuelve a jugar |
+
+## Naves en 3D (29‑dic)
+Pedido: «modela en 3d el personaje no así como un plano» y «sigue». Estado: **Completado** en la 4.2.0 (personaje, gente, máquinas y objetos) y la 4.3.0 (naves, nodriza y cabina). Duo Blaster 1.2.0 también quedó publicado. **Pendiente:** fluidez en un celular real.
