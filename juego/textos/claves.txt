@@ -10,7 +10,12 @@ obj: o_limpiar|o_caza|o_fragmentos|o_escolta|o_rescate|o_carrera|o_resistir|o_je
 edi: b_solar|b_mina|b_huerto|b_lab|b_habitat|b_mercado|b_almacen|b_bosque|b_escudo|b_astillero
 edd: bd_solar|bd_mina|bd_huerto|bd_lab|bd_habitat|bd_mercado|bd_almacen|bd_bosque|bd_escudo|bd_astillero
 kla: k_hogar|k_mineral|k_ruinas|k_habitable|k_cinturon|k_helado|k_estelar|k_anomalia
-mod: mod_fuerza|mod_ritmo|mod_piel|mod_venda|mod_pies|mod_doble|mod_rebote|mod_frio|mod_iman|mod_escudo|mod_eco|mod_critico|mod_furia
+mod: mod_fuerza|mod_ritmo|mod_piel|mod_venda|mod_pies|mod_doble|mod_rebote|mod_frio|mod_iman|mod_escudo|mod_eco|mod_critico|mod_furia|mod_cadena|mod_satelite|mod_recarga|mod_espinas|mod_aliento
 tec: tn_cult|tn_fusion|tn_suelo|tn_clima|tn_forja|tn_casco|tn_motor|tn_canon|tn_mapas|tn_lengua|tn_archivo|tn_mareas|tn_traje|tn_reflejo|tn_prisma|tn_eco
 ev: e_hambre|e_luz|e_crece|e_guerra|e_paz|e_ataque|e_defensa|e_decide|e_explora|e_colonia|e_tec
 fi: fin1t|fin2t|fin3t
+exp: expTxt|expLibre|libreTxt|empezar|pierdeExp|retoHoy|retoTxt|codigo|codigoTxt|misRetos|puntos|dejar|dejarTxt|eligeRuta|guardianTxt|elite|mejor|mismoTxt
+pr: pr_modulo|pr_cura|pr_luces|pr_doble|pr_jefe
+md: md_fuerza|md_ritmo|md_piel|md_venda|md_pies|md_doble|md_rebote|md_frio|md_iman|md_escudo|md_eco|md_critico|md_furia|md_cadena|md_satelite|md_recarga|md_espinas|md_aliento
+hist: modoTit|modoTodo|modoTodoTxt|modoHist|modoHistTxt|contarla
+au: aula|aulaTxt|aulaCierra|responder|repasar|acierto|casi

@@ -10,13 +10,13 @@ obj: Máquinas desligadas|Caças|Fragmentos|Rota limpa|Resgatados|Aros|Segundos|
 edi: Usina solar|Mina|Horta|Laboratório|Habitat|Mercado|Armazém|Bosque|Escudo|Estaleiro
 edd: Dá energia. Rende mais perto da estrela.|Extrai minério e desgasta a ecologia.|Dá alimento. Rende conforme a ecologia.|Dá ciência e gasta energia.|Mais gente e mais impostos.|Dá créditos a cada ciclo.|Guarda mais de tudo.|Recupera a ecologia do mundo.|Defende dos ataques.|Soma naves à frota.
 kla: Mundo natal|Mundo mineral|Ruínas|Mundo habitável|Cinturão de asteroides|Mundo gelado|Mundo ensolarado|Anomalia
-mod: Mais força|Mais cadência|Mais vida|Vida ao desligar|Pés leves|Tiro duplo|Ricochete|Frio|Ímã|Mais escudo|Outro pulso|Golpe crítico|Fúria
+mod: Mais força|Mais cadência|Mais vida|Vida ao desligar|Pés leves|Tiro duplo|Ricochete|Frio|Ímã|Mais escudo|Outro pulso|Golpe crítico|Fúria|Corrente|Satélite|Recarga|Espinhos|Segundo fôlego
 tec: Cultivo em terraços|Fusão compacta|Solo vivo|Clima compartilhado|Forja orbital|Casco duplo|Vela de plasma|Canhão de farol|Mapas de maré|Língua comum|Arquivo dos Primeiros|Órbitas de Jano|Traje trançado|Reflexo|Prisma|Eco longo
 ev: Faltou alimento: a moral cai.|Faltou energia: a produção cai pela metade.|{0} se expande para {1}.|{0} declara guerra a você.|{0} aceita a paz.|{0} atingiu {1}.|{0} resistiu a um ataque.|Você tomou uma decisão em {0}.|Você explorou {0}.|Nova colônia: {0}.|Você aprendeu {0}.
 fi: Dividir a órbita|Devolver o lugar|Fechar a porta
 eras: Uma casa com sol|A cicatriz da lua|O museu dos mundos|O bosque que escuta|Os restos de um vencido|O almirante que não dorme|Sol à venda|Os que ficaram no escuro|A guerra dos planetas|O lugar ao sol
 armas: Pulso|Rajada|Leque|Agulha|Brasa|Bumerangue|Ricochete|Trovão|Enxame|Âncora
-ayudaTxt: Avance por cem níveis. Uns se jogam a pé, outros na nave e outros se ganham com a sua economia ou a sua palavra.|A pé você pode ver o mundo de cima ou em primeira pessoa. Troque a visão quando quiser.|Em Planeta você constrói. Cada nível vencido faz passar um ciclo: produz-se, consome-se e as outras potências se movem.|Em Galáxia você explora, negocia, assina tratados ou luta. O que decidir muda o final.|Em Ajustes dá para baixar a velocidade, tirar o dano, aumentar os botões e trocar as teclas.
+ayudaTxt: Avance por cem níveis. Uns se jogam a pé, outros na nave e outros se ganham com a sua economia ou a sua palavra.|A pé você pode ver o mundo de cima ou em primeira pessoa. Troque a visão quando quiser.|Em Planeta você constrói. Cada nível vencido faz passar um ciclo: produz-se, consome-se e as outras potências se movem.|Em Galáxia você explora, negocia, assina tratados ou luta. O que decidir muda o final.|Em Ajustes dá para baixar a velocidade, tirar o dano, aumentar os botões e trocar as teclas.|Em Expedição você escolhe seu caminho. O desafio de hoje e os códigos dão os mesmos andares a todo mundo, sem internet.
 guiaTactil: Alavanca esquerda: mover-se. Alavanca direita: mirar ou girar.|O tiro sai sozinho quando há alvo. Dá para mudar em Ajustes.|A seta amarela mostra aonde ir. O botão do olho troca a visão.
 guiaTeclas: WASD ou setas para se mover. Mouse para mirar e atirar.|Shift: impulso. E: pulso. Q: trocar arma. V: trocar visão. Esc: pausa.|A seta amarela mostra aonde ir.
 h1a: Terranova, ano 212 da colônia. As colheitas secam e ninguém quer dizer por quê.|Não é o clima. Medi a estrela três vezes: ela brilha um pouco mais a cada ano. Nosso lugar morno está se deslocando para fora.|Preciso de alguém que enxergue mais longe do que eu. As máquinas velhas do vale acordaram. Comece por lá.
@@ -71,3 +71,18 @@ s5: Um sinal distante pede que toda a antena aponte para ele.|Escutar|Poupar ene
 s6: Há um veio rico debaixo do parque das crianças.|Abrir a mina|Deixar o parque
 s7: Sool pede alimento para um bosque doente.|Compartilhar|Vender o alimento
 s8: Jovens pilotos querem entrar na frota antes da hora.|Treiná-los|Mandá-los estudar com Astra
+exp: Escolha seu caminho andar por andar. A cada cinco andares, um guardião espera.|Expedição livre|Com seu equipamento e seu posto, por caminhos novos a cada vez.|Começar|Há uma expedição pela metade. Se começar outra, ela se perde.|Desafio de hoje|O mesmo para todo mundo, com o mesmo equipamento. Muda todo dia e não usa internet.|Código de desafio|Digite o código que lhe passaram e jogue os mesmos andares.|Meus desafios|pontos|Encerrar|A expedição se encerra e você recebe as luzes ganhas.|Escolha um caminho.|Aqui não há desvios.|Elite|Melhor|Este código repete os mesmos andares em qualquer aparelho.
+pr: Prêmio: um módulo|Prêmio: recupera muita vida|Prêmio: luzes|Prêmio: dois módulos|Prêmio: um módulo e meia vida
+md: Seus tiros causam 22% mais dano.|Você atira 16% mais rápido.|20% mais vida.|A cada oito máquinas desligadas você recupera vida.|Você se move mais rápido.|Um tiro a mais de cada vez.|Suas balas ricocheteiam mais uma vez nas paredes.|Seus golpes freiam as máquinas.|Os objetos próximos vêm até você.|40% mais escudo.|Um pulso a mais para usar.|10% mais golpes dobrados.|Com pouca vida você causa 50% mais dano.|Cada golpe salta para outra máquina próxima.|Gira ao seu lado e derruba balas.|Seu escudo volta antes e mais rápido.|Se golpearem você, quem estiver perto leva também.|Ao cair, você se levanta uma vez.
+hist: Como você quer jogar?|O jogo todo|Combates, economia e história.|Só a história|Você pode passar os combates sem lutar. Dá para mudar quando quiser no menu.|Vencer sem lutar
+au: Sala de aula|Dez ideias de ciência real que sustentam esta história. Leia a ficha e responda.|Abre ao superar o nível {0}.|Responder|Rever|É isso!|Quase. Aqui está a pista.
+q1: Por que a zona habitável se move para fora?|Porque a estrela brilha mais com a idade|Porque os planetas giram mais devagar|Porque as luas a empurram
+q2: Segundo esses cálculos, como daria para deslocar a órbita da Terra?|Com muitas passagens próximas de um corpo grande|Com foguetes no polo norte|Freando a rotação
+q3: Que planetas parecem ter desarrumado os outros ao mudar de lugar?|Júpiter e Saturno|Vênus e Marte|Mercúrio e Netuno
+q4: O que conecta as raízes de muitas árvores?|Os fungos|Os insetos|Os rios subterrâneos
+q5: O que acontece com um corpo pequeno dentro do limite de Roche?|As marés o desfazem|Ele congela|É lançado ao espaço
+q6: O que a tela de Petrov tinha visto de verdade?|O reflexo do sol nas nuvens|Um cometa|Um avião perdido
+q7: Se um planeta está ao triplo da distância, quanta luz recebe?|A nona parte|A terça parte|A metade
+q8: O que manteria líquido o mar de um planeta errante?|O calor de suas rochas radioativas|A luz de outra estrela|O vento do espaço
+q9: O que a Lua faz enquanto levanta as marés?|Afasta-se alguns centímetros por ano|Aproxima-se alguns centímetros por ano|Gira cada vez mais rápido
+q10: O que Jano e Epimeteu fazem quando se aproximam?|Trocam de faixa|Colidem e se unem|Afastam-se para sempre
