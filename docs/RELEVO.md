@@ -1,6 +1,8 @@
 # Planets At War · relevo
 *Al día: 29 de diciembre de 2026 · versión 4.3.0*
 
+> **Empieza por `docs/ENTREGA-IA-CENTRAL.md`:** la IA de apoyo cerró el 29 de diciembre. Ahí está lo hecho, lo comprobado y lo que falta.
+
 ## 0. Prompt para la IA que sigue
 Copia esto:
 
