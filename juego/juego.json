@@ -4,7 +4,7 @@
   "descripcion": "Estrategia, rol y acción espacial. Cien niveles, tres finales, retos con código y una expedición sin fin. Gratis y sin internet.",
   "color": "#0a1220",
   "fuentes": [["Unbounded","unbounded"],["Sofia Sans Semi Condensed","sofia-sans-semi-condensed"]],
-  "guiones": ["comun/nucleo","comun/audio","comun/control","comun/ajustes","comun/luz","src/datos","src/estado","src/rutas","src/progreso","src/pixel","src/dibujo","src/suelo","src/vuelo","src/luz3d","src/cuerpos","src/figuras","src/vida","src/naves","src/salas","src/anclas","src/grieta","src/vivo","src/expedicion","src/modos","src/pantallas"],
+  "guiones": ["comun/nucleo","comun/audio","comun/control","comun/ajustes","comun/luz","src/datos","src/estado","src/rutas","src/progreso","src/pixel","src/dibujo","src/ilustra","src/suelo","src/vuelo","src/luz3d","src/cuerpos","src/figuras","src/vida","src/naves","src/salas","src/anclas","src/grieta","src/vivo","src/expedicion","src/modos","src/pantallas"],
   "hermano": {"nombre": "Duo Blaster", "url": "https://juanfeliperico369-stack.github.io/Duo/"},
   "sitio": "https://juanfeliperico369-stack.github.io/Planet/",
   "dona": ""

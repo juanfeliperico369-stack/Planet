@@ -52,12 +52,9 @@ Object.assign(Cuerpos,{
     const cy=muelle(s,'cy',mx*.72,D,1.9*P.fr,.85,.1),cp=muelle(s,'cp',my*.7-can*.22-ro*.3+(j.emo&&j.emo.t>0&&j.emo.k==='dolor'?-.2:0),D,2.2*P.fr,.75,.1),cr=muelle(s,'cr',(gk==='ladea'?.3*ge*V.pe:0)+pes*-.03+(P.li>.7?sin(t*.6)*.04*qt:0)-rol*.4,D,1.8,.6),cu=[0,H.ci+H.cu-H.ci,.004],
       C=por(Tc0,mate(cu[0],cu[1]-.004-can*.01,cu[2]+can*.012,cy-gto*.8-py*.75+gir*.1,cp-inc*.85+cul*.25,cr-(rol-pr*.25)*.8,H.cb)),
       ey=lim(mx-cy,-.5,.5),ep=lim(my-cp,-.32,.32);
-    const cara=fino&&(o.ojo||o.luzojo);pon(cara?o.craneo:o.cabeza,C,1);
-    if(cara){const E=CARAS[em]||CARAS.calma,k=min(1,D*11);for(let i=0;i<6;i++)V.ca[i]=mez(V.ca[i],E[i],k);if((V.bl-=D)<0){V.bl=azar.n(2.2,5.6)*(azar()<.15?.08:1);V.bk=.0001}let pa=1;if(V.bk){V.bk+=D;pa=V.bk<.07?1-V.bk/.07:V.bk<.11?0:suav1((V.bk-.11)/.18);if(V.bk>.29)V.bk=0}if(gk==='respira'||cae>.9)pa*=1-(cae>.9?1:ge);
-      const[ce,ci2,pu,pb,bo,so]=V.ca,hab=q.habla?abs(sin(t*13)*sin(t*7.3+1))*.8:0;
-      if(o.luzojo){const cb=o.cab==='cabo',X=cb?.0255:.024,Y=cb?.076:.088,Z=cb?.0685:.0635;for(const l of[-1,1])pon(o.luzojo,por(C,mate(l*X+ey*.02,Y+ep*.02+ce*.002,Z,0,0,l*ci2*-.35,1,max(.07,pa*(.35+pu*1.05)*(1-max(0,so-.6)*.6)))),2);const m=por(C,mate(0,cb?.0475:.0535,cb?.0685:.064,0,0,0,1,1+(bo+hab)*3.2));pon(o.lab,m,2,por(m,mate(0,so*.0075/(1+(bo+hab)*3.2),0)))}
-      else{const K=o.ca;for(const l of[-1,1]){const O=por(C,mate(l*K.ex,K.ey,K.ez));pon(o.ojo,por(O,mate(0,0,0,ey,ep)),2);pon(o.par,por(O,mate(0,0,0,0,mez(-.12,pu,pa)+ep*.55*pa)),1);pon(o.parb,por(O,mate(0,0,0,0,-mez(.05,pb,pa),PI)),1);pon(l>0?o.cej2:o.cej1,por(C,mate(l*.0225,K.ey+.0195+ce*.0042+(l>0&&em==='picaro'?.003:0)-(1-pa)*.0015,.0545,0,0,-l*ci2*-.24)),1)}
-        const by=1+(bo+hab)*4,m=por(C,mate(0,K.V-.041,.0725,0,0,0,1-(bo+hab)*.12,by));pon(o.boca,m,1,por(m,mate(0,so*.0052/by,0)))}}
+    /* La cara es la ilustración, pintada en vivo: ánimo, parpadeo, mirada y voz */
+    const cz0=Caras.casilla(o.cab);if(cz0){let pa=1;if(fino){if((V.bl-=D)<0){V.bl=azar.n(2.2,5.6)*(azar()<.15?.08:1);V.bk=.0001}if(V.bk){V.bk+=D;pa=V.bk<.07?1-V.bk/.07:V.bk<.11?0:suav1((V.bk-.11)/.18);if(V.bk>.29)V.bk=0}if(gk==='respira'||cae>.9)pa*=1-(cae>.9?1:ge)}Caras.pide(o.cab,em,1-pa,q.habla?abs(sin(t*13)*sin(t*7.3+1))*.85+.05:0,[ey*2.1,-ep*2.6],fino,D)}
+    pon(o.craneo,C,1);if(cz0)L[L.length-1].ce=cz0;
     /* Pelo, antenas y hojas: siguen a la cabeza con retraso */
     const vt=sin(t*1.7+(q.de||0))*.05+sin(t*4.3)*.02,cx=muelle(s,'cx',-vz*.2-cy*.0+vt*.6,D,2.3,.28,-.2),cz=muelle(s,'cz',-vx*.2+cy*.35+vt,D,2.1,.28,-.2),
       cu1=(m,x,y,z,f,k=1)=>{if(!m)return;const M=por(C,mate(x,y,z));pon(m,M,k,por(M,mate(0,0,0,0,cx*f,cz*f)))};
