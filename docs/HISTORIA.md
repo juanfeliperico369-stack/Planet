@@ -124,7 +124,13 @@ Lo que pasó después depende de quién cuente la historia, porque alguien tuvo 
 **Y otros, en voz baja, cuentan que cerraron la puerta.** Los huertos volvieron a dar. En las escuelas se enseña todo menos una sala. Cada once minutos llega una señal. Nadie la contesta y todos la oyen.
 
 ---
-*La historia sigue en **Duo Blaster**, que empieza el día del cambio de carril.*
+## Lo que quedó en el cajón
+En Asterion hay un cajón con lo que no pertenece a ningún mundo conocido: una grabación de cinco golpes, una carta que pide un testigo, un cordón que cuenta hasta once, una piedra gastada de tanto sentarse, una libreta con otra letra y una esfera de agua. Nadie sabe de quién son. Nadie se atrevió a botarlos.
+
+Nahia propuso ponerles una etiqueta. Estuvieron una tarde entera pensando qué escribir y al final dejaron el espacio en blanco.
+
+---
+*Esta historia termina aquí. **Duo Blaster** ocurre en el mismo mundo, muchos años después, y también se entiende sola.*
 
 ### Lo que es verdad
 La zona habitable se mueve porque las estrellas brillan más con la edad. La cuenta para correr la órbita de un planeta existe: Korycansky, Laughlin y Adams, 2001 ([arXiv](https://arxiv.org/abs/astro-ph/0102126)). Los planetas errantes, el límite de Roche y el intercambio de Jano y Epimeteo también son reales. Los personajes, los mundos y las Anclas son inventados.

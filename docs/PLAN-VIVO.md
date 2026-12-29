@@ -29,6 +29,11 @@
 | Seguir mejorando y ampliando los dos juegos (29‑dic) | Completado: Planets At War 4.3.0 y Duo Blaster 1.2.0 |
 | Personajes a escala y con articulaciones (29‑dic) | Completado en la 5.0.0. Falta la opinión del autor |
 | Adaptar el RPG de acción con mazmorras y el roguelike de ráfagas (29‑dic) | Completado en la 5.0.0: Las Anclas y La Grieta. Solo mecánicas; nada del arte ni de los personajes de las referencias |
+| «Se siente muy robótico y sin alma»: personajes más vivos en detalles y animaciones (29‑dic) | Completado en la 5.1.0 en Planets At War. Falta la opinión del autor y llevarlo a Duo Blaster si le gusta |
+| «Dibuja a los personajes, con caras reales y personalidad»: primero ilustración, de ahí sprites, 3D y 2D vectorial (29‑dic) | Completado en la 5.1.0 para los seis y la gente. El casco de quien juega sigue cerrado. Falta la opinión del autor |
+| Un mundo más vivo (29‑dic) | Completado en la 5.1.0: viento, huellas, animales, clima, sonido del lugar, rutinas y tráfico |
+| «La historia no es para niños, es madura y muy seria» (29‑dic) | Completado en la 5.2.0: gesto por escena y frases sin chistes, en nueve lenguas. **Falta** que el autor la lea |
+| Un puente entre los universos, cada historia independiente (29‑dic) | Completado en Planets At War 5.2.0 y Doc Element 7.1.1 (`PUENTE.md`). **En proceso:** los ecos de Space No Limits, God Of The Gods, Polarización y God of the Existence están escritos como propuesta; el autor decide. **Pendiente:** la historia de Water Eggs, que no tiene repositorio |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |

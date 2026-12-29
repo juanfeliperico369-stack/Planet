@@ -21,12 +21,23 @@ Unbounded para títulos y Sofia Sans Semi Condensed para leer. En japonés, chin
 | Dónde | Estilo |
 |---|---|
 | Portada, planetas y viñetas | Vectorial de papel |
-| Incursión desde arriba | Pixel con volumen y luz. En calidad baja, pixel plano |
+| Incursión desde arriba | 3D con materiales y luz. En calidad baja, píxel |
 | Incursión en primera persona | 3D con materiales y luz. En calidad baja, 3D por rayos |
 | Naves | 3D de caras planas, con luz y paneles |
 | Crónica | Texto |
 
 Los une la paleta. Quien juega puede cambiar el estilo de dibujo: Papel, Tinta, Plano, Fanzine y Hielo.
+
+## Los personajes nacen de una ilustración
+El orden no se cambia: **ilustración → vectorial, píxel y 3D**. Para retocar una cara se toca solo el dibujo y cambian las cuatro versiones.
+| Paso | Dónde | Qué sale |
+|---|---|---|
+| 1. Ilustración | `ROSTRO`, `Ilus.piel`, `Ilus.rasgos`, `Ilus.delante` en `ilustra.js` | Rostro a pincel, con ocho ánimos (`ANIMO`), parpadeo, mirada y boca que habla |
+| 2. Vectorial | `busto` | Viñetas, campaña, tablero y ficha de la escuadra |
+| 3. Píxel | `Sprites` en `sprites.js` | Se reduce el dibujo, se pasa a la paleta de cada quien y se le pone contorno. 32 × 32, cuatro lados, cuatro pasos, y retrato de 48 × 48 |
+| 4. 3D | `Caras` en `ilustra.js` y `rostro()` en `figuras.js` | La misma cara, pintada en vivo sobre la cabeza modelada |
+
+Lo que hace única a cada cara: Nahia, pecas, lunar y el lápiz de medir en el moño; Cabo, pantalla, curita y antena con resorte; Sool, tercer ojo y savia bajo la piel; Varek, cicatriz y ojeras de quien ya no duerme; Ilán, ceja en alto, monóculo y media sonrisa; Eco, dos memorias en un rostro partido.
 
 ## La luz
 La luz sirve al papel, no lo reemplaza: contornos de tinta, planetas de círculos y figuras de píxel siguen ahí, ahora con volumen. Todo se calcula con código, sin imágenes. Si algo impide leer un rival, un disparo o un aviso, se baja la luz. La tabla de recursos está en `PLAN-VIVO.md`.

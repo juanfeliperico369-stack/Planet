@@ -23,7 +23,12 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Personaje, gente, máquinas y objetos en 3D | `juego/src/cuerpos.js` |
 | Naves, torretas y cabina por dentro en 3D | `juego/src/naves.js` |
 | Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
-| Personajes: medidas, trajes, caras, armas y poses | `juego/src/figuras.js` |
+| **Caras: la ilustración manda.** Rasgos, piel, ánimos (`ANIMO`) y su paso al 3D (`Caras`) | `juego/src/ilustra.js` |
+| **El puente con las otras historias** (`docs/PUENTE.md`): seis objetos; nunca nombran otro juego ni hacen falta | `juego/src/piezas.js`, textos `pz…` |
+| Sprites de píxel sacados de la ilustración | `juego/src/sprites.js` |
+| Personajes: medidas, trajes, pelo y armas | `juego/src/figuras.js` |
+| Personajes: marcha, gestos, ánimo y caras (`Cuerpos.emo(u,'feliz',2)`) | `juego/src/vida.js` |
+| Mundo vivo: viento, animales, clima, sonido del lugar, frases (`this.dice(u,k)`), mantas y convoy | `juego/src/vivo.js`. No puede cambiar las reglas: `humo` lo revisa |
 | Reglas de Las Anclas y La Grieta (niveles, equipo, premios) | `juego/src/progreso.js` |
 | Salas, oleadas y botín de los dos modos | `juego/src/salas.js` |
 | Combate de cada modo y sus pantallas | `juego/src/anclas.js`, `grieta.js` y `modos.js` |

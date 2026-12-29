@@ -30,7 +30,7 @@ class Vuelo{
   dano(d){const j=this.j;if(j.inv>0||A.escudo||this.fin)return;j.sd=0;const e=min(j.es,d);j.es-=e;j.v-=d-e;j.inv=.25;this.sac=max(this.sac,.4);this.rojo=.3;Son.dano();if(this.mods.espinas)for(const e of this.ene)if(hyp(e.x-j.x,e.y-j.y,e.z-j.z)<26){this.chispa(e.x,e.y,e.z,C.a,5);this.hiere(e,26*this.mods.espinas*this.H.dano,1)}if(j.v<=0&&this.mods.aliento){this.mods.aliento--;j.v=this.max*.45;j.inv=2.2;this.balas=this.balas.filter(b=>b.mio);this.dest=.4;Son.bien();aviso(T('mod_aliento'))}if(j.v<=0){j.v=0;this.acaba(false)}}
   acaba(ok){Suelo.prototype.acaba.call(this,ok)}
   bomba(){const j=this.j;if(j.bo<=0)return;j.bo--;this.balas=this.balas.filter(b=>b.mio);for(const e of this.ene)if(hyp(e.x-j.x,e.y-j.y,e.z-j.z)<70)this.hiere(e,80*this.H.dano);this.dest=.5;Son.estalla(2);this.sac=.8}
-  paso(D){this.t+=D;const j=this.j,k=Control.leer(),m=q=>this.mods[q]||0;for(const p of this.part){p.x+=p.vx*D;p.y+=p.vy*D;p.z+=p.vz*D;p.v-=D}this.part=this.part.filter(p=>p.v>0);
+  paso(D){this.t+=D;this.viveE(D);const j=this.j,k=Control.leer(),m=q=>this.mods[q]||0;for(const p of this.part){p.x+=p.vx*D;p.y+=p.vy*D;p.z+=p.vz*D;p.v-=D}this.part=this.part.filter(p=>p.v>0);
     if(this.fin){this.fint-=D;if(this.fint<=0){const f=this.alFin;this.alFin=()=>{};f(this.ok,{v:j.v,apagados:this.apagados})}return}
     if(Control.pulso('vista')){this.fp=!this.fp;S.vp=this.fp}if(Control.pulso('bomba'))this.bomba();Control.pulso('cambio');
     let gx=k.mx+k.ax,gy=k.my+k.ay;if(Control.raton&&!Control.tactil&&!Control.pad&&this.w){const u=(Control.raton.x-this.w/2)/(this.w/2),v=(Control.raton.y-this.h/2)/(this.h/2);gx+=abs(u)>.06?u*1.2:0;gy+=abs(v)>.06?v*1.2:0}gx=lim(gx,-1,1);gy=lim(gy,-1,1);

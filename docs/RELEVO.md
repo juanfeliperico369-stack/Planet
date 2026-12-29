@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 29 de diciembre de 2026 · versión 5.0.0*
+*Al día: 29 de diciembre de 2026 · versión 5.2.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -8,6 +8,7 @@ Copia esto:
 
 > Continúas **Planets At War**, de Juan Felipe Rico Vieira (Infinite Tree / OneZero), en `juanfeliperico369-stack/Planet`. Lee `docs/RELEVO.md`, `docs/PLAN-VIVO.md` y la skill `planets-at-war-desarrollo`. Su juego hermano es Duo Blaster (`juanfeliperico369-stack/Duo`) y comparten `juego/comun/`.
 > El autor quiere tres cosas siempre: (1) versiones completas, nunca demos; (2) diseño original: se investiga, no se copia, y no entra material ajeno; (3) que sea divertido, atractivo, intuitivo y profundo.
+> La historia es madura y seria, no para niños. Antes de tocar un eco de otro juego, lee `docs/PUENTE.md`: cada historia se entiende sola.
 > Trabaja con poco chat y casi sin capturas. Comprueba con `npm run construir && npm run prueba`; las pruebas largas, solo cuando él las pida. Anota cada pedido con su estado en el plan vivo.
 > Nadie sube directo a `main`, nunca `push --force`, nunca llaves ni datos personales. No finjas anuncios, ventas ni pruebas que no se hicieron.
 > Empieza por: `docs/PREGUNTAS-PENDIENTES.md` y la primera tarea sin terminar de `docs/PLAN-VIVO.md`.
@@ -56,7 +57,9 @@ Copia esto:
 | `juego/src/luz3d.js` | Cielo, mundo a pie y vuelo en 3D con ese motor |
 | `juego/src/vuelo.js` | Misiones en nave |
 | `juego/src/cuerpos.js` | Piezas, máquinas, guardianes y objetos en 3D |
-| `juego/src/figuras.js` | Los personajes: medidas del esqueleto, trajes, caras, armas y poses |
+| `juego/src/figuras.js` | Los personajes: medidas del esqueleto, piel, trajes, caras y armas |
+| `juego/src/vida.js` | Cómo se mueven y sienten: marcha, muelles, gestos, ánimo y caras (`Cuerpos.heroe`, `Cuerpos.emo`) |
+| `juego/src/vivo.js` | El mundo vivo: viento, animales, clima, sonido del lugar, frases con su voz, rutina de las máquinas, mantas y convoy |
 | `juego/src/naves.js` | Naves, nodriza, torretas y cabina en 3D |
 | `juego/src/rutas.js`, `expedicion.js` | Expedición, códigos y Aula: reglas y pantallas |
 | `juego/src/progreso.js` | Reglas de los dos modos: niveles, equipo, premios, habilidades y validación |

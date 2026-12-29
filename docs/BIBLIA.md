@@ -56,6 +56,12 @@ Incursión, caza, fragmentos, entrega, escolta, rescate, carrera de aros, tratad
 
 Quien juega no tiene género ni nombre: los textos lo evitan en las nueve lenguas.
 
+### Cómo se sienten vivos
+Cada quien camina, espera y se queja a su manera. Nahia mide con la mano, Cabo ajusta tornillos, Sool escucha, Varek se planta firme, Ilán lanza una moneda y Eco se mira las manos. Hablan poco y con motivo: al entrar, ante un guardián, con poca vida, cuando cae alguien, al tomar el relevo, al limpiar y en las pausas largas.
+
+### El mundo no gira alrededor de quien juega
+Los animales, el viento, los convoyes y las mantas del espacio tienen lo suyo. Se apartan del ruido y se acercan a quien se queda quieto. Nunca estorban, no reciben daño y no dan puntos.
+
 ## Los finales
 | Final | Condición |
 |---|---|

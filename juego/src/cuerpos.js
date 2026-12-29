@@ -25,7 +25,7 @@ const giraY=(a,x=0,y=0,z=0)=>mate(x,y,z,a),giraX=(p,x=0,y=0,z=0)=>mate(x,y,z,0,p
 
 const Cuerpos={
   /* Pasos: la fase avanza con lo que de verdad se movió, así los pies no patinan */
-  an(o,x,y,t,g=1,pa=7.6){const n=o._an||(o._an={x,y,t,f:azar()*6,vx:0,vy:0,v:0,a:null}),dt=t-n.t;if(dt>.001){let dx=x-n.x,dy=y-n.y;if(dt>.3||hyp(dx,dy)>2)dx=dy=0;const k=min(1,dt*12);n.vx=mez(n.vx,dx/dt,k);n.vy=mez(n.vy,dy/dt,k);n.v=hyp(n.vx,n.vy);n.f+=hyp(dx,dy)*pa/g;n.x=x;n.y=y;n.t=t}else if(dt<0)n.t=t;return n},
+  an(o,x,y,t,g=1,pa=7.6){const n=o._an||(o._an={x,y,t,f:Math.random()*6,vx:0,vy:0,v:0,a:null}),dt=t-n.t;if(dt>.001){let dx=x-n.x,dy=y-n.y;if(dt>.3||hyp(dx,dy)>2)dx=dy=0;const k=min(1,dt*12);n.vx=mez(n.vx,dx/dt,k);n.vy=mez(n.vy,dy/dt,k);n.v=hyp(n.vx,n.vy);n.f+=hyp(dx,dy)*pa/g;n.x=x;n.y=y;n.t=t}else if(dt<0)n.t=t;return n},
   /* Al salir se sueltan las máquinas de esa era; el traje queda para el hangar */
   suelta(){const m=Cuerpos._m;if(m&&m.v===Luz.v&&Luz.gl)Object.values(m.p).forEach(l=>Object.values(l).forEach(M3.borra));Cuerpos._m=null},
   /* Pasos de dos piernas: devuelve cadera, rodillas y pies */
