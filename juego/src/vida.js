@@ -9,8 +9,6 @@ const VIVO={
   varek:{za:1.08,re:.6,ca:.35,ho:.55,br:.5,in:.05,an:.95,pu:.2,li:.1,as:.12,fr:.95,ge:['solapa','firme','mira']},
   ilan:{za:1,re:1.25,ca:1.5,ho:1.35,br:1.35,in:.04,an:1,pu:.28,li:.8,as:.08,fr:1.1,ge:['sombrero','moneda','encoge']},
   eco:{za:1.18,re:.3,ca:.5,ho:.4,br:.5,in:-.03,an:.6,pu:0,li:1,as:0,fr:.7,ge:['manos','cielo','ladea']}};
-/* Caras: altura e inclinación de las cejas, párpado de arriba y de abajo, boca abierta y sonrisa */
-const CARAS={calma:[0,0,.44,.72,0,.14],feliz:[.5,.1,.55,.45,.25,1],esfuerzo:[-.7,-.8,.42,.5,.35,-.35],dolor:[-.3,.9,.12,.25,.55,-.8],triste:[.1,.9,.42,.8,.05,-.7],alerta:[1,.2,.92,.95,.3,-.1],picaro:[.25,-.35,.36,.5,0,.7],firme:[-.35,-.4,.36,.6,0,-.06]};
 const BASE={nahia:'firme',cabo:'calma',sool:'calma',varek:'firme',ilan:'picaro',eco:'calma'};
 /* Resorte de segundo orden: f rapidez, z freno (menos de 1 se pasa y vuelve), r anticipación. Estable con cualquier paso de tiempo */
 const muelle=(s,k,x,D,f,z,r=0)=>{const o=s[k]||(s[k]={x,y:x,v:0});if(D<=0)return o.y;const w=TAU*f,k1=z/(PI*f),k2=max(1/(w*w),D*D/2+D*k1/2,D*k1),k3=r*z/w,xd=(x-o.x)/D;o.x=x;o.y+=D*o.v;o.v+=D*(x+k3*xd-o.y-k1*o.v)/k2;return o.y},golpeM=(s,k,v)=>{if(s[k])s[k].v+=v};
@@ -20,7 +18,7 @@ const bisagra=(a,b,x)=>{const y=uni(b.map((v,i)=>v-a[i])),k=x[0]*y[0]+x[1]*y[1]+
 Object.assign(Cuerpos,{
   emo(o,k,t=1.2){if(o)o.emo={k,t}},
   heroe(R,j,t,re,q,id,fl,ex={}){
-    const o=Cuerpos.de(q),an=q.an,H=o.H,P=VIVO[q.fig]||VIVO._,L=[],g=q.g||1,fino=Forma.fino>=.9,qu=A.calma?.35:1,V=an.V||(an.V={t,s:{},f:azar()*6,ay:q.a||0,bl:azar.n(1,4),bk:0,sa:0,sx:0,sy:0,pe:azar()<.5?-1:1,pt:azar.n(2,6),gt:azar.n(2.5,6),ge:null,ca:CARAS[BASE[q.fig]||'calma'].slice(),vi:j.v,re:0}),s=V.s,D=lim(t-V.t,0,.05);V.t=t;
+    const o=Cuerpos.de(q),an=q.an,H=o.H,P=VIVO[q.fig]||VIVO._,L=[],g=q.g||1,fino=Forma.fino>=.9,qu=A.calma?.35:1,V=an.V||(an.V={t,s:{},f:azar()*6,ay:q.a||0,bl:azar.n(1,4),bk:0,sa:0,sx:0,sy:0,pe:azar()<.5?-1:1,pt:azar.n(2,6),gt:azar.n(2.5,6),ge:null,vi:j.v,re:0}),s=V.s,D=lim(t-V.t,0,.05);V.t=t;
     R=por(R,mate(0,0,0,0,0,0,H.s));const pon=(m,M,k=0,M2)=>m&&L.push({m,M:por(R,M),...(M2?{M2:por(R,M2)}:0),id:id+k*2/255,fl,et:2.2,...ex});
     /* Velocidad vista desde el cuerpo, en estaturas por segundo */
     const a=q.a||0,ve=an.v/(g*H.s),vx=(an.vx*sin(a)-an.vy*cos(a))/(g*H.s),vz=(an.vx*cos(a)+an.vy*sin(a))/(g*H.s),v=suav1(ve/.7),ru=suav1((ve-1.3)/1.5),qt=1-v,dx=ve>.03?vx/ve:0,dz=ve>.03?vz/ve:1,at=dz<-.25?-1:1,cae=q.cae||0,ro=suav1(cae/.5),tu=suav1((cae-.42)/.58),fe=q.fes?1:0;
