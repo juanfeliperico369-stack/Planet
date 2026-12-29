@@ -86,3 +86,23 @@ q7: Se un pianeta è a distanza tripla, quanta luce riceve?|Un nono|Un terzo|La 
 q8: Che cosa terrebbe liquido il mare di un pianeta errante?|Il calore delle sue rocce radioattive|La luce di un'altra stella|Il vento dello spazio
 q9: Che cosa fa la Luna mentre solleva le maree?|Si allontana di qualche centimetro all'anno|Si avvicina di qualche centimetro all'anno|Gira sempre più in fretta
 q10: Che cosa fanno Giano ed Epimeteo quando si avvicinano?|Si scambiano la corsia|Si scontrano e si uniscono|Si allontanano per sempre
+an: Le Ancore|Scendi con tre dei tuoi. Ogni pozzo ha un guardiano e ce n'è sempre uno più profondo.|Gioco di ruolo e dungeon in squadra|Profondità {0}|Livello consigliato {0}|La tua squadra è sotto il livello consigliato. Puoi scendere lo stesso.|Scendi|Squadra|Lv {0}|Prepara|Sale {0} di {1}|La squadra è tornata in superficie. Quello che ha imparato resta.|Caduti: {0}|Nessuna caduta|Più a fondo|{0} non può continuare. Prendi tu il posto.|Questa abilità si apre al livello {0}
+eq: Si unisce quando sommi {0} profondità o arrivi al livello {1} della campagna.|Viene con te.|Mettere al posto di|Abilità|Equipaggiamento|Vuoto|Togli|Metti il meglio|Ha già il meglio|Borsa|Rottami:|Allena|Fondi|Fondi gli avanzi|Fonde i pezzi che non migliorano nessuno. Quelli delle Ancore restano.|Metti|Ancora nessun pezzo. Li lasciano le macchine e i guardiani.
+hk: Cadono raggi sui bersagli.|Un raggio dritto che attraversa tutto e cancella i proiettili.|Lascia una zona che ferisce e rallenta.|Colpisce intorno e respinge.|Scudo per tutti e tre.|Piazza una torretta per un po'.|Cura tutti e tre.|Un ventaglio di colpi.|Carica in linea retta.
+gr: La Fenditura|Sale chiuse, raffiche che disegnano e armi da raccogliere. Ogni piano cambia. Se cadi, ricominci.|Sale e raffiche, piano per piano|Percorsi, moduli e sfide con codice|La tua abilità|Compagnia|Banco|Hai {0} monete.|Metà vita|Energia piena|Un modulo|Un impulso in più|Senza energia: colpo base.|Il tuo piano più profondo
+gh: Due mani|Al contrario|Tempo lento|Torretta|Spari il doppio per 6 secondi.|I proiettili vicini tornano a chi li ha sparati.|Tutto rallenta tranne te.|Una torretta combatte al tuo fianco.|Dado|Muschio|Scintilla|Spara senza sosta.|Ti cura dopo ogni sala.|Porta monete e ridà energia.
+ob: Le Ancore|Ripulisci ogni sala con la squadra e spegni il guardiano in fondo.|La Fenditura|Ripulisci le sale, schiva le raffiche e trova l'uscita.
+th: Abilità 2|Abilità 3|Abilità 4
+piezas: Arma|Piastra|Nucleo
+efectos: di danno|di vita|di ricarica
+rarezas: comune|buona|rara|unica|dell'Ancora
+hab_nahia: Parallasse|Regolo di luce|Marea|Terza misura
+hab_cabo: Martellata|Corazza|Aiutante|Riavvio
+hab_sool: Linfa|Radici|Spine|La foresta intera
+hab_varek: In prima linea|Salva|Formazione|Ordine firmato
+hab_ilan: Monete in aria|Trattativa|Sconto|Svendita totale
+hab_eco: Onda|Memoria|Ricordo|Il proprio nome
+gAncT: Muoviti con la levetta. L'attacco mira da solo.|Tocca un ritratto per prenderne il posto. Gli altri due combattono con te.|I quattro pulsanti colorati sono le abilità di chi guidi.|Le grate restano chiuse finché non ripulisci la sala.
+gAncK: Muoviti con WASD e mira col mouse.|1, 2 e 3 cambiano personaggio. Gli altri due combattono con te.|E, R, F e C sono le abilità di chi guidi.|Le grate restano chiuse finché non ripulisci la sala.
+gGriT: Muoviti con la sinistra e mira con la destra.|Ti ferisce solo ciò che tocca il cerchio bianco. Sfiorare un proiettile ridà energia.|L'armatura torna da sola se non ti colpiscono.|Vicino a un'arma, il pulsante di cambio la raccoglie.
+gGriK: Muoviti con WASD, mira e spara col mouse.|Ti ferisce solo ciò che tocca il cerchio bianco. Sfiorare un proiettile ridà energia.|L'armatura torna da sola se non ti colpiscono.|Vicino a un'arma, Q la raccoglie. R usa la tua abilità.

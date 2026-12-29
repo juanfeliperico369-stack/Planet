@@ -86,3 +86,23 @@ q7: Si un planeta está al triple de distancia, ¿cuánta luz recibe?|La novena 
 q8: ¿Qué mantendría líquido el mar de un planeta errante?|El calor de sus rocas radiactivas|La luz de otra estrella|El viento del espacio
 q9: ¿Qué hace la Luna mientras levanta las mareas?|Se aleja unos centímetros por año|Se acerca unos centímetros por año|Gira cada vez más rápido
 q10: ¿Qué hacen Jano y Epimeteo cuando se acercan?|Se intercambian el carril|Chocan y se unen|Se alejan para siempre
+an: Las Anclas|Baja con tres de los tuyos. Cada pozo tiene un guardián y siempre hay uno más hondo.|Rol y mazmorra con escuadra|Hondura {0}|Nivel sugerido {0}|Tu escuadra va corta de nivel. Puedes bajar igual.|Bajar|Escuadra|Nv {0}|Preparar|Salas {0} de {1}|La escuadra volvió a la superficie. Lo aprendido se queda.|Cayeron {0}|Nadie cayó|Más hondo|{0} no puede seguir. Tomas el relevo.|Esta habilidad se abre en el nivel {0}
+eq: Se une cuando sumes {0} honduras o llegues al nivel {1} de la campaña.|Va contigo.|Ponerle en lugar de|Habilidades|Equipo|Vacío|Quitar|Poner lo mejor|Ya lleva lo mejor|Bolsa|Chatarra:|Entrenar|Fundir|Fundir lo que sobra|Se funden las piezas que no mejoran a nadie. Las de las Anclas se guardan.|Poner|Todavía no hay piezas. Las sueltan las máquinas y los guardianes.
+hk: Caen haces sobre los blancos.|Un haz recto que atraviesa todo y borra balas.|Deja una zona que daña y frena.|Golpea alrededor y aparta.|Escudo para los tres.|Planta una torreta por un rato.|Cura a los tres.|Un abanico de disparos.|Embiste en línea recta.
+gr: La Grieta|Salas cerradas, ráfagas con dibujo y armas que se recogen. Cada piso cambia. Si caes, empiezas de nuevo.|Salas y ráfagas, piso a piso|Caminos, módulos y retos con código|Tu habilidad|Compañía|Puesto|Tienes {0} monedas.|Media vida|Energía llena|Un módulo|Un pulso más|Sin energía: disparas con lo básico.|Tu piso más hondo
+gh: Doble mano|Del revés|Tiempo lento|Torreta|Disparas el doble durante 6 segundos.|Las balas que se acercan vuelven a su dueño.|Todo se frena menos tú.|Una torreta pelea a tu lado.|Tuerca|Musgo|Chispa|Dispara sin descanso.|Te cura al limpiar cada sala.|Trae monedas y devuelve energía.
+ob: Las Anclas|Limpia cada sala con tu escuadra y apaga al guardián del fondo.|La Grieta|Limpia las salas, esquiva las ráfagas y busca la salida.
+th: Habilidad 2|Habilidad 3|Habilidad 4
+piezas: Arma|Placa|Núcleo
+efectos: de daño|de vida|de recarga
+rarezas: común|buena|rara|única|del Ancla
+hab_nahia: Paralaje|Regla de luz|Marea|Tercera medida
+hab_cabo: Martillazo|Blindaje|Ayudante|Reinicio
+hab_sool: Savia|Raíces|Espinas|El bosque entero
+hab_varek: Al frente|Andanada|Formación|Orden firmada
+hab_ilan: Monedas al aire|Regateo|Rebaja|Liquidación total
+hab_eco: Onda|Memoria|Recuerdo|Su propio nombre
+gAncT: Mueve con la palanca. El ataque apunta solo.|Toca un retrato para tomar el relevo. Los otros dos pelean contigo.|Los cuatro botones de color son las habilidades de quien llevas.|Las rejas se cierran hasta que limpies la sala.
+gAncK: Mueve con WASD y apunta con el ratón.|1, 2 y 3 cambian de personaje. Los otros dos pelean contigo.|E, R, F y C son las habilidades de quien llevas.|Las rejas se cierran hasta que limpies la sala.
+gGriT: Mueve con la izquierda y apunta con la derecha.|Solo te hiere lo que toca el círculo blanco. Pasar rozando una bala devuelve energía.|La armadura vuelve sola si no te golpean.|Junto a un arma, el botón de cambio la recoge.
+gGriK: Mueve con WASD, apunta y dispara con el ratón.|Solo te hiere lo que toca el círculo blanco. Pasar rozando una bala devuelve energía.|La armadura vuelve sola si no te golpean.|Junto a un arma, Q la recoge. R usa tu habilidad.

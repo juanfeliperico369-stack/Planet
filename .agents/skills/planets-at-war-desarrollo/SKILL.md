@@ -23,6 +23,10 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Personaje, gente, máquinas y objetos en 3D | `juego/src/cuerpos.js` |
 | Naves, torretas y cabina por dentro en 3D | `juego/src/naves.js` |
 | Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
+| Personajes: medidas, trajes, caras, armas y poses | `juego/src/figuras.js` |
+| Reglas de Las Anclas y La Grieta (niveles, equipo, premios) | `juego/src/progreso.js` |
+| Salas, oleadas y botín de los dos modos | `juego/src/salas.js` |
+| Combate de cada modo y sus pantallas | `juego/src/anclas.js`, `grieta.js` y `modos.js` |
 | Viñetas y planetas | `juego/src/dibujo.js` |
 | Menús | `juego/src/pantallas.js` |
 
@@ -35,7 +39,7 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 Llave `planetsatwar.v4`. Se agregan campos con valor por defecto; nunca se borran ni cambian de sentido. Una partida importada se limpia antes de usarse.
 
 ## Comprobar
-`npm run construir && npm run prueba`. `npm run humo` antes de publicar.
+`npm run construir && npm run prueba`. `npm run humo` antes de publicar. Si cambias vida, daño u oleadas de Las Anclas o La Grieta: `node tools/dificultad-modos.mjs`.
 
 ## Lo que no se negocia
 Sin internet, nada que se pague da ventaja, ninguna ciencia inventada presentada como real, y sin material ajeno.
