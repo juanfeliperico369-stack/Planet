@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm run construir && npm run prueba && npm run documentos
+      # Lo que se vende y lo de las tiendas no va en la página
+      - run: rm -rf dist/pago dist/tienda dist/pc dist/todo-el-proyecto.html
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with: { path: dist }

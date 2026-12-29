@@ -34,9 +34,9 @@
 | Nueve lenguas | Completado; falta revisión nativa |
 | Página oficial | Completado; se publica desde `main` |
 | APK de Android | Completado: firmada. Sin probar en un teléfono real |
-| Descarga para Windows, macOS y Linux | Completado como ZIP que abre en el navegador del equipo. Un ejecutable propio, no completado |
+| Descarga para Windows, macOS y Linux | Completado: la gratis es un ZIP que abre en el navegador; la de pago, un programa propio |
 | iPhone | En proceso: se instala desde Safari. App Store, no completado (pide Mac y cuenta) |
-| Steam, Epic, Microsoft, Amazon y GOG | No completado: la versión de pago está lista; faltan el ejecutable y las cuentas |
+| Steam, Epic, Microsoft, Amazon y GOG | En proceso: el programa de PC está hecho (`npm run pc`) y probado en Linux. Faltan abrirlo en Windows y Mac, las cuentas y los logros |
 | Un anuncio por nivel y desbloqueo de US$ 5 | En proceso: el juego ya los llama; faltan las cuentas del autor |
 | Donación | En proceso: falta el enlace |
 | Compartir la skill con los otros repositorios | Completado en `motorcity` y `Todo` |
@@ -76,6 +76,6 @@ Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Est
 | 5 | Treinta personas jugando y Discord | Autor, con los textos de la IA | Se sabe dónde se aburren |
 | 6 | Auditoría de otra IA y arreglo de lo que encuentre (fase 9) | Otra IA e IA | `docs/auditorias/PENDIENTES.md` sin graves |
 | 7 | Prueba cerrada en Google Play, con 12 personas durante 14 días | Autor | Google aprueba la producción |
-| 8 | Ejecutable de PC y página de Steam | IA y autor | La página está abierta dos meses antes de salir |
+| 8 | Ejecutable de PC (**completado el 29‑dic**) y página de Steam | IA y autor | La página está abierta dos meses antes de salir |
 | 9 | Estabilización total (fase 10) y lanzamiento | Los dos | Sale a la venta |
 | 10 | Expansión «La fila» | IA | Solo si la gente vuelve a jugar |

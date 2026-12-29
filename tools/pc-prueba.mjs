@@ -1,0 +1,11 @@
+// Abre el programa de Linux de verdad y revisa que juegue, guarde, recupere la partida y no salga a internet. Uso: npm run pc -- linux && xvfb-run -a node tools/pc-prueba.mjs
+import{readFileSync as lee,mkdtempSync,existsSync,rmSync}from'node:fs';import{tmpdir}from'node:os';import{createRequire}from'node:module';const{_electron}=createRequire('/opt/node22/lib/node_modules/')('playwright');
+const R=new URL('..',import.meta.url).pathname,J=JSON.parse(lee(R+'juego/juego.json')),C=mkdtempSync(tmpdir()+'/pc-'),mal=[],si=(b,t)=>{console.log(b?'✓':'✗',t);if(!b)mal.push(t)};
+const abre=async()=>{const a=await _electron.launch({executablePath:`${R}dist/pc/${J.titulo}-linux-x64/${J.id}`,args:['--no-sandbox'],env:{...process.env,XDG_CONFIG_HOME:C}}),p=await a.firstWindow();p.on('pageerror',e=>mal.push(e.message));await p.waitForSelector('.entradas button');return[a,p]};
+let[a,p]=await abre();si(await p.title()===J.titulo,'abre con su nombre');si(await p.evaluate(()=>typeof require==='undefined'&&typeof process==='undefined'),'el juego no toca el sistema');
+si(await a.evaluate(({net,session})=>new Promise(ok=>{const r=net.request({url:'https://example.com',session:session.defaultSession});r.on('error',()=>ok(true));r.on('response',()=>ok(false));r.end()})),'no sale a internet');
+si(await p.evaluate(()=>[...document.querySelectorAll('button')].some(b=>/salir|quit|exit|leave/i.test(b.textContent))),'tiene botón para salir');
+await p.evaluate(k=>localStorage.setItem(k,'"hola"'),J.id+'.prueba');await p.waitForTimeout(4600);const F=`${C}/${J.titulo}/partida.json`;si(existsSync(F)&&JSON.parse(lee(F)).datos[J.id+'.prueba']==='"hola"','guarda la partida en su archivo');await a.close();
+rmSync(`${C}/${J.titulo}/Local Storage`,{recursive:true,force:true});[a,p]=await abre();si(await p.evaluate(k=>localStorage.getItem(k),J.id+'.prueba')==='"hola"','trae la partida del archivo');if(process.argv[2])await p.screenshot({path:process.argv[2]});
+const fin=new Promise(ok=>a.on('close',()=>ok(true)));await p.locator('button',{hasText:/salir|quit|exit|leave/i}).last().click().catch(()=>0);si(await Promise.race([fin,new Promise(ok=>setTimeout(()=>ok(false),6000))]),'el botón cierra');await a.close().catch(()=>0);
+rmSync(C,{recursive:true,force:true});console.log(mal.length?'✗ '+mal.join('\n✗ '):'Programa en orden');process.exit(mal.length?1:0);
