@@ -29,6 +29,8 @@
 | Seguir mejorando y ampliando los dos juegos (29‑dic) | Completado: Planets At War 4.3.0 y Duo Blaster 1.2.0 |
 | Personajes a escala y con articulaciones (29‑dic) | Completado en la 5.0.0. Falta la opinión del autor |
 | Adaptar el RPG de acción con mazmorras y el roguelike de ráfagas (29‑dic) | Completado en la 5.0.0: Las Anclas y La Grieta. Solo mecánicas; nada del arte ni de los personajes de las referencias |
+| «Se siente muy robótico y sin alma»: personajes más vivos en detalles y animaciones (29‑dic) | Completado en la 5.1.0 en Planets At War. Falta la opinión del autor y llevarlo a Duo Blaster si le gusta |
+| Un mundo más vivo (29‑dic) | Completado en la 5.1.0: viento, huellas, animales, clima, sonido del lugar, rutinas y tráfico |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |

@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 29 de diciembre de 2026 · versión 5.0.0*
+*Al día: 29 de diciembre de 2026 · versión 5.1.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -56,7 +56,9 @@ Copia esto:
 | `juego/src/luz3d.js` | Cielo, mundo a pie y vuelo en 3D con ese motor |
 | `juego/src/vuelo.js` | Misiones en nave |
 | `juego/src/cuerpos.js` | Piezas, máquinas, guardianes y objetos en 3D |
-| `juego/src/figuras.js` | Los personajes: medidas del esqueleto, trajes, caras, armas y poses |
+| `juego/src/figuras.js` | Los personajes: medidas del esqueleto, piel, trajes, caras y armas |
+| `juego/src/vida.js` | Cómo se mueven y sienten: marcha, muelles, gestos, ánimo y caras (`Cuerpos.heroe`, `Cuerpos.emo`) |
+| `juego/src/vivo.js` | El mundo vivo: viento, animales, clima, sonido del lugar, frases con su voz, rutina de las máquinas, mantas y convoy |
 | `juego/src/naves.js` | Naves, nodriza, torretas y cabina en 3D |
 | `juego/src/rutas.js`, `expedicion.js` | Expedición, códigos y Aula: reglas y pantallas |
 | `juego/src/progreso.js` | Reglas de los dos modos: niveles, equipo, premios, habilidades y validación |

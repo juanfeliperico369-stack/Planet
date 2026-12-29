@@ -23,7 +23,9 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Personaje, gente, máquinas y objetos en 3D | `juego/src/cuerpos.js` |
 | Naves, torretas y cabina por dentro en 3D | `juego/src/naves.js` |
 | Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
-| Personajes: medidas, trajes, caras, armas y poses | `juego/src/figuras.js` |
+| Personajes: medidas, trajes, caras y armas | `juego/src/figuras.js` |
+| Personajes: marcha, gestos, ánimo y caras (`Cuerpos.emo(u,'feliz',2)`) | `juego/src/vida.js` |
+| Mundo vivo: viento, animales, clima, sonido del lugar, frases (`this.dice(u,k)`), mantas y convoy | `juego/src/vivo.js`. No puede cambiar las reglas: `humo` lo revisa |
 | Reglas de Las Anclas y La Grieta (niveles, equipo, premios) | `juego/src/progreso.js` |
 | Salas, oleadas y botín de los dos modos | `juego/src/salas.js` |
 | Combate de cada modo y sus pantallas | `juego/src/anclas.js`, `grieta.js` y `modos.js` |
