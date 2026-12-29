@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 28 de diciembre de 2026 · versión 4.0.1*
+*Al día: 29 de diciembre de 2026 · versión 4.1.0*
 
 ## 0. Prompt para la IA que sigue
 Copia esto:
@@ -24,6 +24,7 @@ Copia esto:
 ## 2. Lo comprobado
 - `npm run prueba`: todo en orden en nueve lenguas, economía y cien niveles.
 - `npm run humo`: sin errores en celular y PC simulados. El piloto automático superó los niveles 1, 3, 5, 6, 7, 9, 10 y 45. En el 2, el 20 y el 62 no terminó a tiempo; no hubo error, pero conviene que una persona los juegue.
+- `npm run luz`: veintitrés escenas de las diez eras, sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software: **la fluidez de la luz en una tarjeta de verdad no se ha medido**.
 - **No comprobado:** teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
 
 ## 3. Comandos
@@ -32,6 +33,7 @@ Copia esto:
 | `npm run construir` | Arma `dist/` | 1 s |
 | `npm run prueba` | Textos, guardado, equilibrio y niveles | Unos segundos |
 | `npm run humo` | Abre el juego en Chromium y recorre las pantallas | Menos de 1 min |
+| `npm run luz` | Dibuja escenas reales con el motor de luz y revisa que no falle | Menos de 1 min |
 | `npm run documentos` | Ganancias y todo el proyecto en `dist/todo-el-proyecto.html` | 1 s |
 | `node tools/iconos.mjs` | Iconos y láminas de la página | 20 s |
 
@@ -42,6 +44,8 @@ Copia esto:
 | `juego/src/datos.js` | Eras, misiones, armas, ciencia, edificios y cosméticos |
 | `juego/src/estado.js` | Partida, economía, potencias y premios |
 | `juego/src/suelo.js` | Incursiones a pie, desde arriba y en primera persona |
+| `juego/comun/luz.js` | Motor de luz: materiales, resplandor, oclusión, ACES, etalonaje. Igual en los dos juegos |
+| `juego/src/luz3d.js` | Cielo, mundo a pie y vuelo en 3D con ese motor |
 | `juego/src/vuelo.js` | Misiones en nave |
 | `juego/src/pixel.js`, `dibujo.js` | Sprites en pixel, viñetas y planetas |
 | `juego/src/pantallas.js` | Menús, planeta, galaxia, ciencia, hangar y crónica |
@@ -50,6 +54,7 @@ Copia esto:
 | `android/` | La app |
 
 ## 5. Cuidados
+- El dibujo clásico no se borra: es el respaldo cuando no hay WebGL2, cuando la tarjeta falla o cuando la persona elige calidad baja. Lo que informa se dibuja en los dos.
 - La partida vive en `planetsatwar.v4`. No cambies la llave ni borres campos: se agregan con valor por defecto.
 - Una línea de texto nueva va en `claves.txt` y en las nueve lenguas; la prueba falla si falta una.
 - La política de contenido bloquea toda conexión. Es a propósito.

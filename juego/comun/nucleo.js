@@ -48,7 +48,7 @@ const vibra=n=>{if(A.vibra&&navigator.vibrate)try{navigator.vibrate(n)}catch(e){
 
 /* ---------- Reloj: paso fijo, calidad que se acomoda sola al equipo ---------- */
 const Reloj={escena:null,fino:1,_ms:16,_ac:0,_t:0,
-  poner(e){Reloj.escena=e;Reloj._ac=0;Control.limpiar()},
+  poner(e){const v=Reloj.escena;if(v&&v!==e&&v.libera)v.libera();Reloj.escena=e;Reloj._ac=0;Control.limpiar()},
   arrancar(){const D=1/60;const f=t=>{requestAnimationFrame(f);const dt=min(.1,(t-Reloj._t)/1000);Reloj._t=t;Control.mando();const e=Reloj.escena;if(!e||document.hidden)return;
     if(dt<.09&&dt>0){Reloj._ms+=(dt*1000-Reloj._ms)*.04;if(A.calidad==='auto'){if(Reloj._ms>25)Reloj.fino=max(.5,Reloj.fino-.004);else if(Reloj._ms<17.6)Reloj.fino=min(1,Reloj.fino+.0008)}else Reloj.fino=A.calidad==='alta'?1:.55}
     if(!e.pausa&&!dialogo.abiertos){Reloj._ac=min(.1,Reloj._ac+dt*(e.vel||A.velocidad));while(Reloj._ac>=D){e.paso(D);Reloj._ac-=D;if(Reloj.escena!==e)return}}

@@ -42,6 +42,30 @@
 | Compartir la skill con los otros repositorios | Completado en `motorcity` y `Todo` |
 | Expansiones grandes | No completado: hay propuestas |
 
+## La luz (pedido del 29‑dic)
+Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Estado: **Completado** en el código. **En proceso:** medir la fluidez en celulares y computadores reales.
+
+| Recurso | Cómo quedó aquí |
+|---|---|
+| Ruido procedural | Relieve, manchas, nubes y grano |
+| Mapa de normales, de rugosidad y texturas PBR | Seis materiales hechos con código: papel, roca, metal, hielo, tierra y tejido vivo |
+| Oclusión ambiental | En pantalla y en cada material |
+| Cielo y paisaje HDRI panorámico de alto contraste | Panorama de alto rango hecho con código, uno por era; también ilumina |
+| Sombras direccionales suaves | Completado |
+| Reflejo planar | Charcos y suelos mojados |
+| Dispersión subsuperficial | Seres vivos, hielo y plantas |
+| Partículas | Polvo, chispas, brasas y estelas, con luz |
+| Luz y niebla volumétrica | Completado |
+| Ciclo de día y noche | Cuatro minutos por vuelta |
+| Desenfoque de movimiento | Leve; se apaga con «calma» |
+| Etalonaje y mapeo de tonos ACES | Uno por era |
+| Geometría procedural | Mundo, naves, nodriza, rocas y figuras |
+| Dispersión atmosférica | Completado |
+| Nubes volumétricas | Cielo y nebulosas |
+| Cáustica | Suelos con agua |
+| Luz de borde fría | Completado |
+| Resplandor emisivo | Completado |
+
 ## Lo que sigue
 | Paso | Qué | Quién | Se cierra cuando |
 |---|---|---|---|
