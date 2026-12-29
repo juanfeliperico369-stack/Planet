@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 29 de diciembre de 2026 · versión 4.2.0*
+*Al día: 29 de diciembre de 2026 · versión 4.3.0*
 
 ## 0. Prompt para la IA que sigue
 Copia esto:

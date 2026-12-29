@@ -21,6 +21,7 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Incursión, cenital o en primera persona | `juego/src/suelo.js` |
 | Naves | `juego/src/vuelo.js` |
 | Personaje, gente, máquinas y objetos en 3D | `juego/src/cuerpos.js` |
+| Naves, torretas y cabina por dentro en 3D | `juego/src/naves.js` |
 | Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
 | Viñetas y planetas | `juego/src/dibujo.js` |
 | Menús | `juego/src/pantallas.js` |

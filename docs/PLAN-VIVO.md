@@ -81,3 +81,6 @@ Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Est
 | 8 | Ejecutable de PC (**completado el 29‑dic**) y página de Steam | IA y autor | La página está abierta dos meses antes de salir |
 | 9 | Estabilización total (fase 10) y lanzamiento | Los dos | Sale a la venta |
 | 10 | Expansión «La fila» | IA | Solo si la gente vuelve a jugar |
+
+## Naves en 3D (29‑dic)
+Pedido: «modela en 3d el personaje no así como un plano» y «sigue». Estado: **Completado** en la 4.2.0 (personaje, gente, máquinas y objetos) y la 4.3.0 (naves, nodriza y cabina). Duo Blaster 1.2.0 también quedó publicado. **Pendiente:** fluidez en un celular real.
