@@ -10,13 +10,13 @@ function sistemas(sem){const r=Azar(sem),fijos=[['Terranova','hogar',.5,.52,1],[
 /* Rutas: cada sistema se une a sus tres vecinos más cercanos. */
 const vecinos=(l,s)=>l.filter(o=>o!==s).sort((a,b)=>hyp(a.x-s.x,a.y-s.y)-hyp(b.x-s.x,b.y-s.y)).slice(0,3);
 function nueva(){const sem=(Date.now()^Math.random()*1e9)>>>0,s={v:4,sem,nivel:1,xp:0,rango:1,puntos:0,at:{vida:0,dano:0,vel:0,suerte:0},luces:0,res:{cr:180,en:60,mi:90,al:80,ci:20},sis:sistemas(sem),fac:[{rel:44},{rel:57},{rel:27}],flota:6,pob:1200,moral:72,ciclo:1,
-  precios:{mi:3,al:2.4,ci:7,en:2},tec:{},armas:[0],arma:[0,0],tiene:{t:[0],n:[0],p:[0]},lleva:{t:0,n:0,p:0},decide:{},luz:0,muro:0,vistas:{},cron:[],fallos:0,record:0,final:null,todo:false,stats:{apagados:0,rescates:0,batallas:0,hechas:0}};
+  precios:{mi:3,al:2.4,ci:7,en:2},tec:{},armas:[0],arma:[0,0],tiene:{t:[0],n:[0],p:[0]},lleva:{t:0,n:0,p:0},decide:{},luz:0,muro:0,vistas:{},cron:[],fallos:0,record:0,exp:null,retos:{},aula:{},historia:false,final:null,todo:false,stats:{apagados:0,rescates:0,batallas:0,hechas:0}};
   const t=s.sis[0];t.obras[4]={k:'solar',l:1};t.obras[5]={k:'habitat',l:1};t.obras[6]={k:'huerto',l:1};t.obras[7]={k:'mina',l:1};return s}
 function cargar(){const x=Bodega.lee(LLAVE);if(x&&x.v===4&&Array.isArray(x.sis))S=Object.assign(nueva(),x);return!!S}
 const guardar=()=>S&&Bodega.guarda(LLAVE,S);
 function importar(t){const x=descifra(t);if(!x||x.v!==4||!Array.isArray(x.sis)||x.sis.length<8||!x.res||typeof x.nivel!=='number')throw Error('no vale');
   /* Una partida ajena es dato, no código: los nombres se limpian y los números se comprueban. */
-  for(const s of x.sis)s.n=String(s.n).replace(/[<>&"]/g,'').slice(0,24);for(const k in x.res)x.res[k]=+x.res[k]||0;S=Object.assign(nueva(),x);guardar()}
+  for(const s of x.sis)s.n=String(s.n).replace(/[<>&"]/g,'').slice(0,24);for(const k in x.res)x.res[k]=+x.res[k]||0;x.retos=Object.fromEntries(Object.entries(x.retos||{}).filter(([k,v])=>/^E1-[0-9A-Z]{6}$/.test(k)&&Number.isFinite(v)).slice(-40));x.aula=Object.fromEntries(Object.keys(x.aula||{}).filter(k=>/^\d$/.test(k)).map(k=>[k,1]));if(!validaExp(x.exp))x.exp=null;S=Object.assign(nueva(),x);guardar()}
 const tec=k=>TECS.reduce((a,t)=>a+(S.tec[t.id]&&t.k===k?t.v:0),0);
 const mios=()=>S.sis.filter(s=>s.dueno===0);
 const capa=()=>300+mios().reduce((a,s)=>a+s.obras.reduce((b,o)=>b+(o&&o.k==='almacen'?OBRAS.almacen.cap*o.l:0),0),0);

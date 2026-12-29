@@ -10,13 +10,13 @@ obj: Machines shut down|Fighters|Fragments|Route cleared|Rescued|Rings|Seconds|S
 edi: Solar farm|Mine|Garden|Laboratory|Habitat|Market|Storehouse|Forest|Shield|Shipyard
 edd: Gives energy. Works better close to the star.|Digs up minerals and wears down the ecology.|Gives food. Depends on the ecology.|Gives science and uses energy.|More people and more taxes.|Gives credits every cycle.|Stores more of everything.|Restores the world's ecology.|Defends against attacks.|Adds ships to the fleet.
 kla: Home world|Mineral world|Ruins|Habitable world|Asteroid belt|Frozen world|Sunny world|Anomaly
-mod: More power|Faster fire|More health|Heal on shutdown|Light feet|Double shot|Ricochet|Chill|Magnet|More shield|Extra pulse|Critical hit|Fury
+mod: More power|Faster fire|More health|Heal on shutdown|Light feet|Double shot|Ricochet|Chill|Magnet|More shield|Extra pulse|Critical hit|Fury|Chain|Satellite|Recharge|Thorns|Second wind
 tec: Terrace farming|Compact fusion|Living soil|Shared climate|Orbital forge|Double hull|Plasma sail|Lighthouse cannon|Tide maps|Common tongue|Archive of the First Ones|Orbits of Janus|Woven suit|Reflex|Prism|Long echo
 ev: Food ran out: morale drops.|Energy ran out: production is halved.|{0} expands to {1}.|{0} declares war on you.|{0} accepts peace.|{0} struck {1}.|{0} held off an attack.|You made a decision in {0}.|You explored {0}.|New colony: {0}.|You learned {0}.
 fi: Share the orbit|Give the place back|Close the door
 eras: A house with sun|The moon's scar|The museum of worlds|The forest that listens|What's left of the loser|The admiral who doesn't sleep|Sun for sale|Those left in the dark|The war of the planets|A place in the sun
 armas: Pulse|Burst|Fan|Needle|Ember|Boomerang|Ricochet|Thunder|Swarm|Anchor
-ayudaTxt: Make your way through a hundred levels. Some you play on foot, some in your ship, and some you win with your economy or your word.|On foot you can see the world from above or in first person. Switch whenever you like.|On Planet you build. Each level you clear ends a cycle: things are produced and used up, and the other powers make their moves.|In Galaxy you explore, trade, sign treaties or fight. What you decide changes the ending.|In Settings you can slow the game down, turn off damage, enlarge the buttons and change the keys.
+ayudaTxt: Make your way through a hundred levels. Some you play on foot, some in your ship, and some you win with your economy or your word.|On foot you can see the world from above or in first person. Switch whenever you like.|On Planet you build. Each level you clear ends a cycle: things are produced and used up, and the other powers make their moves.|In Galaxy you explore, trade, sign treaties or fight. What you decide changes the ending.|In Settings you can slow the game down, turn off damage, enlarge the buttons and change the keys.|In Expedition you choose your path. Today's challenge and the codes give everyone the same floors, with no internet.
 guiaTactil: Left stick: move. Right stick: aim or turn.|You fire on your own when there is a target. You can change that in Settings.|The yellow arrow shows where to go. The eye button changes the view.
 guiaTeclas: WASD or arrows to move. Mouse to aim and fire.|Shift: dash. E: pulse. Q: swap weapon. V: change view. Esc: pause.|The yellow arrow shows where to go.
 h1a: Terranova, year 212 of the colony. The harvests are drying up and nobody wants to say why.|It isn't the weather. I measured the star three times: it shines a little brighter every year. Our warm spot is drifting outward.|I need someone who can see further than I do. The old machines in the valley have woken up. Start there.
@@ -71,3 +71,18 @@ s5: A distant signal asks you to turn the whole antenna toward it.|Listen|Save t
 s6: There is a rich vein under the children's park.|Open the mine|Leave the park
 s7: Sool asks for food for a sick forest.|Share|Sell the food
 s8: Young pilots want to join the fleet before their time.|Train them|Send them to study with Astra
+exp: Choose your path floor by floor. A guardian waits every five floors.|Free expedition|With your own gear and rank, along new paths every time.|Start|You have an expedition in progress. Starting another one loses it.|Today's challenge|The same for everyone, with the same gear. It changes every day and needs no internet.|Challenge code|Type the code you were given and play the same floors.|My challenges|points|End it|The expedition closes and you receive the lights you earned.|Choose a path.|There are no side roads here.|Elite|Best|This code repeats the same floors on any device.
+pr: Reward: one module|Reward: a lot of health back|Reward: lights|Reward: two modules|Reward: one module and half your health
+md: Your shots do 22% more damage.|You fire 16% faster.|20% more health.|You heal every eight machines shut down.|You move faster.|One more shot each time.|Your bullets bounce off walls one more time.|Your hits slow machines down.|Nearby items come to you.|40% more shield.|One more pulse to use.|10% more double hits.|With low health you do 50% more damage.|Each hit jumps to another machine nearby.|It circles you and knocks bullets down.|Your shield returns sooner and faster.|When you get hit, you hit whoever is close.|When you fall, you get up once.
+hist: How do you want to play?|The whole game|Combat, economy and story.|Story only|You can clear combat without fighting. Change it anytime in the menu.|Clear without fighting
+au: Classroom|Ten ideas from real science that hold this story up. Read the card and answer.|Opens when you clear level {0}.|Answer|Review|That's it!|Almost. Here's the clue.
+q1: Why does the habitable zone move outwards?|Because the star shines brighter as it ages|Because the planets spin more slowly|Because moons push it
+q2: According to those calculations, how could Earth's orbit be shifted?|With many close passes by a large body|With rockets at the North Pole|By slowing its rotation
+q3: Which planets seem to have disrupted the others when they moved?|Jupiter and Saturn|Venus and Mars|Mercury and Neptune
+q4: What connects the roots of many trees?|Fungi|Insects|Underground rivers
+q5: What happens to a small body inside the Roche limit?|Tides pull it apart|It freezes|It is flung into space
+q6: What had Petrov's screen really seen?|Sunlight reflected off clouds|A comet|A lost plane
+q7: If a planet is three times farther away, how much light does it get?|One ninth|One third|One half
+q8: What would keep a rogue planet's ocean liquid?|Heat from its radioactive rocks|Light from another star|The wind of space
+q9: What does the Moon do while it raises the tides?|It drifts away a few centimetres a year|It comes closer a few centimetres a year|It spins faster and faster
+q10: What do Janus and Epimetheus do when they get close?|They swap lanes|They crash and merge|They part forever

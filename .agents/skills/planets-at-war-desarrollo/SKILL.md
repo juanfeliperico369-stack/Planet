@@ -20,11 +20,15 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Precios, producción, potencias y premios | `juego/src/estado.js` |
 | Incursión, cenital o en primera persona | `juego/src/suelo.js` |
 | Naves | `juego/src/vuelo.js` |
+| Personaje, gente, máquinas y objetos en 3D | `juego/src/cuerpos.js` |
+| Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
 | Viñetas y planetas | `juego/src/dibujo.js` |
 | Menús | `juego/src/pantallas.js` |
 
 ## La luz
 `juego/comun/luz.js` es el motor (igual en los dos juegos) y `juego/src/luz3d.js` lo usa. `Luz.lista()` dice si se puede; si no, se ve el dibujo clásico, que nunca se borra. Si cambias un dibujo que informa, cámbialo en los dos. Comprueba con `npm run luz [carpeta]`, que también guarda capturas.
+
+**Los cuerpos** son modelos 3D con huesos, nunca siluetas con grosor: el autor lo pidió así. `Forma.masa`, `torno`, `tubo` y `cano` hacen las piezas; `hueso` y `dobla` las mueven. Miran hacia +z y miden una unidad de alto. `figura` (píxeles) queda solo para el dibujo clásico.
 
 ## Guardado
 Llave `planetsatwar.v4`. Se agregan campos con valor por defecto; nunca se borran ni cambian de sentido. Una partida importada se limpia antes de usarse.

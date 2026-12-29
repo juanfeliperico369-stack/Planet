@@ -1,5 +1,5 @@
 # Planets At War · plan vivo
-*Al día: 28 de diciembre de 2026. Una línea por pedido, con su estado. El plan cambia: se vuelve atrás cuando haga falta.*
+*Al día: 29 de diciembre de 2026. Una línea por pedido, con su estado. El plan cambia: se vuelve atrás cuando haga falta.*
 
 ## Las diez fases
 | # | Fase | Estado | Qué dejó |
@@ -25,6 +25,8 @@
 | Roguelite y contenido que no se acaba | Completado: Expedición y niveles después del cien |
 | Mundo abierto | En proceso: la galaxia se explora con libertad por mapa. No es un mundo continuo que se camine de punta a punta |
 | Cooperativo | En proceso: el juego de a dos vive en Duo Blaster |
+| Personaje modelado en 3D y no como un plano (29‑dic) | Completado: personaje, manos, gente, máquinas, guardianes, objetos y hangar |
+| Seguir mejorando y ampliando los dos juegos (29‑dic) | En proceso: Planets At War 4.2.0 hecha; sigue Duo Blaster 1.2.0 |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |

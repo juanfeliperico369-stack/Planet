@@ -36,7 +36,7 @@ const TECS=[
 /* Armas: daño, cadencia, velocidad, balas, dispersión y rasgo */
 const ARMAS=[{d:11,c:.2,v:13},{d:6,c:.085,v:14,s:.09},{d:8,c:.62,v:12,n:6,s:.34},{d:44,c:.8,v:26,at:4},{d:30,c:.7,v:7.5,ex:1.5,t:.24},{d:17,c:.5,v:10,vu:1,at:9},{d:7,c:.1,v:16,re:2},{d:52,c:1,v:6,ex:2.3,t:.26,s:.05},{d:11,c:.34,v:9,n:3,s:.5,gu:1},{d:15,c:.16,v:17,at:2,s:.03}];
 /* Módulos de expedición: se eligen de a uno y duran la partida */
-const MODS=['fuerza','ritmo','piel','venda','pies','doble','rebote','frio','iman','escudo','eco','critico','iman2','furia'].filter(x=>x!=='iman2');
+const MODS=['fuerza','ritmo','piel','venda','pies','doble','rebote','frio','iman','escudo','eco','critico','furia','cadena','satelite','recarga','espinas','aliento'];
 /* Cosméticos: se ganan en la era indicada (nivel) o se compran con luces. Colores [principal, detalle, visor] */
 const TRAJES=[['Terranova',0,'#f0644b','#f6e3b5','#5cc4c0'],['Helix',11,'#c9c3b4','#6b7190','#f2a34e'],['Asterion',21,'#a3543f','#e9a55f','#5cc4c0'],['Verdia',31,'#2f8f6b','#b9cf73','#f3d36b'],['Nox',41,'#4b3a63','#8d6f86','#f0644b'],['Kryon',51,'#5b7fb5','#dfe9ee','#ef5a5a'],['Solara',61,'#e0713f','#f7cf78','#2f7f83'],['Erebos',71,'#1d3a5c','#6fb7c9','#c58cf0'],['Ancla',81,'#2a2a33','#f0844b','#fff'],['Jano',91,'#2f7f83','#f0644b','#f6e3b5'],['Medellín',16,'#1f9d55','#ffd23f','#e4572e'],['Eco',100,'#f3eee2','#c58cf0','#05070f']];
 const NAVES=[['Colibrí',0,0],['Helix',14,1],['Faro',24,2],['Semilla',34,3],['Nox',44,4],['Varek',54,5],['Heraldo',64,6],['Hondura',74,7],['Yunque',84,8],['Epimeteo',97,9]];

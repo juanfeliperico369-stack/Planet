@@ -23,7 +23,7 @@ Quieres salvar tu mundo y descubres que está en el lugar de otro.
 | Planeta | Panorámica | Construir y mantener el equilibrio |
 | Galaxia | Mapa | Explorar, colonizar, comerciar, pactar o pelear |
 | Crónica | Novela gráfica y texto | Leer lo vivido |
-| Expedición | Cenital o primera persona | Pisos al azar, módulos que se acumulan y un récord |
+| Expedición | Cenital o primera persona | Se elige el camino piso a piso, los módulos se acumulan y hay reto del día y retos por código |
 
 ## Las diez misiones de cada era
 Incursión, caza, fragmentos, entrega, escolta, rescate, carrera de aros, tratado, resistir y guardián. Algunas eras cambian una por nave nodriza. El mundo, los rivales y la dificultad cambian con la era.
@@ -69,7 +69,7 @@ Compartir es el canónico: de ahí nace Duo Blaster.
 - **Luz:** la energía cae con el cuadrado de la distancia a la estrella, como en la realidad.
 - **Ecología:** minar la baja y el bosque la sube; el huerto rinde según ella.
 - **Potencias:** Astra Union, Verdant Collective y Kryon Remnant se expanden, declaran guerras y firman la paz.
-- **Armas:** diez. **Ciencia:** dieciséis avances en cuatro ramas. **Módulos de expedición:** trece.
+- **Armas:** diez. **Ciencia:** dieciséis avances en cuatro ramas. **Módulos de expedición:** dieciocho. **Máquinas:** once y un guardián con firma propia por mundo. **Aula:** diez preguntas de ciencia real.
 - **Cosméticos:** trajes, naves y estilos de dibujo. Cada uno se gana en un nivel y tiene su lugar en la historia. Comprarlo solo lo adelanta.
 
 Los números exactos viven en `juego/src/datos.js`. Si este texto y el código difieren, manda el código.
