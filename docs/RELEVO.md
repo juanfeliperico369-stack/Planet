@@ -26,7 +26,7 @@ Copia esto:
 - `npm run prueba`: todo en orden en nueve lenguas, economía y cien niveles.
 - `npm run humo`: sin errores en celular y PC simulados. El piloto automático superó los niveles 1, 3, 5, 6, 7, 9, 10 y 45. En el 2, el 20 y el 62 no terminó a tiempo; no hubo error, pero conviene que una persona los juegue.
 - `npm run luz`: veintitrés escenas de las diez eras, sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software.
-- `npm run luz-tiempo`: En una tarjeta de Apple virtual (la que presta GitHub), cada cuadro tarda de 12 a 15 ms en tamaño de celular con el nivel 2, y de 17 a 24 ms en 1920 × 1080 con el nivel 3. **Falta un celular real.**
+- `npm run luz-tiempo`: En una tarjeta de Apple virtual (la que presta GitHub) va entre 56 y 60 cuadros por segundo en las cuatro escenas, en tamaño de celular y en 1920 × 1080, con los tres niveles; una sola toma bajó a 35, justo la primera, mientras se preparaban los sombreadores. **Falta un celular real.**
 - **No comprobado:** teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
 
 ## 3. Comandos

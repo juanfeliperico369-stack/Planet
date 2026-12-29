@@ -43,7 +43,7 @@
 | Expansiones grandes | No completado: hay propuestas |
 
 ## La luz (pedido del 29‑dic)
-Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Estado: **Completado** en el código. **En proceso:** medir la fluidez en un celular real. En una tarjeta de Apple virtual (la que presta GitHub), cada cuadro tarda de 12 a 15 ms en tamaño de celular con el nivel 2, y de 17 a 24 ms en 1920 × 1080 con el nivel 3.
+Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Estado: **Completado** en el código. **En proceso:** medir la fluidez en un celular real. En una tarjeta de Apple virtual (la que presta GitHub) va entre 56 y 60 cuadros por segundo en las cuatro escenas, en tamaño de celular y en 1920 × 1080, con los tres niveles; una sola toma bajó a 35, justo la primera, mientras se preparaban los sombreadores.
 
 | Recurso | Cómo quedó aquí |
 |---|---|
