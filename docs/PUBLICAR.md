@@ -19,7 +19,7 @@ El juego ya se puede agregar a la pantalla de inicio desde Safari. Para la App S
 ## Steam, Epic, GOG, Microsoft y Amazon
 `npm run construir && npm run pc` arma el programa propio de PC con la versión de pago, sin anuncios ni tienda. Sale en `dist/pc/`, un ZIP por sistema: Windows (normal y ARM), Linux y Steam Deck, y Mac (Apple e Intel). Para armar uno solo: `npm run pc -- windows`.
 
-`npm run pc-prueba` abre el de Linux de verdad y revisa que guarde, recupere la partida y no salga a internet. **Los de Windows y Mac se arman, pero nadie los ha abierto todavía.**
+`npm run pc-prueba` abre el programa de verdad y revisa que guarde, recupere la partida y no salga a internet. El flujo «Equipos» de GitHub lo hace en Windows, Mac (Apple) y Linux. **Windows ARM y Mac Intel se arman, pero no se han abierto.**
 
 - **Nunca se publican en la página ni se suben al repositorio.** Es lo que se vende.
 - **Partida en la nube de Steam:** en Steamworks, Auto-Cloud, archivo `partida.json` en `%APPDATA%\Planets At War` (Windows), `~/.config/Planets At War` (Linux) o `~/Library/Application Support/Planets At War` (Mac).

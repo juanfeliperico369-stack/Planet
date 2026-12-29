@@ -1,0 +1,40 @@
+# Abre el programa de PC en Windows, Mac y Linux de verdad y mide la luz en cada equipo. No deja ningún archivo para descargar.
+name: Equipos
+on:
+  workflow_dispatch:
+  push:
+    paths: ['pc/**', 'tools/pc*.mjs', 'tools/luz-tiempo.mjs', '.github/workflows/equipos.yml', 'juego/comun/luz.js']
+permissions:
+  contents: read
+concurrency:
+  group: equipos-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  abrir:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, k: windows }
+          - { os: macos-latest, k: mac }
+          - { os: ubuntu-latest, k: linux }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    defaults: { run: { shell: bash } }
+    env: { SIN_ZIP: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          mkdir -p ../herramientas && cd ../herramientas && npm init -y >/dev/null && npm i --silent playwright
+          npx playwright install chromium
+          node -p "'PLAYWRIGHT='+require('path').resolve('x.js')" >> "$GITHUB_ENV"
+      - run: npm run construir
+      - run: npm run pc -- ${{ matrix.k }}
+      - if: runner.os != 'Linux'
+        run: node tools/pc-prueba.mjs
+      - if: runner.os == 'Linux'
+        run: xvfb-run -a node tools/pc-prueba.mjs
+      - if: always()
+        run: node tools/luz-tiempo.mjs

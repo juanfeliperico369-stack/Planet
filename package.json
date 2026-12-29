@@ -14,6 +14,7 @@
     "luz": "node tools/luz.mjs",
     "pc": "node tools/pc.mjs",
     "pc-prueba": "xvfb-run -a node tools/pc-prueba.mjs",
+    "luz-tiempo": "node tools/luz-tiempo.mjs",
     "documentos": "node tools/ganancias.mjs && node tools/compendio.mjs"
   }
 }
