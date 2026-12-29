@@ -17,7 +17,16 @@
 El juego ya se puede agregar a la pantalla de inicio desde Safari. Para la App Store se envuelve `dist/tienda/index.html` en un WKWebView con Xcode. **No está hecho**: necesita un Mac y la cuenta de Apple.
 
 ## Steam, Epic, GOG, Microsoft y Amazon
-`dist/pago/index.html` es la versión sin anuncios ni tienda. Para Steam falta envolverla en un ejecutable propio (Electron o Tauri) y conectar los logros. **No está hecho.** Los ZIP de la página abren el juego en una ventana del navegador del equipo: sirven para la web, no para Steam.
+`npm run construir && npm run pc` arma el programa propio de PC con la versión de pago, sin anuncios ni tienda. Sale en `dist/pc/`, un ZIP por sistema: Windows (normal y ARM), Linux y Steam Deck, y Mac (Apple e Intel). Para armar uno solo: `npm run pc -- windows`.
+
+`npm run pc-prueba` abre el de Linux de verdad y revisa que guarde, recupere la partida y no salga a internet. **Los de Windows y Mac se arman, pero nadie los ha abierto todavía.**
+
+- **Nunca se publican en la página ni se suben al repositorio.** Es lo que se vende.
+- **Partida en la nube de Steam:** en Steamworks, Auto-Cloud, archivo `partida.json` en `%APPDATA%\Planets At War` (Windows), `~/.config/Planets At War` (Linux) o `~/Library/Application Support/Planets At War` (Mac).
+- **Windows sin firma** muestra un aviso azul fuera de Steam. Dentro de Steam no. Un certificado propio se compra aparte.
+- **Mac** pide firma y notarización de Apple (cuenta de US$ 99 al año). Sin eso, el sistema bloquea la primera apertura.
+- **Falta:** las cuentas del autor y los logros de Steam, que necesitan el número de aplicación que da Steam.
+- Los ZIP pequeños de la página son la versión gratis y abren en el navegador del equipo.
 
 ## Cada versión nueva
 1. Sube `version` en `package.json`.

@@ -18,7 +18,8 @@ Copia esto:
 | Página oficial en español e inglés | Lista. Sale sola con cada cambio en `main` |
 | Android | APK y AAB firmadas. **Sin probar en un teléfono real** |
 | PC (ZIP para Windows, macOS y Linux) | Lista. **Sin probar en esos sistemas** |
-| iPhone y Steam | Sin empaquetar (`PUBLICAR.md`) |
+| Programa de PC de pago | Listo con `npm run pc`. Probado en Linux; **sin abrir en Windows ni Mac** |
+| iPhone | Sin empaquetar (`PUBLICAR.md`) |
 | Anuncios y compras | El puente existe. Faltan las cuentas del autor |
 
 ## 2. Lo comprobado
@@ -34,6 +35,8 @@ Copia esto:
 | `npm run prueba` | Textos, guardado, equilibrio y niveles | Unos segundos |
 | `npm run humo` | Abre el juego en Chromium y recorre las pantallas | Menos de 1 min |
 | `npm run luz` | Dibuja escenas reales con el motor de luz y revisa que no falle | Menos de 1 min |
+| `npm run pc` | Arma los programas de PC de pago en `dist/pc/` | 15 s por sistema |
+| `npm run pc-prueba` | Abre el de Linux y lo revisa | 20 s |
 | `npm run documentos` | Ganancias y todo el proyecto en `dist/todo-el-proyecto.html` | 1 s |
 | `node tools/iconos.mjs` | Iconos y láminas de la página | 20 s |
 
@@ -51,9 +54,11 @@ Copia esto:
 | `juego/src/pantallas.js` | Menús, planeta, galaxia, ciencia, hangar y crónica |
 | `juego/textos/` | `claves.txt` y un archivo por lengua, alineados por posición |
 | `web/` | La página, el arte y la APK |
+| `pc/` | El programa de PC. Igual en los dos juegos |
 | `android/` | La app |
 
 ## 5. Cuidados
+- `dist/pago`, `dist/tienda`, `dist/pc` y el compendio no van en la página: `pruebas.yml` los quita antes de publicar.
 - El dibujo clásico no se borra: es el respaldo cuando no hay WebGL2, cuando la tarjeta falla o cuando la persona elige calidad baja. Lo que informa se dibuja en los dos.
 - La partida vive en `planetsatwar.v4`. No cambies la llave ni borres campos: se agregan con valor por defecto.
 - Una línea de texto nueva va en `claves.txt` y en las nueve lenguas; la prueba falla si falta una.

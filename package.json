@@ -12,6 +12,8 @@
     "dificultad": "node tools/dificultad.mjs",
     "fluidez": "node tools/fluidez.mjs",
     "luz": "node tools/luz.mjs",
+    "pc": "node tools/pc.mjs",
+    "pc-prueba": "xvfb-run -a node tools/pc-prueba.mjs",
     "documentos": "node tools/ganancias.mjs && node tools/compendio.mjs"
   }
 }
