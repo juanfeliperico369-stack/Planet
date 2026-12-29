@@ -21,12 +21,15 @@ Unbounded para títulos y Sofia Sans Semi Condensed para leer. En japonés, chin
 | Dónde | Estilo |
 |---|---|
 | Portada, planetas y viñetas | Vectorial de papel |
-| Incursión desde arriba | Pixel |
-| Incursión en primera persona | 3D por rayos |
-| Naves | 3D de caras planas |
+| Incursión desde arriba | Pixel con volumen y luz. En calidad baja, pixel plano |
+| Incursión en primera persona | 3D con materiales y luz. En calidad baja, 3D por rayos |
+| Naves | 3D de caras planas, con luz y paneles |
 | Crónica | Texto |
 
 Los une la paleta. Quien juega puede cambiar el estilo de dibujo: Papel, Tinta, Plano, Fanzine y Hielo.
+
+## La luz
+La luz sirve al papel, no lo reemplaza: contornos de tinta, planetas de círculos y figuras de píxel siguen ahí, ahora con volumen. Todo se calcula con código, sin imágenes. Si algo impide leer un rival, un disparo o un aviso, se baja la luz. La tabla de recursos está en `PLAN-VIVO.md`.
 
 ## Sonido
 La música se genera al jugar: cada era tiene su escala, su tono y su velocidad. El combate agrega pulso. No hay archivos de audio.
