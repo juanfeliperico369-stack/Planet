@@ -1,6 +1,6 @@
 # Planets At War
 
-**No falta cielo. Falta lugar junto al sol.** Estrategia, rol y acción espacial en un solo archivo, con cien niveles, tres finales y una expedición sin fin.
+**No falta cielo. Falta lugar junto al sol.** Estrategia, rol y acción espacial en un solo archivo, con cien niveles, tres finales, mazmorras con escuadra y una expedición sin fin.
 
 - **Jugar:** https://juanfeliperico369-stack.github.io/Planet/
 - **Android:** `web/descargas/planetsatwar.apk`

@@ -86,3 +86,23 @@ q7: If a planet is three times farther away, how much light does it get?|One nin
 q8: What would keep a rogue planet's ocean liquid?|Heat from its radioactive rocks|Light from another star|The wind of space
 q9: What does the Moon do while it raises the tides?|It drifts away a few centimetres a year|It comes closer a few centimetres a year|It spins faster and faster
 q10: What do Janus and Epimetheus do when they get close?|They swap lanes|They crash and merge|They part forever
+an: The Anchors|Go down with three of your people. Every shaft has a guardian, and there is always a deeper one.|Squad dungeon role-play|Depth {0}|Suggested level {0}|Your squad is below the suggested level. You can still go.|Go down|Squad|Lv {0}|Prepare|Rooms {0} of {1}|The squad made it back to the surface. What they learned stays.|{0} fell|Nobody fell|Deeper|{0} can't go on. You take over.|This skill opens at level {0}
+eq: Joins once you add up {0} depths or reach campaign level {1}.|Coming with you.|Swap in for|Skills|Gear|Empty|Remove|Wear the best|Already wearing the best|Bag|Scrap:|Train|Melt|Melt the spares|Melts every piece that improves nobody. Anchor pieces are kept.|Wear|No pieces yet. Machines and guardians drop them.
+hk: Beams fall on the targets.|A straight beam that goes through everything and wipes bullets.|Leaves a zone that hurts and slows.|Hits all around and pushes back.|A shield for all three.|Sets up a turret for a while.|Heals all three.|A fan of shots.|Charges in a straight line.
+gr: The Rift|Closed rooms, bullets that draw patterns and guns you pick up. Every floor changes. If you fall, you start over.|Rooms and bullet patterns, floor by floor|Paths, modules and challenges by code|Your skill|Companion|Stall|You have {0} coins.|Half your health|Full energy|One module|One more pulse|Out of energy: firing the basic shot.|Your deepest floor yet
+gh: Two hands|Turnabout|Slow time|Turret|You fire double for 6 seconds.|Bullets that come close go back to their owner.|Everything slows down except you.|A turret fights beside you.|Bolt|Moss|Spark|Never stops shooting.|Heals you after each room.|Fetches coins and restores energy.
+ob: The Anchors|Clear each room with your squad and shut down the guardian at the bottom.|The Rift|Clear the rooms, dodge the patterns and find the exit.
+th: Skill 2|Skill 3|Skill 4
+piezas: Weapon|Plate|Core
+efectos: damage|health|recharge
+rarezas: common|good|rare|unique|Anchor
+hab_nahia: Parallax|Rule of light|Tide|Third measurement
+hab_cabo: Hammer blow|Plating|Helper|Reboot
+hab_sool: Sap|Roots|Thorns|The whole forest
+hab_varek: To the front|Volley|Formation|Signed order
+hab_ilan: Coins in the air|Haggling|Discount|Everything must go
+hab_eco: Wave|Memory|Recollection|A name of its own
+gAncT: Move with the stick. Attacks aim themselves.|Tap a portrait to take over. The other two fight with you.|The four coloured buttons are the skills of whoever you control.|The gates stay shut until you clear the room.
+gAncK: Move with WASD and aim with the mouse.|1, 2 and 3 switch character. The other two fight with you.|E, R, F and C are the skills of whoever you control.|The gates stay shut until you clear the room.
+gGriT: Move with the left stick and aim with the right one.|Only what touches the white circle hurts you. Grazing a bullet gives energy back.|Armour returns on its own if you are not hit.|Next to a gun, the swap button picks it up.
+gGriK: Move with WASD, aim and shoot with the mouse.|Only what touches the white circle hurts you. Grazing a bullet gives energy back.|Armour returns on its own if you are not hit.|Next to a gun, Q picks it up. R uses your skill.

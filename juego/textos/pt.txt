@@ -86,3 +86,23 @@ q7: Se um planeta está ao triplo da distância, quanta luz recebe?|A nona parte
 q8: O que manteria líquido o mar de um planeta errante?|O calor de suas rochas radioativas|A luz de outra estrela|O vento do espaço
 q9: O que a Lua faz enquanto levanta as marés?|Afasta-se alguns centímetros por ano|Aproxima-se alguns centímetros por ano|Gira cada vez mais rápido
 q10: O que Jano e Epimeteu fazem quando se aproximam?|Trocam de faixa|Colidem e se unem|Afastam-se para sempre
+an: As Âncoras|Desça com três dos seus. Cada poço tem um guardião e sempre há um mais fundo.|RPG de masmorra com esquadrão|Profundidade {0}|Nível sugerido {0}|Seu esquadrão está abaixo do nível. Dá para descer mesmo assim.|Descer|Esquadrão|Nv {0}|Preparar|Salas {0} de {1}|O esquadrão voltou à superfície. O que aprendeu fica.|Caíram {0}|Ninguém caiu|Mais fundo|{0} não pode continuar. Você assume.|Esta habilidade abre no nível {0}
+eq: Entra quando você somar {0} profundidades ou chegar ao nível {1} da campanha.|Vai com você.|Colocar no lugar de|Habilidades|Equipamento|Vazio|Tirar|Usar o melhor|Já usa o melhor|Bolsa|Sucata:|Treinar|Fundir|Fundir o que sobra|Funde as peças que não melhoram ninguém. As das Âncoras são guardadas.|Usar|Ainda não há peças. Máquinas e guardiões as deixam cair.
+hk: Caem feixes sobre os alvos.|Um feixe reto que atravessa tudo e apaga balas.|Deixa uma zona que fere e freia.|Golpeia em volta e afasta.|Escudo para os três.|Arma uma torreta por um tempo.|Cura os três.|Um leque de tiros.|Investe em linha reta.
+gr: A Fenda|Salas fechadas, rajadas com desenho e armas para recolher. Cada andar muda. Se cair, recomeça.|Salas e rajadas, andar por andar|Caminhos, módulos e desafios com código|Sua habilidade|Companhia|Banca|Você tem {0} moedas.|Meia vida|Energia cheia|Um módulo|Mais um pulso|Sem energia: tiro básico.|Seu andar mais fundo
+gh: Mão dupla|Ao contrário|Tempo lento|Torreta|Atira em dobro por 6 segundos.|As balas que chegam perto voltam para quem atirou.|Tudo freia, menos você.|Uma torreta luta ao seu lado.|Porca|Musgo|Faísca|Atira sem parar.|Cura você ao limpar cada sala.|Traz moedas e devolve energia.
+ob: As Âncoras|Limpe cada sala com seu esquadrão e desligue o guardião do fundo.|A Fenda|Limpe as salas, desvie das rajadas e ache a saída.
+th: Habilidade 2|Habilidade 3|Habilidade 4
+piezas: Arma|Placa|Núcleo
+efectos: de dano|de vida|de recarga
+rarezas: comum|boa|rara|única|da Âncora
+hab_nahia: Paralaxe|Régua de luz|Maré|Terceira medida
+hab_cabo: Martelada|Blindagem|Ajudante|Reinício
+hab_sool: Seiva|Raízes|Espinhos|A floresta inteira
+hab_varek: À frente|Salva|Formação|Ordem assinada
+hab_ilan: Moedas ao ar|Pechincha|Desconto|Liquidação total
+hab_eco: Onda|Memória|Lembrança|Seu próprio nome
+gAncT: Mova com a alavanca. O ataque mira sozinho.|Toque num retrato para assumir. Os outros dois lutam com você.|Os quatro botões coloridos são as habilidades de quem você controla.|As grades ficam fechadas até limpar a sala.
+gAncK: Mova com WASD e mire com o mouse.|1, 2 e 3 trocam de personagem. Os outros dois lutam com você.|E, R, F e C são as habilidades de quem você controla.|As grades ficam fechadas até limpar a sala.
+gGriT: Mova com a esquerda e mire com a direita.|Só fere o que toca o círculo branco. Passar raspando numa bala devolve energia.|A armadura volta sozinha se não te acertarem.|Perto de uma arma, o botão de troca a recolhe.
+gGriK: Mova com WASD, mire e atire com o mouse.|Só fere o que toca o círculo branco. Passar raspando numa bala devolve energia.|A armadura volta sozinha se não te acertarem.|Perto de uma arma, Q a recolhe. R usa sua habilidade.

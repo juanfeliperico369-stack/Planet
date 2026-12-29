@@ -1,7 +1,7 @@
 # Planets At War · relevo
-*Al día: 29 de diciembre de 2026 · versión 4.3.0*
+*Al día: 29 de diciembre de 2026 · versión 5.0.0*
 
-> **Empieza por `docs/ENTREGA-IA-CENTRAL.md`:** la IA de apoyo cerró el 29 de diciembre. Ahí está lo hecho, lo comprobado y lo que falta.
+> El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
 ## 0. Prompt para la IA que sigue
 Copia esto:
@@ -15,7 +15,7 @@ Copia esto:
 ## 1. Estado
 | Parte | Estado |
 |---|---|
-| Juego: cien niveles, historia y modo sin fin | Completo |
+| Juego: cien niveles, historia, expedición, Las Anclas y La Grieta | Completo |
 | Nueve lenguas | Escritas y completas. Falta revisión nativa |
 | Página oficial en español e inglés | Lista. Sale sola con cada cambio en `main` |
 | Android | APK y AAB firmadas. **Sin probar en un teléfono real** |
@@ -27,7 +27,7 @@ Copia esto:
 ## 2. Lo comprobado
 - `npm run prueba`: todo en orden en nueve lenguas, economía y cien niveles.
 - `npm run humo`: sin errores en celular y PC simulados. El piloto automático superó los niveles 1, 3, 5, 6, 7, 9, 10 y 45. En el 2, el 20 y el 62 no terminó a tiempo; no hubo error, pero conviene que una persona los juegue.
-- `npm run luz`: veintiséis escenas (las diez eras, todos los cuerpos y el hangar), sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software.
+- `npm run luz`: las diez eras, todos los cuerpos, las naves, los dos modos y el hangar, sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software.
 - `npm run luz-tiempo`: En una tarjeta de Apple virtual (la que presta GitHub) va entre 56 y 60 cuadros por segundo en las cuatro escenas, en tamaño de celular y en 1920 × 1080, con los tres niveles; una sola toma bajó a 35, justo la primera, mientras se preparaban los sombreadores. **Falta un celular real.**
 - **No comprobado:** teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
 
@@ -37,6 +37,7 @@ Copia esto:
 | `npm run construir` | Arma `dist/` | 1 s |
 | `npm run prueba` | Textos, guardado, equilibrio y niveles | Unos segundos |
 | `npm run humo` | Abre el juego en Chromium y recorre las pantallas | Menos de 1 min |
+| `node tools/dificultad-modos.mjs [anclas\|grieta] [semillas]` | Un piloto juega Las Anclas y La Grieta sin dibujar | 1 a 3 min |
 | `npm run luz` | Dibuja escenas reales con el motor de luz y revisa que no falle | Menos de 1 min |
 | `npm run pc` | Arma los programas de PC de pago en `dist/pc/` | 15 s por sistema |
 | `npm run pc-prueba` | Abre el de Linux y lo revisa | 20 s |
@@ -54,6 +55,14 @@ Copia esto:
 | `juego/comun/luz.js` | Motor de luz: materiales, resplandor, oclusión, ACES, etalonaje. Igual en los dos juegos |
 | `juego/src/luz3d.js` | Cielo, mundo a pie y vuelo en 3D con ese motor |
 | `juego/src/vuelo.js` | Misiones en nave |
+| `juego/src/cuerpos.js` | Piezas, máquinas, guardianes y objetos en 3D |
+| `juego/src/figuras.js` | Los personajes: medidas del esqueleto, trajes, caras, armas y poses |
+| `juego/src/naves.js` | Naves, nodriza, torretas y cabina en 3D |
+| `juego/src/rutas.js`, `expedicion.js` | Expedición, códigos y Aula: reglas y pantallas |
+| `juego/src/progreso.js` | Reglas de los dos modos: niveles, equipo, premios, habilidades y validación |
+| `juego/src/salas.js` | Lo que comparten: salas que se cierran, oleadas, zonas, botín |
+| `juego/src/anclas.js`, `grieta.js` | El combate de cada modo |
+| `juego/src/modos.js` | Sus pantallas: elegir, escuadra, premio, piso siguiente |
 | `juego/src/pixel.js`, `dibujo.js` | Sprites en pixel, viñetas y planetas |
 | `juego/src/pantallas.js` | Menús, planeta, galaxia, ciencia, hangar y crónica |
 | `juego/textos/` | `claves.txt` y un archivo por lengua, alineados por posición |

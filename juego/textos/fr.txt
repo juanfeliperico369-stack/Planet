@@ -86,3 +86,23 @@ q7: Si une planète est trois fois plus loin, combien de lumière reçoit-elle ?
 q8: Qu'est-ce qui garderait liquide la mer d'une planète errante ?|La chaleur de ses roches radioactives|La lumière d'une autre étoile|Le vent de l'espace
 q9: Que fait la Lune pendant qu'elle soulève les marées ?|Elle s'éloigne de quelques centimètres par an|Elle se rapproche de quelques centimètres par an|Elle tourne de plus en plus vite
 q10: Que font Janus et Épiméthée quand ils se rapprochent ?|Ils échangent leurs voies|Ils se heurtent et fusionnent|Ils s'éloignent pour toujours
+an: Les Ancres|Descends avec trois des tiens. Chaque puits a son gardien et il y en a toujours un plus profond.|Jeu de rôle et donjon en escouade|Profondeur {0}|Niveau conseillé {0}|Ton escouade est sous le niveau conseillé. Tu peux descendre quand même.|Descendre|Escouade|Nv {0}|Préparer|Salles {0} sur {1}|L'escouade est remontée. Ce qu'elle a appris reste.|{0} à terre|Personne n'est tombé|Plus profond|{0} ne peut plus continuer. Tu prends le relais.|Cette compétence s'ouvre au niveau {0}
+eq: Rejoint l'escouade à {0} profondeurs cumulées ou au niveau {1} de la campagne.|Vient avec toi.|Mettre à la place de|Compétences|Équipement|Vide|Enlever|Mettre le meilleur|Déjà au mieux|Sac|Ferraille :|Entraîner|Fondre|Fondre le surplus|Fond les pièces qui n'améliorent personne. Celles des Ancres sont gardées.|Mettre|Pas encore de pièces. Les machines et les gardiens en laissent.
+hk: Des faisceaux tombent sur les cibles.|Un rayon droit qui traverse tout et efface les balles.|Laisse une zone qui blesse et ralentit.|Frappe tout autour et repousse.|Un bouclier pour les trois.|Installe une tourelle un moment.|Soigne les trois.|Un éventail de tirs.|Charge en ligne droite.
+gr: La Faille|Salles fermées, rafales dessinées et armes à ramasser. Chaque étage change. Si tu tombes, tu recommences.|Salles et rafales, étage par étage|Chemins, modules et défis par code|Ta compétence|Compagnie|Étal|Tu as {0} pièces.|La moitié de ta vie|Énergie pleine|Un module|Une impulsion de plus|Plus d'énergie : tir de base.|Ton étage le plus profond
+gh: Deux mains|À l'envers|Temps lent|Tourelle|Tu tires double pendant 6 secondes.|Les balles proches repartent vers leur auteur.|Tout ralentit sauf toi.|Une tourelle se bat à tes côtés.|Écrou|Mousse|Étincelle|Tire sans arrêt.|Te soigne après chaque salle.|Rapporte des pièces et rend de l'énergie.
+ob: Les Ancres|Vide chaque salle avec ton escouade et éteins le gardien du fond.|La Faille|Vide les salles, évite les rafales et trouve la sortie.
+th: Compétence 2|Compétence 3|Compétence 4
+piezas: Arme|Plaque|Noyau
+efectos: de dégâts|de vie|de recharge
+rarezas: commune|bonne|rare|unique|de l'Ancre
+hab_nahia: Parallaxe|Règle de lumière|Marée|Troisième mesure
+hab_cabo: Coup de marteau|Blindage|Assistant|Redémarrage
+hab_sool: Sève|Racines|Épines|La forêt entière
+hab_varek: En avant|Salve|Formation|Ordre signé
+hab_ilan: Pièces en l'air|Marchandage|Rabais|Liquidation totale
+hab_eco: Onde|Mémoire|Souvenir|Son propre nom
+gAncT: Bouge avec le stick. L'attaque vise toute seule.|Touche un portrait pour prendre le relais. Les deux autres se battent avec toi.|Les quatre boutons de couleur sont les compétences du personnage que tu mènes.|Les grilles restent fermées tant que la salle n'est pas vide.
+gAncK: Bouge avec WASD et vise à la souris.|1, 2 et 3 changent de personnage. Les deux autres se battent avec toi.|E, R, F et C sont les compétences du personnage que tu mènes.|Les grilles restent fermées tant que la salle n'est pas vide.
+gGriT: Bouge à gauche et vise à droite.|Seul ce qui touche le cercle blanc te blesse. Frôler une balle rend de l'énergie.|L'armure revient seule si on ne te touche pas.|Près d'une arme, le bouton d'échange la ramasse.
+gGriK: Bouge avec WASD, vise et tire à la souris.|Seul ce qui touche le cercle blanc te blesse. Frôler une balle rend de l'énergie.|L'armure revient seule si on ne te touche pas.|Près d'une arme, Q la ramasse. R lance ta compétence.

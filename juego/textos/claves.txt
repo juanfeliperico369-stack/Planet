@@ -19,3 +19,10 @@ pr: pr_modulo|pr_cura|pr_luces|pr_doble|pr_jefe
 md: md_fuerza|md_ritmo|md_piel|md_venda|md_pies|md_doble|md_rebote|md_frio|md_iman|md_escudo|md_eco|md_critico|md_furia|md_cadena|md_satelite|md_recarga|md_espinas|md_aliento
 hist: modoTit|modoTodo|modoTodoTxt|modoHist|modoHistTxt|contarla
 au: aula|aulaTxt|aulaCierra|responder|repasar|acierto|casi
+an: anclas|anclasTxt|anclasCorto|prof|recom|duro|bajar|escuadra|nv|preparar|salas|ancCae|cayeron|nadieCayo|masHondo|cayoUno|seAbre
+eq: llegaCon|vaContigo|cambiaPor|habil|equipo|vacio|quitarP|mejorEq|yaMejor|bolsa|chatarra|entrenar|fundir|fundirT|fundirTxt|poner|bolsaVacia
+hk: hk_lluvia|hk_rayo|hk_campo|hk_golpe|hk_escudo|hk_torre|hk_cura|hk_abanico|hk_carga
+gr: grieta|grietaTxt|grietaCorto|expCorto|tuHabil|compania|puesto|puestoTxt|gCura|gEnergia|gModulo|gPulso|sinEnergia|recNuevo
+gh: g_doble|g_reves|g_lento|g_torre|gd_doble|gd_reves|gd_lento|gd_torre|p_tuerca|p_musgo|p_chispa|pd_tuerca|pd_musgo|pd_chispa
+ob: o_anclas|d_anclas|o_grieta|d_grieta
+th: t_hab2|t_hab3|t_hab4

@@ -27,6 +27,8 @@
 | Cooperativo | En proceso: el juego de a dos vive en Duo Blaster |
 | Personaje modelado en 3D y no como un plano (29‑dic) | Completado: personaje, manos, gente, máquinas, guardianes, objetos y hangar |
 | Seguir mejorando y ampliando los dos juegos (29‑dic) | Completado: Planets At War 4.3.0 y Duo Blaster 1.2.0 |
+| Personajes a escala y con articulaciones (29‑dic) | Completado en la 5.0.0. Falta la opinión del autor |
+| Adaptar el RPG de acción con mazmorras y el roguelike de ráfagas (29‑dic) | Completado en la 5.0.0: Las Anclas y La Grieta. Solo mecánicas; nada del arte ni de los personajes de las referencias |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |
@@ -73,6 +75,7 @@ Pedido: aplicar los recursos de renderizado sin perder la propuesta de arte. Est
 |---|---|---|---|
 | 1 | Unir a `main` y publicar la página. **Completado el 28‑dic** | IA | La página abre y se puede jugar y descargar |
 | 2 | Jugar en un celular real y anotar qué está bien y qué está mal. Mirar los niveles 2, 20 y 62 | Autor | Hay una lista corta |
+| 2b | Jugar Las Anclas y La Grieta con gente y ajustar la dificultad | Autor e IA | Hay una lista corta |
 | 3 | Corregir esa lista (fases 6 y 8). **En proceso:** la dificultad y la fluidez ya se midieron con un piloto y un celular lento simulado | IA | Versión 4.1 sin nada que impida jugar |
 | 4 | Registro en la DNDA y consulta de marca en la SIC | Autor | Hay radicado |
 | 5 | Treinta personas jugando y Discord | Autor, con los textos de la IA | Se sabe dónde se aburren |
