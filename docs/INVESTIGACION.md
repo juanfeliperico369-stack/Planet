@@ -46,6 +46,23 @@ Está en `REPORTE-DE-ACTUALIDAD.md` y en `NEGOCIO-Y-LANZAMIENTO.md`.
 
 De estas obras se tomaron ideas de método. No hay código, arte ni sonido de ellas.
 
+## Mundo abierto y referencias del autor (30‑dic)
+Son las referencias que nombra el documento original. Se leyeron artículos, reseñas, guías y charlas de sus autores; **no se pudieron ver videos de partidas**. Solo se tomaron ideas de método.
+
+| Referencia | Lo que enseña | Cómo quedó aquí |
+|---|---|---|
+| No Man's Sky | Del espacio al suelo sin cortes; mirar y nombrar es jugar ([charla](https://gdcvault.com/play/1024265/Continuous-World-Generation-in-No), [guía](https://gamerguides.com/no-mans-sky/guide/walkthrough/tips-and-tricks/how-to-use-the-analysis-visor)) | Aterrizaje seguido y bitácora con nombres |
+| Starfield | Viajar por menús achica el espacio ([crítica](https://www.pcgamer.com/starfields-over-reliance-on-fast-travel-makes-it-feel-tiny-but-its-just-part-of-a-larger-problem)) | La carta no teletransporta: la nave va sola y puedes tomar el mando |
+| Stellaris | Las anomalías valen por la decisión ([diario](https://admin-forum.paradoxplaza.com/forum/developer-diary/dev-diary-7-science-ships-surveys-and-anomalies.889570/post-20167029)) | Señales con dos salidas y costo |
+| EVE Online | Más riesgo, más premio, y lo perdido importa ([análisis](https://www.engadget.com/2012-05-13-eve-evolved-risk-vs-reward-in-lowsec.html)) | Peligro de 0 a 5. La carga se queda donde caíste, pero se recupera |
+| Minecraft | Conseguir el material con tus manos | Rocas y vetas |
+| Stardew Valley | Metas de distinta duración que se cruzan ([análisis](https://medium.com/super-jump/what-makes-a-game-about-mundane-chores-hopelessly-addictive-ab136266ebcf)) | Encargos cortos y largos; una charla por ciclo |
+| Doom | Con poca vida, avanzar es la salida ([entrevista](https://www.gamedeveloper.com/design/the-aggressive-resource-management-of-i-doom-eternal-i-)) | El remate con el impulso |
+| Soul Knight | Un trato raro en mitad de la partida ([reseña](https://www.gamezebo.com/reviews/soul-knight-review-gotta-shoot-em-all/)) | La estatua de La Grieta |
+| Age of History | El mapa se mueve sin ti ([ficha](https://store.steampowered.com/app/2772750/Age_of_History_3)) | Patrullas y convoyes según quién manda |
+| Star Wars: Squadrons | Repartir la energía es la mitad del pilotaje ([análisis](https://uploadvr.com/star-wars-squadrons-power-management/)) | Motores, armas o escudos |
+| Star Trek: Resurgence | La nave es su gente ([reseña](https://rpgsite.net/review/14239-star-trek-resurgence-review)) | Nave que se camina, tripulación que conversa y saludo a otras naves |
+
 ## Lo que falta investigar
 - La marca, con búsqueda formal en la SIC y en la oficina de Estados Unidos.
 - Cuánta gente vuelve al día siguiente: no hay un dato público fiable para juegos independientes pequeños. Hay que medirlo.
