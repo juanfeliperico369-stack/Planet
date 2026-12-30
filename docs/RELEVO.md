@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 30 de diciembre de 2026 · versión 6.0.0*
+*Al día: 30 de diciembre de 2026 · versión 7.0.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -8,6 +8,7 @@ Copia esto:
 
 > Continúas **Planets At War**, de Juan Felipe Rico Vieira (Infinite Tree / OneZero), en `juanfeliperico369-stack/Planet`. Lee `docs/RELEVO.md`, `docs/PLAN-VIVO.md` y la skill `planets-at-war-desarrollo`. Su juego hermano es Duo Blaster (`juanfeliperico369-stack/Duo`) y comparten `juego/comun/`.
 > El autor quiere tres cosas siempre: (1) versiones completas, nunca demos; (2) diseño original: se investiga, no se copia, y no entra material ajeno; (3) que sea divertido, atractivo, intuitivo y profundo.
+> No hay menú de modos y no se vuelve a poner: todo se alcanza volando o caminando. Lo que pide servidores no se hace; las alternativas están en `docs/CUMPLIMIENTO.md`.
 > La historia es madura y seria, no para niños. Antes de tocar un eco de otro juego, lee `docs/PUENTE.md`: cada historia se entiende sola.
 > Trabaja con poco chat y casi sin capturas. Comprueba con `npm run construir && npm run prueba`; las pruebas largas, solo cuando él las pida. Anota cada pedido con su estado en el plan vivo.
 > Nadie sube directo a `main`, nunca `push --force`, nunca llaves ni datos personales. No finjas anuncios, ventas ni pruebas que no se hicieron.
@@ -16,7 +17,7 @@ Copia esto:
 ## 1. Estado
 | Parte | Estado |
 |---|---|
-| Juego: cien niveles, historia, espacio abierto, expedición, Las Anclas y La Grieta | Completo |
+| Juego: un solo mundo con cien niveles, historia, espacio abierto, naves a la deriva, Anclas (también en compañía) y Grietas | Completo |
 | Nueve lenguas | Escritas y completas. Falta revisión nativa |
 | Página oficial en español e inglés | Lista. Sale sola con cada cambio en `main` |
 | Android | APK y AAB firmadas. **Sin probar en un teléfono real** |
@@ -31,7 +32,8 @@ Copia esto:
 - `npm run luz`: las diez eras, todos los cuerpos, las naves, los dos modos y el hangar, sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software.
 - `npm run luz-tiempo`: En una tarjeta de Apple virtual (la que presta GitHub) va entre 56 y 60 cuadros por segundo en las cuatro escenas, en tamaño de celular y en 1920 × 1080, con los tres niveles; una sola toma bajó a 35, justo la primera, mientras se preparaban los sombreadores. **Falta un celular real.**
 - **Espacio abierto:** un recorrido por máquina mina, investiga, saluda, pelea, salta, aterriza, cae, recupera, conversa, vende y cobra, en celular, en PC y con el dibujo clásico. `LIBRE=cel:1 node tools/humo.mjs` corre una parte (vista `cel`, `clasico` o `pc`; parte 1 a 4) en unos 20 segundos; `SOLO='tierra|nave' npm run luz` dibuja solo esas escenas.
-- **No comprobado:** teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
+- **En compañía:** `JUNTOS=1 node tools/humo.mjs` baja con tres personas (teclado, flechas y mando simulado) y conecta dos navegadores por código: mapa igual, movimiento, habilidades, pausa, premio, regalo, segunda bajada y desconexión. Unos 25 segundos.
+- **No comprobado:** dos teléfonos por wifi, teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
 
 ## 3. Comandos
 | Comando | Qué hace | Tarda |
@@ -69,6 +71,7 @@ Copia esto:
 | `juego/src/progreso.js` | Reglas de los dos modos: niveles, equipo, premios, habilidades y validación |
 | `juego/src/salas.js` | Lo que comparten: salas que se cierran, oleadas, zonas, botín |
 | `juego/src/anclas.js`, `grieta.js` | El combate de cada modo |
+| `juego/src/juntos.js` | Compañía en Las Anclas: controles por persona (`ManoPad`, `ManoFlechas`, `ManoRed`), red directa (`Red`), `AnclasInv` y regalos |
 | `juego/src/modos.js` | Sus pantallas: elegir, escuadra, premio, piso siguiente |
 | `juego/src/pixel.js`, `dibujo.js` | Sprites en pixel, viñetas y planetas |
 | `juego/src/pantallas.js` | Menús, planeta, galaxia, ciencia, hangar y crónica |
@@ -84,4 +87,6 @@ Copia esto:
 - La partida vive en `planetsatwar.v4`. No cambies la llave ni borres campos: se agregan con valor por defecto.
 - Una línea de texto nueva va en `claves.txt` y en las nueve lenguas; la prueba falla si falta una.
 - La política de contenido bloquea toda conexión. Es a propósito.
+- La app de Android pide el permiso de internet solo para esa conexión directa; sin él, el wifi no sirve.
+- La red (`juntos.js`) es WebRTC sin servidores: la política de contenido sigue bloqueando lo demás. Todo mensaje pasa por `sanaFoto`, `sanaVa` o su propia prueba; si agregas un campo, agrégale su control. Si cambia el formato, sube `VRED`.
 - Lo que entra de afuera (partidas importadas) se valida antes de usarse.

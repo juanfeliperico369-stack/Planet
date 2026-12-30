@@ -26,7 +26,9 @@
 | Mundo abierto (y 30‑dic: «el mundo abierto es el espacio, tu nave, los planetas») | Completado en la 6.0.0: vuelo libre, aterrizaje, nave que se camina, estaciones y 24 sistemas unidos por balizas. Falta la opinión del autor |
 | Volver al documento original y a las referencias, y aplicar lo aprendido (30‑dic) | Completado en la 6.0.0 (`INVESTIGACION.md`). No se pudieron ver videos: se leyeron análisis, guías y charlas |
 | Informe de los modos de juego (30‑dic) | Completado: `MODOS-DE-JUEGO.md` |
-| Cooperativo | En proceso: el juego de a dos vive en Duo Blaster |
+| Cooperativo | Completado en la 7.0.0 dentro de Las Anclas: hasta tres en un equipo o dos equipos por wifi. **Falta** probarlo con dos teléfonos y mandos reales |
+| «Verifica que todo lo pedido esté, con excepción de los modos que requieren servidores» (30‑dic) | Completado: `CUMPLIMIENTO.md`, con la alternativa de cada cosa que pide servidores |
+| «Nada de modos separados, todos van conjuntos en la libre historia» (30‑dic) | Completado en la 7.0.0: se quitó el menú de modos; todo se alcanza volando o caminando. Falta la opinión del autor |
 | Personaje modelado en 3D y no como un plano (29‑dic) | Completado: personaje, manos, gente, máquinas, guardianes, objetos y hangar |
 | Seguir mejorando y ampliando los dos juegos (29‑dic) | Completado: Planets At War 4.3.0 y Duo Blaster 1.2.0 |
 | Personajes a escala y con articulaciones (29‑dic) | Completado en la 5.0.0. Falta la opinión del autor |

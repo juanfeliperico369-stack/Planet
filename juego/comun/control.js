@@ -1,13 +1,15 @@
 /* Un solo lector para teclado, ratón, mando y pantalla táctil. Todo se puede reasignar en Ajustes. */
 const Control={tec:{},antes:{},mx:0,my:0,ax:0,ay:0,giro:0,raton:null,tactil:matchMedia('(pointer:coarse)').matches,palos:{},bot:{},pad:null,_pb:{},
+  /* Para jugar entre varios en un equipo: mandos que son de otra persona, y si las flechas también lo son */
+  ajenos:new Set(),sinFlechas:false,
   limpiar(){Control.tec={};Control.bot={};Control.palos={};Control.antes={};Control.giro=0;Control._clic=false},
   esta(a){return!!(Control.tec[A.teclas[a]]||Control.bot[a]||Control._pb[a]||(a==='fuego'&&Control._clic))},
   /* true solo en el instante en que se pulsa */
   pulso(a){const v=Control.esta(a),r=v&&!Control.antes[a];Control.antes[a]=v;return r},
-  leer(){const p=Control.palos,g=Control.pad,k=Control.esta;let x=(k('der')||Control.tec.ArrowRight?1:0)-(k('izq')||Control.tec.ArrowLeft?1:0),y=(k('abajo')||Control.tec.ArrowDown?1:0)-(k('arriba')||Control.tec.ArrowUp?1:0);
+  leer(){const p=Control.palos,g=Control.pad,k=Control.esta,f=Control.sinFlechas?{}:Control.tec;let x=(k('der')||f.ArrowRight?1:0)-(k('izq')||f.ArrowLeft?1:0),y=(k('abajo')||f.ArrowDown?1:0)-(k('arriba')||f.ArrowUp?1:0);
     if(p.m){x=p.m.x;y=p.m.y}else if(g&&hyp(g[0],g[1])>.18){x=g[0];y=g[1]}const n=hyp(x,y);if(n>1){x/=n;y/=n}Control.mx=x;Control.my=y;
     Control.ax=p.a?p.a.x:g&&hyp(g[2],g[3])>.2?g[2]:0;Control.ay=p.a?p.a.y:g&&hyp(g[2],g[3])>.2?g[3]:0;return Control},
-  mando(){const l=mandos();let g=null;for(const x of l)if(x&&x.connected){g=x;break}if(!g){Control.pad=null;return}
+  mando(){const l=mandos();let g=null;const ju=enJuego()&&!dialogo.abiertos;for(const x of l)if(x&&x.connected&&!(ju&&Control.ajenos.has(x.index))){g=x;break}if(!g){Control.pad=null;return}
     Control.pad=g.axes;const b=i=>g.buttons[i]&&g.buttons[i].pressed,P=Control._pb,a={...P};P.fuego=b(7)||b(5);P.dash=b(0);P.cambio=b(3);P.bomba=b(2)||b(6);P.vista=b(8);P.pausa=b(9);P.si=b(0);P.no=b(1);
     const dir=(b(12)||g.axes[1]<-.6)?-1:(b(13)||g.axes[1]>.6)?1:(b(14))?-1:b(15)?1:0;
     if(!enJuego()||dialogo.abiertos){if(dir&&!Control._dir)mueveFoco(dir);if(P.si&&!a.si)document.activeElement&&document.activeElement.click();if(P.no&&!a.no)atras()}Control._dir=dir},

@@ -32,3 +32,8 @@ ab2: aterrizar|atracar|saltar|investigar|saludar|despegar|extraer|registrar|exam
 ab3: noAtraca|balizaMuda|recuperado|bodLlena|emboscada|rescatado|guardaSolo|remateTip|fundado|yaVista|nuevoReg|senal|hoVende|hoAyuda|hoNoti|hoMarca|pasarL
 ab4: pacT|pacTxt|pac1|pac2|reliquiaT|reliquiaQ|dejarla|llevarla|tallerT|laboT|labTxt|descansarQ|bodTxt|guardarMi|venderTodo|mercadoMas|encIntro|dejarEnc|encHecho
 ab5: o_libre|d_libre|o_tierra|d_tierra|o_nave|d_nave|o_puerto|d_puerto
+ab6: escoltas|escTxt|escCon|escMej|escRep|alaCae|asedio|asAqui|asFin|asTxt|e_asedio|e_asedioFin|e_salvado|rangoSig|rangoN
+ab7: alMundo|entrar|anclaDe|anclaDuerme|deriva
+ju: juntos|juntosTxt|personas|nPersonas|manoTec|manoDedos|manoFle|manoPad|faltaMando|conectado|desconectar|invitarWifi|unirse|esperaTxt|pausaInv|otraVer
+re: tuCodigo|suCodigo|conectar|esperando|compartir|seFue|sinRed
+da: darPieza|dar|teDieron|leDiste|noCabe|sinPiezas
