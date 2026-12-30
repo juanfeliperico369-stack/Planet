@@ -69,3 +69,6 @@ body:not(.dedos) .acto{bottom:calc(22px + env(safe-area-inset-bottom))}.dedos .a
 .modo.libre{width:100%;margin-bottom:8px;border-color:var(--c-o);padding:14px 12px}.gana{color:var(--c-o);font-weight:700}.habla{display:flex;gap:12px;align-items:center}.bita details{border-bottom:1px solid var(--linea)}
 /* Un solo mundo: abajo solo queda volver a él */
 .bajo{grid-template-columns:1fr}.bajo button{grid-auto-flow:column;justify-content:center;align-items:center;gap:10px;min-height:54px;color:var(--ink);font-size:1rem}
+.escu [data-j]{position:relative}.escu [data-j]::after{content:attr(data-j);position:absolute;left:-4px;top:-5px;min-width:18px;height:18px;border-radius:9px;background:#f6c65b;color:#10131c;font:800 13px/18px var(--fc);text-align:center}
+.paso textarea{width:100%;font:500 .85rem/1.3 monospace;word-break:break-all}.paso{display:grid;gap:8px;margin:10px 0}
+[data-p=espera] .zona{position:relative;z-index:1;align-content:center}

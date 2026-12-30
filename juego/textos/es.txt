@@ -158,3 +158,6 @@ ab7: Volver al mundo|Entrar|Ancla de {0}|Esta Ancla duerme. Despierta con la his
 esc: Caza|Guardia|Apoyo
 escD: Ataca rápido y pega fuerte.|Se pone en medio y recibe los disparos.|Recarga tu escudo mientras peleas.
 rangoEx: Sin rango|Vigía|Rastro|Gran mapa|Memoria del cielo|Voz de los mundos
+ju: Bajar en compañía|Hasta tres personas en este equipo, o alguien más desde otro equipo en el mismo wifi. No usa internet ni servidores.|Personas|{0}|Teclado y ratón|Pantalla|Flechas. Ataca: Enter. Esquiva: Mayús derecha. Habilidades: 7, 8, 9 y 0.|Mando propio|Conecta un mando para esta persona|Conectado con otro equipo|Desconectar|Invitar por wifi|Unirse con un código|Quien invitó elige el Ancla. La bajada empieza sola.|Mientras tanto, tu personaje pelea solo.|El otro equipo tiene otra versión del juego.
+re: Tu código|El código del otro|Conectar|Esperando al otro equipo…|Compartir|El otro equipo se desconectó.|Este navegador no permite la conexión directa.
+redPasos: Los dos equipos deben estar en el mismo wifi, o uno compartiendo su red con el otro. No pasa por ningún servidor.|Uno invita y envía su código. El otro entra, pega ese código y devuelve el suyo.
