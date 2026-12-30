@@ -39,9 +39,9 @@ function ciclo(){const r=azar,ev=[];S.ciclo++;const b=balance(),sinLuz=S.res.en+
   S.fac.forEach((f,i)=>{const id=i+1,suyos=S.sis.filter(s=>s.dueno===id);f.rel=lim(f.rel+(f.trato?.4:f.guerra?.5:(45-f.rel)*.012),0,100);
     if(suyos.length&&r()<.16){const c=r.d(suyos),v=vecinos(S.sis,c).filter(s=>s.dueno===-1&&s.id>7);if(v.length){v[0].dueno=id;v[0].def=18+S.ciclo*.3|0;if(v[0].vis)ev.push(['e_crece',FACCIONES[i].n,v[0].n])}}
     if(!f.trato&&!f.guerra&&f.rel<22&&S.nivel>12&&r()<.18){f.guerra=true;ev.push(['e_guerra',FACCIONES[i].n])}
-    if(f.guerra){if(f.rel>=40){f.guerra=false;ev.push(['e_paz',FACCIONES[i].n])}else if(r()<.3){const l=mios();const s=r.d(l),def=produce(s).def+S.flota*.8+12,atq=r.n(8,20)+S.nivel*.5+S.ciclo*.12;if(atq>def){const o=s.obras.filter(Boolean);if(o.length>2){const x=r.d(o);x.l>1?x.l--:s.obras[s.obras.indexOf(x)]=null}S.flota=max(0,S.flota-4);S.moral=max(5,S.moral-5);ev.push(['e_ataque',FACCIONES[i].n,s.n])}else{S.flota=max(0,S.flota-1);ev.push(['e_defensa',s.n])}}}
+    if(f.guerra){if(f.rel>=40){f.guerra=false;ev.push(['e_paz',FACCIONES[i].n])}else if(r()<.3){const l=mios();const s=r.d(l),def=produce(s).def+S.flota*.8+12+fuerzaFl(),atq=r.n(8,20)+S.nivel*.5+S.ciclo*.12;if(atq>def){const o=s.obras.filter(Boolean);if(o.length>2){const x=r.d(o);x.l>1?x.l--:s.obras[s.obras.indexOf(x)]=null}S.flota=max(0,S.flota-4);S.moral=max(5,S.moral-5);ev.push(['e_ataque',FACCIONES[i].n,s.n])}else{S.flota=max(0,S.flota-1);ev.push(['e_defensa',s.n])}}}
     if(f.trato)suma({cr:6})});
-  ev.forEach(e=>anota(...e));return ev}
+  ev.push(...mueveAsedio());ev.forEach(e=>anota(...e));return ev}
 /* Mercado: comprar sube el precio y vender lo baja, como en uno de verdad. */
 function mercar(k,n){const p=S.precios[k],t=abs(n)*p*(n>0?1.08:.92);if(n>0){if(S.res.cr<t||S.res[k]+n>capa())return false;S.res.cr-=t;S.res[k]+=n;S.precios[k]*=1.06}else{if(S.res[k]<-n)return false;S.res[k]+=n;S.res.cr+=t;S.precios[k]*=.945}return true}
 /* Niveles: los cien de la campaña y los que siguen, sin final. */

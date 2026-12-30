@@ -67,3 +67,5 @@ body{font-size:1.06rem}
 body:not(.dedos) .acto{bottom:calc(22px + env(safe-area-inset-bottom))}.dedos .acto{left:calc(14px + env(safe-area-inset-left));bottom:calc(168px*var(--bt) + env(safe-area-inset-bottom));max-width:46vw;transform:translate(0,16px);text-align:left}.dedos .acto.ver{transform:none}.dedos.zurdo .acto,.zurdo .dedos .acto{left:auto;right:calc(14px + env(safe-area-inset-right))}
 .pausa.carta{right:calc(64px + env(safe-area-inset-right));font-size:1.15rem;color:#f6c65b}
 .modo.libre{width:100%;margin-bottom:8px;border-color:var(--c-o);padding:14px 12px}.gana{color:var(--c-o);font-weight:700}.habla{display:flex;gap:12px;align-items:center}.bita details{border-bottom:1px solid var(--linea)}
+/* Un solo mundo: abajo solo queda volver a él */
+.bajo{grid-template-columns:1fr}.bajo button{grid-auto-flow:column;justify-content:center;align-items:center;gap:10px;min-height:54px;color:var(--ink);font-size:1rem}

@@ -1,7 +1,7 @@
 /* El espacio libre, sin pantalla: dónde estás, qué llevas, qué has visto y qué te encargaron. Se prueba en Node.
    Regla de la casa: perder nunca borra nada. Lo que llevabas queda donde caíste y se puede volver por ello. */
 const BODEGA0=40,PESO={mi:1,ci:1,re:4},VISTAS=['mundo','fauna','otra','flora','reliquia'],PARTES=['bod','mot','cas','sen'],ENCARGOS=['caza','senal','mineral','registro','viaje'];
-const nuevaAbi=()=>({en:0,v:1,bod:{mi:0,ci:0,re:0},me:{bod:0,mot:0,cas:0,sen:0},per:null,bit:{},enc:[],ech:[],se:{},con:{},ha:{},viajes:0,pu:-1,dip:-1,ru:-1});
+const nuevaAbi=()=>({en:0,v:1,bod:{mi:0,ci:0,re:0},me:{bod:0,mot:0,cas:0,sen:0},per:null,bit:{},enc:[],ech:[],se:{},con:{},ha:{},viajes:0,pu:-1,dip:-1,ru:-1,fl:[null,null,null],as:null,na:0,lu:'nave',gr:-1,gc:0});
 const eraSis=s=>s.id<10?s.id%10:s.id%8;
 /* Una copia dañada o ajena se limpia campo por campo */
 function arreglaAbi(x){const b=nuevaAbi();if(!x||typeof x!=='object')return b;const N=(v,a,z,d=a)=>Number.isFinite(v)?lim(v,a,z):d,E=(v,a,z,d=a)=>piso(N(v,a,z,d)),O=o=>o&&typeof o==='object'?o:{},car=o=>({mi:E(O(o).mi,0,999),ci:E(O(o).ci,0,999),re:E(O(o).re,0,99)});
@@ -10,6 +10,7 @@ function arreglaAbi(x){const b=nuevaAbi();if(!x||typeof x!=='object')return b;co
   for(const k in O(x.bit))if(/^(1?\d|2[0-3])[a-e]$/.test(k))b.bit[k]=1;for(const k in O(x.se)){const v=x.se[k];if(/^(1?\d|2[0-3])$/.test(k)&&Array.isArray(v))b.se[k]=[E(v[0],0,1e6),E(v[1],0,255)]}
   for(const k of GENTE){b.con[k]=E(O(x.con)[k],0,5);b.ha[k]=E(O(x.ha)[k],0,1e6)}
   if(Array.isArray(x.enc))b.enc=x.enc.filter(e=>e&&ENCARGOS.includes(e.k)&&/^\d+\.\d+\.\d$/.test(e.q)).slice(0,3).map(e=>({q:e.q,k:e.k,n:E(e.n,1,99),h:E(e.h,0,99),d:E(e.d,0,23),cr:E(e.cr,0,9999),lu:E(e.lu,0,999),f:E(e.f,0,3)}));
+  if(Array.isArray(x.fl))b.fl=[0,1,2].map(i=>{const q=x.fl[i];return q&&typeof q==='object'?{n:E(q.n,1,3),h:E(q.h,0,1e6)}:null});b.na=E(x.na,0,1e6);if(/^(nave|espacio|mundo|luna|puerto)$/.test(x.lu))b.lu=x.lu;b.gr=E(x.gr,-1,23);b.gc=E(x.gc,0,1e6);if(x.as&&typeof x.as==='object')b.as={s:E(x.as.s,0,23),c:E(x.as.c,0,1e6),n:E(x.as.n,1,40),h:E(x.as.h,0,40)};
   if(Array.isArray(x.ech))b.ech=x.ech.filter(q=>/^\d+\.\d+\.\d$/.test(q)).slice(-12);return b}
 /* ---- Rutas y riesgo ---- */
 let _enl=null;
@@ -48,7 +49,9 @@ function resuelve(s,q,op){const t=turnoSen(),v=S.abi.se[s.id];S.abi.se[s.id]=[t,
   if(d.v)o.v=d.v;if(d.pir)o.pir=d.pir;cuentaEnc('senal');return o}
 /* ---- Bitácora: cinco cosas por ver en cada sistema ---- */
 const llaveVista=(s,k)=>s.id+'abcde'[VISTAS.indexOf(k)],visto=(s,k)=>!!S.abi.bit[llaveVista(s,k)];
-function descubre(s,k){const q=llaveVista(s,k);if(S.abi.bit[q])return 0;S.abi.bit[q]=1;const ci=Math.round((k==='mundo'?12:9)*(1+tec('explora')));suma({ci});S.luces+=3;cuentaEnc('registro');return ci}
+function descubre(s,k){const q=llaveVista(s,k);if(S.abi.bit[q])return 0;S.abi.bit[q]=1;const ci=Math.round((k==='mundo'?12:9)*(1+tec('explora')));suma({ci});S.luces+=3;if(VISTAS.every(k=>visto(s,k)))S.luces+=10;const n=nReg();if(METAS.includes(n))S.luces+=LUCEX[METAS.indexOf(n)];cuentaEnc('registro');return ci}
+/* Rangos de exploración: la meta larga del espacio abierto */
+const METAS=[10,25,50,80,120],LUCEX=[20,40,80,140,300],nReg=()=>Object.keys(S.abi.bit).length,rangoEx=()=>METAS.filter(m=>nReg()>=m).length;
 /* Nombres propios para lo que nadie había nombrado; se leen igual en todas las lenguas */
 function nombreVista(s,k){if(k==='mundo')return s.n;const r=Azar(semilla(S.sem+k+s.id)),a=['Ae','Bru','Cala','Dor','Eri','Fila','Gno','Hala','Iri','Lumi','Mora','Nebu','Oro','Pela','Quil','Rhe','Sola','Tene','Umbra','Vela'],b=['ria','nis','thus','gera','phora','dyx','mia','lops','nella','ptera'],c=['minor','alba','vigil','errans','lenta','tacita','nocturna','fidelis','gelida','antiqua'];return r.d(a)+r.d(b)+' '+r.d(c)}
 /* ---- Encargos: cortos, medianos y largos ---- */
@@ -66,3 +69,16 @@ const COLONIA={cr:90,mi:60,al:40},puedeFundar=s=>s.dueno===-1&&s.id!==7&&enlaces
 function tomaSis(s){s.dueno=0;s.vis=true;s.obras[5]={k:'solar',l:1};s.obras[6]={k:'habitat',l:1};S.luces+=12;anota('e_colonia',s.n)}
 /* Hablar con la tripulación: una vez por ciclo cuenta, y la confianza se nota en el viaje */
 function conversa(k){if(S.abi.ha[k]===S.ciclo||apego(k)>=5)return false;S.abi.ha[k]=S.ciclo;S.abi.con[k]=apego(k)+1;return true}
+/* ---- Escoltas: tres oficios. Si una cae, se retira y vuelve al ciclo siguiente ---- */
+const COSTOES=[420,650,900],costoEsc=i=>Math.round(COSTOES[i]*[1,1.6,2.6][S.abi.fl[i]?S.abi.fl[i].n:0]),listaEsc=i=>!!S.abi.fl[i]&&S.abi.fl[i].h<=S.ciclo,fuerzaFl=()=>S.abi.fl.reduce((a,q)=>a+(q?q.n*3:0),0);
+function contrata(i){const q=S.abi.fl[i],cr=costoEsc(i);if(q&&q.n>=3||!alcanza({cr}))return false;paga({cr});if(q)q.n++;else S.abi.fl[i]={n:1,h:0};return true}
+/* ---- Asedios: las máquinas cercan un mundo y piden ayuda. Ir o no ir es decisión de quien juega ---- */
+const premioAs=s=>({cr:Math.round((150+S.nivel*4)*paga2(s)/5)*5,luces:20,rel:10});
+function mueveAsedio(){const a=S.abi.as,ev=[];if(a){if(S.ciclo<a.c)return ev;const s=S.sis[a.s];S.abi.as=null;S.abi.na=S.ciclo+3;if(s.dueno===0){S.moral=max(5,S.moral-3);s.eco=max(0,s.eco-6)}else if(s.dueno>0)S.fac[s.dueno-1].rel=max(0,S.fac[s.dueno-1].rel-2);ev.push(['e_asedioFin',s.n]);return ev}
+  if(S.ciclo<4||S.ciclo<S.abi.na||!S.vistas.lib||azar()>.3)return ev;const d=lejania([S.abi.en]),l=S.sis.filter(s=>s.dueno>=0&&s.id!==7&&d[s.id]>0&&d[s.id]<=4&&!(s.dueno>0&&S.fac[s.dueno-1].guerra));if(!l.length)return ev;const s=azar.d(l);S.abi.as={s:s.id,c:S.ciclo+4,n:6+peligro(s)*2,h:0};ev.push(['e_asedio',s.n]);return ev}
+function ganaAsedio(){const a=S.abi.as,s=S.sis[a.s],p=premioAs(s);suma({cr:p.cr});S.luces+=p.luces;if(s.dueno>0){const f=S.fac[s.dueno-1];f.rel=min(100,f.rel+p.rel)}else S.moral=min(100,S.moral+6);S.abi.as=null;S.abi.na=S.ciclo+4;anota('e_salvado',s.n);return p}
+/* ---- Lo que hay en cada sistema además de su mundo: un Ancla por era, naves a la deriva y una Grieta que se mueve ---- */
+/* La Grieta se corre cada cuatro ciclos, siempre a menos de cuatro saltos de casa. Con una bajada a medias, espera */
+function dondeGrieta(){const a=S.abi,t=piso(S.ciclo/4)+1;if(a.gr<0||!S.gri&&a.gc!==t){a.gc=t;const d=lejania([0]),r=Azar(semilla(S.sem+':gr'+t)),l=S.sis.filter(s=>s.id!==7&&d[s.id]>0&&d[s.id]<4);a.gr=(l.length?r.d(l):S.sis[0]).id}return a.gr}
+const deriva=s=>s.id%3===1;
+function lugaresDe(s){const l=[];if(s.id<10)l.push({t:'ancla',e:s.id,n:T('anclaDe',ERAS[s.id].m)});if(deriva(s))l.push({t:'exped',n:T('deriva')});if(dondeGrieta()===s.id)l.push({t:'grieta',n:T('grieta')});return l}
