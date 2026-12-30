@@ -20,6 +20,9 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Precios, producción, potencias y premios | `juego/src/estado.js` |
 | Incursión, cenital o en primera persona | `juego/src/suelo.js` |
 | Naves | `juego/src/vuelo.js` |
+| **Espacio abierto:** reglas (`S.abi`, se prueban en Node) | `juego/src/abierto.js` |
+| Vuelo libre, carta, botón de acción (`Acto`) y transiciones (`Paso`) | `juego/src/espacio.js` |
+| Superficie, nave por dentro, estación: `this.usa(clave,x,y,nombre,acción)` pone una cosa que se usa | `juego/src/lugares.js` |
 | Personaje, gente, máquinas y objetos en 3D | `juego/src/cuerpos.js` |
 | Naves, torretas y cabina por dentro en 3D | `juego/src/naves.js` |
 | Expedición, retos por código y Aula | `juego/src/rutas.js` (reglas) y `juego/src/expedicion.js` (pantallas) |
@@ -44,7 +47,7 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 Llave `planetsatwar.v4`. Se agregan campos con valor por defecto; nunca se borran ni cambian de sentido. Una partida importada se limpia antes de usarse.
 
 ## Comprobar
-`npm run construir && npm run prueba`. `npm run humo` antes de publicar. Si cambias vida, daño u oleadas de Las Anclas o La Grieta: `node tools/dificultad-modos.mjs`.
+`npm run construir && npm run prueba`. `npm run humo` antes de publicar; `LIBRE=cel:2 node tools/humo.mjs` corre solo una parte del espacio abierto. Si cambias vida, daño u oleadas de Las Anclas o La Grieta: `node tools/dificultad-modos.mjs`.
 
 ## Lo que no se negocia
 Sin internet, nada que se pague da ventaja, ninguna ciencia inventada presentada como real, y sin material ajeno.

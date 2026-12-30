@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 29 de diciembre de 2026 · versión 5.2.0*
+*Al día: 30 de diciembre de 2026 · versión 6.0.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -16,7 +16,7 @@ Copia esto:
 ## 1. Estado
 | Parte | Estado |
 |---|---|
-| Juego: cien niveles, historia, expedición, Las Anclas y La Grieta | Completo |
+| Juego: cien niveles, historia, espacio abierto, expedición, Las Anclas y La Grieta | Completo |
 | Nueve lenguas | Escritas y completas. Falta revisión nativa |
 | Página oficial en español e inglés | Lista. Sale sola con cada cambio en `main` |
 | Android | APK y AAB firmadas. **Sin probar en un teléfono real** |
@@ -30,6 +30,7 @@ Copia esto:
 - `npm run humo`: sin errores en celular y PC simulados. El piloto automático superó los niveles 1, 3, 5, 6, 7, 9, 10 y 45. En el 2, el 20 y el 62 no terminó a tiempo; no hubo error, pero conviene que una persona los juegue.
 - `npm run luz`: las diez eras, todos los cuerpos, las naves, los dos modos y el hangar, sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software.
 - `npm run luz-tiempo`: En una tarjeta de Apple virtual (la que presta GitHub) va entre 56 y 60 cuadros por segundo en las cuatro escenas, en tamaño de celular y en 1920 × 1080, con los tres niveles; una sola toma bajó a 35, justo la primera, mientras se preparaban los sombreadores. **Falta un celular real.**
+- **Espacio abierto:** un recorrido por máquina mina, investiga, saluda, pelea, salta, aterriza, cae, recupera, conversa, vende y cobra, en celular, en PC y con el dibujo clásico. `LIBRE=cel:1 node tools/humo.mjs` corre una parte (vista `cel`, `clasico` o `pc`; parte 1 a 4) en unos 20 segundos; `SOLO='tierra|nave' npm run luz` dibuja solo esas escenas.
 - **No comprobado:** teléfonos reales, mandos reales, iPhone, y la dificultad con gente de verdad.
 
 ## 3. Comandos
@@ -53,6 +54,9 @@ Copia esto:
 | `juego/src/datos.js` | Eras, misiones, armas, ciencia, edificios y cosméticos |
 | `juego/src/estado.js` | Partida, economía, potencias y premios |
 | `juego/src/suelo.js` | Incursiones a pie, desde arriba y en primera persona |
+| `juego/src/abierto.js` | Reglas del espacio abierto, sin pantalla: bodega, peligro, señales, bitácora y encargos (`S.abi`) |
+| `juego/src/espacio.js` | Vuelo libre, carta, acción según el lugar y transiciones |
+| `juego/src/lugares.js` | Superficie, nave por dentro, estación, taller y tablero |
 | `juego/comun/luz.js` | Motor de luz: materiales, resplandor, oclusión, ACES, etalonaje. Igual en los dos juegos |
 | `juego/src/luz3d.js` | Cielo, mundo a pie y vuelo en 3D con ese motor |
 | `juego/src/vuelo.js` | Misiones en nave |

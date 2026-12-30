@@ -18,6 +18,7 @@ Quieres salvar tu mundo y descubres que está en el lugar de otro.
 ## Las maneras de jugar
 | Manera | Vista | Qué se hace |
 |---|---|---|
+| **Espacio abierto** | Tercera persona, cabina, cenital y primera persona | Volar entre 24 sistemas, aterrizar, caminar tu nave, atracar y comerciar, sin misión ni reloj |
 | Incursión | Cenital o primera persona, se cambia cuando quieras | Apagar máquinas, juntar fragmentos, rescatar gente, resistir, vencer guardianes |
 | Vuelo | Tercera persona | Cazar, escoltar, cruzar aros, naves nodriza |
 | Planeta | Panorámica | Construir y mantener el equilibrio |
@@ -26,6 +27,8 @@ Quieres salvar tu mundo y descubres que está en el lugar de otro.
 | Las Anclas | Oblicua | Bajar por salas con tres personajes, relevarse, usar cuatro habilidades por personaje, mejorar su equipo y apagar al guardián |
 | La Grieta | Oblicua | Limpiar salas cerradas, esquivar ráfagas con dibujo, recoger armas y comprar en el puesto. Quien cae empieza de nuevo |
 | Expedición | Cenital o primera persona | Se elige el camino piso a piso, los módulos se acumulan y hay reto del día y retos por código |
+
+Cómo funciona cada una, explicado para jugar: `MODOS-DE-JUEGO.md`.
 
 ## Las diez misiones de cada era
 Incursión, caza, fragmentos, entrega, escolta, rescate, carrera de aros, tratado, resistir y guardián. Algunas eras cambian una por nave nodriza. El mundo, los rivales y la dificultad cambian con la era.
@@ -80,6 +83,7 @@ Compartir es el canónico: de ahí nace Duo Blaster.
 - **Armas:** diez. **Ciencia:** dieciséis avances en cuatro ramas. **Módulos de expedición:** dieciocho. **Máquinas:** once y un guardián con firma propia por mundo. **Aula:** diez preguntas de ciencia real.
 - **Escuadra (Las Anclas):** seis personajes. Nahia, Cabo y Sool están desde el comienzo; Varek, Ilan y Eco llegan con la campaña o con las honduras. Las habilidades se abren en los niveles 1, 3, 6 y 10. Tres piezas de equipo y cinco rarezas; lo que sobra se funde y sirve para entrenar. No hay azar pagado.
 - **La Grieta:** cuatro habilidades y tres mascotas (Tuerca, Musgo y Chispa). Solo hiere lo que toca el círculo blanco; pasar rozando una bala devuelve energía. Cada cinco pisos hay guardián.
+- **Espacio abierto:** bodega (40, hasta 140), cuatro partes de la nave con cinco mejoras, peligro de 0 a 5 según la distancia a casa y la guerra, ocho señales con dos salidas, cinco clases de encargo, 120 registros y confianza de la tripulación. Lo perdido queda donde caíste.
 - **Cosméticos:** trajes, naves y estilos de dibujo. Cada uno se gana en un nivel y tiene su lugar en la historia. Comprarlo solo lo adelanta.
 
 Los números exactos viven en `juego/src/datos.js`. Si este texto y el código difieren, manda el código.
@@ -89,4 +93,4 @@ Los números exactos viven en `juego/src/datos.js`. Si este texto y el código d
 2. Perder nunca borra nada.
 3. Toda decisión tiene un costo y ninguna es la tonta.
 4. Lo que se presenta como ciencia es cierto y se dice cuándo está en discusión.
-5. Todo público: sin sangre y sin crueldad.
+5. Historia madura y seria, sin sangre y sin crueldad mostrada.

@@ -1,5 +1,5 @@
 # Planets At War · plan vivo
-*Al día: 29 de diciembre de 2026. Una línea por pedido, con su estado. El plan cambia: se vuelve atrás cuando haga falta.*
+*Al día: 30 de diciembre de 2026. Una línea por pedido, con su estado. El plan cambia: se vuelve atrás cuando haga falta.*
 
 ## Las diez fases
 | # | Fase | Estado | Qué dejó |
@@ -23,7 +23,9 @@
 | 2D, vectorial, 3D, texto y pixel juntos | Completado |
 | Gestión, economía, estrategia, rol, bases, exploración y misterio | Completado |
 | Roguelite y contenido que no se acaba | Completado: Expedición y niveles después del cien |
-| Mundo abierto | En proceso: la galaxia se explora con libertad por mapa. No es un mundo continuo que se camine de punta a punta |
+| Mundo abierto (y 30‑dic: «el mundo abierto es el espacio, tu nave, los planetas») | Completado en la 6.0.0: vuelo libre, aterrizaje, nave que se camina, estaciones y 24 sistemas unidos por balizas. Falta la opinión del autor |
+| Volver al documento original y a las referencias, y aplicar lo aprendido (30‑dic) | Completado en la 6.0.0 (`INVESTIGACION.md`). No se pudieron ver videos: se leyeron análisis, guías y charlas |
+| Informe de los modos de juego (30‑dic) | Completado: `MODOS-DE-JUEGO.md` |
 | Cooperativo | En proceso: el juego de a dos vive en Duo Blaster |
 | Personaje modelado en 3D y no como un plano (29‑dic) | Completado: personaje, manos, gente, máquinas, guardianes, objetos y hangar |
 | Seguir mejorando y ampliando los dos juegos (29‑dic) | Completado: Planets At War 4.3.0 y Duo Blaster 1.2.0 |

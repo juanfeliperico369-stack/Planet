@@ -10,7 +10,7 @@ function sistemas(sem){const r=Azar(sem),fijos=[['Terranova','hogar',.5,.52,1],[
 /* Rutas: cada sistema se une a sus tres vecinos más cercanos. */
 const vecinos=(l,s)=>l.filter(o=>o!==s).sort((a,b)=>hyp(a.x-s.x,a.y-s.y)-hyp(b.x-s.x,b.y-s.y)).slice(0,3);
 function nueva(){const sem=(Date.now()^Math.random()*1e9)>>>0,s={v:4,sem,nivel:1,xp:0,rango:1,puntos:0,at:{vida:0,dano:0,vel:0,suerte:0},luces:0,res:{cr:180,en:60,mi:90,al:80,ci:20},sis:sistemas(sem),fac:[{rel:44},{rel:57},{rel:27}],flota:6,pob:1200,moral:72,ciclo:1,
-  precios:{mi:3,al:2.4,ci:7,en:2},tec:{},armas:[0],arma:[0,0],tiene:{t:[0],n:[0],p:[0]},lleva:{t:0,n:0,p:0},decide:{},luz:0,muro:0,vistas:{},cron:[],fallos:0,record:0,exp:null,anc:nuevaAnc(),gri:null,recGri:0,retos:{},aula:{},historia:false,final:null,todo:false,stats:{apagados:0,rescates:0,batallas:0,hechas:0}};
+  precios:{mi:3,al:2.4,ci:7,en:2},tec:{},armas:[0],arma:[0,0],tiene:{t:[0],n:[0],p:[0]},lleva:{t:0,n:0,p:0},decide:{},luz:0,muro:0,vistas:{},cron:[],fallos:0,record:0,exp:null,anc:nuevaAnc(),gri:null,recGri:0,abi:nuevaAbi(),retos:{},aula:{},historia:false,final:null,todo:false,stats:{apagados:0,rescates:0,batallas:0,hechas:0}};
   const t=s.sis[0];t.obras[4]={k:'solar',l:1};t.obras[5]={k:'habitat',l:1};t.obras[6]={k:'huerto',l:1};t.obras[7]={k:'mina',l:1};return s}
 function cargar(){const x=Bodega.lee(LLAVE);if(x&&x.v===4&&Array.isArray(x.sis))S=arreglaModos(Object.assign(nueva(),x));return!!S}
 const guardar=()=>S&&Bodega.guarda(LLAVE,S);

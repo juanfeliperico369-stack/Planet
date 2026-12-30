@@ -40,4 +40,4 @@ const validaGri=g=>!!g&&enteros(g.sem,0,BASE36-1)&&enteros(g.p,1,9999)&&(g.v===n
 const eraGri=p=>piso((p-1)/5)%10,difGri=p=>3+p*3.4;
 function cierraGri(g){const l=g.p*7+piso(g.ap/5)+piso(g.mon/12);S.luces+=l;const antes=S.recGri;S.recGri=max(S.recGri,g.p-1);S.gri=null;return{luces:l,nuevo:S.recGri>antes}}
 /* Las dos partidas ajenas se comprueban antes de abrirse */
-const arreglaModos=x=>{if(!validaAnc(x.anc))x.anc=nuevaAnc();if(!validaGri(x.gri))x.gri=null;if(!enteros(x.recGri,0,9999))x.recGri=0;return x};
+const arreglaModos=x=>{if(!validaAnc(x.anc))x.anc=nuevaAnc();if(!validaGri(x.gri))x.gri=null;if(!enteros(x.recGri,0,9999))x.recGri=0;x.abi=arreglaAbi(x.abi);return x};
