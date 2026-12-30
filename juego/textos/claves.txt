@@ -37,3 +37,4 @@ ab7: alMundo|entrar|anclaDe|anclaDuerme|deriva
 ju: juntos|juntosTxt|personas|nPersonas|manoTec|manoDedos|manoFle|manoPad|faltaMando|conectado|desconectar|invitarWifi|unirse|esperaTxt|pausaInv|otraVer
 re: tuCodigo|suCodigo|conectar|esperando|compartir|seFue|sinRed
 da: darPieza|dar|teDieron|leDiste|noCabe|sinPiezas
+ab8: puestos|puestosTxt|puestoD|repara|filaRota|lanzadera|rutaT|rutaQ|rutaSig|rutaSigTxt|rutaDir|rutaDirTxt|brecha|abGana|abPierde|abAqui|evaTip|o_abordaje|d_abordaje

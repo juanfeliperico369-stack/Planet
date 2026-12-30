@@ -1,5 +1,5 @@
 # Planets At War · lo pedido y dónde está
-*Versión 7.0.0 · 30 de diciembre de 2026. Revisado contra el documento de 2024 («Trabajo final») y el encargo inicial.*
+*Versión 8.0.0 · 30 de diciembre de 2026. Revisado contra el documento de 2024 («Trabajo final») y el encargo inicial.*
 
 **Hecho** = está en el juego y se revisó por máquina. **Alternativa** = lo original pide servidores y aquí se resuelve sin ellos. **Falta** = depende de algo que no está en el código.
 

@@ -2,7 +2,7 @@
 class Salas extends Suelo{
   /* o.tipos: qué hay en cada sala, en orden. La primera es la entrada y la última guarda la salida o al guardián */
   constructor(o){super(o);this.fp=false;this.fija=true;this.modoRaton();this.cerr=null;this.nace=[];this.zon=[];this.llu=[];this.tor=[];this.rayos=[];this.caidos=0;this.seg=0;
-    const mo=(c,f)=>pinturaC(t=>{t.fillStyle='#10131c';t.fillRect(4,4,9,9);t.fillStyle=c;t.fillRect(5,5,7,7);t.fillStyle='#fff';f?f(t):t.fillRect(6,6,2,2)});Object.assign(this.sp,{moneda:mo('#f6c65b'),bate:mo('#5cc4c0',t=>{t.fillRect(8,6,1,5)}),puesto:mo('#c58cf0'),fuente:mo('#8fd17c'),estatua:mo('#dfe9ee')});RAREZA.forEach((c,i)=>this.sp['arma'+i]=this.sp['botin'+i]=mo(c));
+    const mo=(c,f)=>pinturaC(t=>{t.fillStyle='#1b2340';t.fillRect(4,4,9,9);t.fillStyle=c;t.fillRect(5,5,7,7);t.fillStyle='#fff';f?f(t):t.fillRect(6,6,2,2)});Object.assign(this.sp,{moneda:mo('#f6c65b'),bate:mo('#5cc4c0',t=>{t.fillRect(8,6,1,5)}),puesto:mo('#c58cf0'),fuente:mo('#8fd17c'),estatua:mo('#dfe9ee')});RAREZA.forEach((c,i)=>this.sp['arma'+i]=this.sp['botin'+i]=mo(c));
     const s=this.sal[0];s.hecha=1}
   mapa(){const r=this.r,g=this.g=new Uint8Array(G*G).fill(1),n=this.tipos.length;this.hpT=new Uint8Array(G*G).fill(3);this.pz=new Uint8Array(G*G);let cam;do{cam=[r.e(0,8)];while(cam.length<n){const c=cam[cam.length-1],v=[c%3>0&&c-1,c%3<2&&c+1,c>2&&c-3,c<6&&c+3].filter(q=>q!==false&&!cam.includes(q));if(!v.length)break;cam.push(r.d(v))}}while(cam.length<n);
     const sal=this.sal=cam.map((c,i)=>{const k=this.tipos[i],cx=8+15*(c%3),cy=8+15*piso(c/3),w=k==='jefe'?13:r.e(9,12),h2=k==='jefe'?13:r.e(9,12);return{x:cx-piso(w/2)+1,y:cy-piso(h2/2)+1,w,h:h2,cx:cx+1,cy:cy+1,k,X:cx,Y:cy,ol:0}});

@@ -16,4 +16,4 @@ function figura(n,pal){const k=n+Object.values(pal).join();if(_fig[k])return _fi
 function pinturaC(dib){const c=document.createElement('canvas');c.width=c.height=16;const x=c.getContext('2d');dib(x);return{c,b:c,p:new Uint32Array(x.getImageData(0,0,16,16).data.buffer),pb:new Uint32Array(x.getImageData(0,0,16,16).data.buffer)}}
 const hex=c=>{c=c.replace('#','');if(c.length===3)c=[...c].map(q=>q+q).join('');return[parseInt(c.slice(0,2),16),parseInt(c.slice(2,4),16),parseInt(c.slice(4,6),16)]};
 const mezcla=(a,b,t)=>{a=hex(a);b=hex(b);return'#'+a.map((v,i)=>Math.round(mez(v,b[i],t)).toString(16).padStart(2,'0')).join('')};
-const bola=(c,r)=>pinturaC(x=>{x.fillStyle='#10131c';x.beginPath();x.arc(8,8,r+1,0,TAU);x.fill();x.fillStyle=c;x.beginPath();x.arc(8,8,r,0,TAU);x.fill();x.fillStyle='#fff';x.fillRect(6,5,3,2)});
+const bola=(c,r)=>pinturaC(x=>{x.fillStyle='#1b2340';x.beginPath();x.arc(8,8,r+1,0,TAU);x.fill();x.fillStyle=c;x.beginPath();x.arc(8,8,r,0,TAU);x.fill();x.fillStyle='#fff';x.fillRect(6,5,3,2)});

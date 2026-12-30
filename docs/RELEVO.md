@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 30 de diciembre de 2026 · versión 7.0.0*
+*Al día: 30 de diciembre de 2026 · versión 8.0.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -28,7 +28,8 @@ Copia esto:
 
 ## 2. Lo comprobado
 - `npm run prueba`: todo en orden en nueve lenguas, economía y cien niveles.
-- `npm run humo`: sin errores en celular y PC simulados. El piloto automático superó los niveles 1, 3, 5, 6, 7, 9, 10 y 45. En el 2, el 20 y el 62 no terminó a tiempo; no hubo error, pero conviene que una persona los juegue.
+- `npm run humo` (30‑dic, por partes; `TRIPULA=1` recorre averías, rutas y abordaje): sin errores en celular y PC simulados. En los niveles 20, 45 y 62 ese recorrido se corta a los 63 segundos sin terminar; no hay error, y el piloto de `npm run dificultad` sí los supera.
+- `node tools/dificultad.mjs 2`: ningún nivel sin superar; entre 94 % y 100 % según la era.
 - `npm run luz`: las diez eras, todos los cuerpos, las naves, los dos modos y el hangar, sin fallas, y el juego se recupera si el equipo suelta la tarjeta gráfica. Se corre por software.
 - `npm run luz-tiempo`: En una tarjeta de Apple virtual (la que presta GitHub) va entre 56 y 60 cuadros por segundo en las cuatro escenas, en tamaño de celular y en 1920 × 1080, con los tres niveles; una sola toma bajó a 35, justo la primera, mientras se preparaban los sombreadores. **Falta un celular real.**
 - **Espacio abierto:** un recorrido por máquina mina, investiga, saluda, pelea, salta, aterriza, cae, recupera, conversa, vende y cobra, en celular, en PC y con el dibujo clásico. `LIBRE=cel:1 node tools/humo.mjs` corre una parte (vista `cel`, `clasico` o `pc`; parte 1 a 4) en unos 20 segundos; `SOLO='tierra|nave' npm run luz` dibuja solo esas escenas.
