@@ -40,6 +40,10 @@
 | Un puente entre los universos, cada historia independiente (29‑dic) | Completado en Planets At War 5.2.0 y Doc Element 7.1.1 (`PUENTE.md`). **En proceso:** los ecos de Space No Limits, God Of The Gods, Polarización y God of the Existence están escritos como propuesta; el autor decide. «Water eggs» era «Easter eggs»: corregido el 30‑dic |
 | Estética más limpia: paz, misticismo y espiritualidad, amplia y realista, con menos contraste, sin volverse para niños (30‑dic) | Completado en la 8.0.0, «Vigilia»: `ARTE.md`. Falta la opinión del autor |
 | Aprender de *1945 Air Force* y *Space Crew* (30‑dic) | Completado en la 8.0.0: puestos de la tripulación, averías, abordajes, maniobra evasiva, escuadrillas en formación y ruta directa o en silencio. No se pudieron ver videos: se leyeron fichas, guías y reseñas (`INVESTIGACION.md`) |
+| Carreras especiales y vehículos para crear y explorar los planetas (30‑dic) | Completado en la 8.1.0: tres vehículos, 48 carreras y obras que se quedan |
+| Entrar y explorar los mares de los planetas (30‑dic) | Completado en la 8.1.0: siete clases de mar, sumergible y nado |
+| Qué del documento está, qué falta y qué quedó por fuera (30‑dic) | Completado: `CUMPLIMIENTO.md`, § 2 y § 7 |
+| Lo que falta del documento: supervivencia por clima, otra galaxia, cyberpunk y steampunk, huerta (30‑dic) | No completado. Es lo que sigue |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |

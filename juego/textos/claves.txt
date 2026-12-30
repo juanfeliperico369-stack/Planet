@@ -38,3 +38,6 @@ ju: juntos|juntosTxt|personas|nPersonas|manoTec|manoDedos|manoFle|manoPad|faltaM
 re: tuCodigo|suCodigo|conectar|esperando|compartir|seFue|sinRed
 da: darPieza|dar|teDieron|leDiste|noCabe|sinPiezas
 ab8: puestos|puestosTxt|puestoD|repara|filaRota|lanzadera|rutaT|rutaQ|rutaSig|rutaSigTxt|rutaDir|rutaDirTxt|brecha|abGana|abPierde|abAqui|evaTip|o_abordaje|d_abordaje
+qr: qrTxt|qrLee|qrNo
+ve: cochera|montar|bajar|vehQ|vehMed|vehTip|vehGana|retirar|rocaN|rocaD|sinSitio|obraTope|obraQ|correr|dejarC|vueltaN|tiempo3|fuera
+mr: bucear|emerger|superficie|oxigeno|pocoAire|sinAire|nadar|marTodo

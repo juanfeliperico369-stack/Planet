@@ -1,5 +1,5 @@
 # Planets At War · relevo
-*Al día: 30 de diciembre de 2026 · versión 8.0.0*
+*Al día: 30 de diciembre de 2026 · versión 8.1.0*
 
 > El historial hasta la 4.3.0 está en `docs/ENTREGA-IA-CENTRAL.md`. Desde la 5.0.0 el desarrollo sigue aquí, con la IA central.
 
@@ -66,6 +66,10 @@ Copia esto:
 | `juego/src/cuerpos.js` | Piezas, máquinas, guardianes y objetos en 3D |
 | `juego/src/figuras.js` | Los personajes: medidas del esqueleto, piel, trajes, caras y armas |
 | `juego/src/vida.js` | Cómo se mueven y sienten: marcha, muelles, gestos, ánimo y caras (`Cuerpos.heroe`, `Cuerpos.emo`) |
+| `juego/src/carreras.js` | Reglas de vehículos, pistas, medallas y obras, sin pantalla (`S.abi.ve/vk/ca/ob/ta`) |
+| `juego/src/vehiculos.js` | Montar, conducir, taladrar, construir y correr; modelos de los vehículos |
+| `juego/src/mares.js` | Los mares: paletas `m0`–`m6`, clase `Mar`, aire, corriente y registro (`S.abi.ma`) |
+| `juego/comun/qr.js` | Códigos QR propios para invitar por wifi. Igual en los dos juegos |
 | `juego/src/vivo.js` | El mundo vivo: viento, animales, clima, sonido del lugar, frases con su voz, rutina de las máquinas, mantas y convoy |
 | `juego/src/naves.js` | Naves, nodriza, torretas y cabina en 3D |
 | `juego/src/rutas.js`, `expedicion.js` | Expedición, códigos y Aula: reglas y pantallas |
@@ -82,6 +86,7 @@ Copia esto:
 | `android/` | La app |
 
 ## 5. Cuidados
+- `juego/comun/qr.js` hace el código QR sin librerías. En la app de Android no se pide permiso de cámara: se lee con la cámara del teléfono y se pega el texto. El botón «Leer con la cámara» solo sale en navegadores con `BarcodeDetector`.
 - El flujo «Equipos» de GitHub (`equipos.yml`) abre el programa en Windows, Mac y Linux y mide la luz. Corre solo cuando cambia `pc/`, sus herramientas o `luz.js`, y no deja archivos para descargar.
 - `dist/pago`, `dist/tienda`, `dist/pc` y el compendio no van en la página: `pruebas.yml` los quita antes de publicar.
 - El dibujo clásico no se borra: es el respaldo cuando no hay WebGL2, cuando la tarjeta falla o cuando la persona elige calidad baja. Lo que informa se dibuja en los dos.

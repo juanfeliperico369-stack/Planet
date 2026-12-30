@@ -1,16 +1,18 @@
 /* El espacio libre, sin pantalla: dónde estás, qué llevas, qué has visto y qué te encargaron. Se prueba en Node.
    Regla de la casa: perder nunca borra nada. Lo que llevabas queda donde caíste y se puede volver por ello. */
 const BODEGA0=40,PESO={mi:1,ci:1,re:4},VISTAS=['mundo','fauna','otra','flora','reliquia'],PARTES=['bod','mot','cas','sen'],ENCARGOS=['caza','senal','mineral','registro','viaje'];
-const nuevaAbi=()=>({en:0,v:1,bod:{mi:0,ci:0,re:0},me:{bod:0,mot:0,cas:0,sen:0},per:null,bit:{},enc:[],ech:[],se:{},con:{},ha:{},viajes:0,pu:-1,dip:-1,ru:-1,fl:[null,null,null],as:null,na:0,lu:'nave',gr:-1,gc:0,pt:['nahia','cabo','sool'],ab:0});
+const nuevaAbi=()=>({en:0,v:1,bod:{mi:0,ci:0,re:0},me:{bod:0,mot:0,cas:0,sen:0},per:null,bit:{},enc:[],ech:[],se:{},con:{},ha:{},viajes:0,pu:-1,dip:-1,ru:-1,fl:[null,null,null],as:null,na:0,lu:'nave',gr:-1,gc:0,pt:['nahia','cabo','sool'],ab:0,ve:[1,0,0],vk:0,ca:{},ob:{},ta:{},ma:{}});
 const eraSis=s=>s.id<10?s.id%10:s.id%8;
 /* Una copia dañada o ajena se limpia campo por campo */
 function arreglaAbi(x){const b=nuevaAbi();if(!x||typeof x!=='object')return b;const N=(v,a,z,d=a)=>Number.isFinite(v)?lim(v,a,z):d,E=(v,a,z,d=a)=>piso(N(v,a,z,d)),O=o=>o&&typeof o==='object'?o:{},car=o=>({mi:E(O(o).mi,0,999),ci:E(O(o).ci,0,999),re:E(O(o).re,0,99)});
   b.en=E(x.en,0,23);b.v=N(x.v,.05,1,1);b.bod=car(x.bod);for(const k of PARTES)b.me[k]=E(O(x.me)[k],0,5);b.viajes=E(x.viajes,0,1e6);b.pu=E(x.pu,-1,23);b.dip=E(x.dip,-1,1e6);b.ru=E(x.ru,-1,23);
-  if(x.per&&typeof x.per==='object')b.per={s:E(x.per.s,0,23),t:['mundo','luna'].includes(x.per.t)?x.per.t:'vuelo',x:N(x.per.x,-500,500,0),y:N(x.per.y,-200,200,0),z:N(x.per.z,-500,500,0),b:car(x.per.b)};
+  if(x.per&&typeof x.per==='object')b.per={s:E(x.per.s,0,23),t:['mundo','luna','mar'].includes(x.per.t)?x.per.t:'vuelo',x:N(x.per.x,-500,500,0),y:N(x.per.y,-200,200,0),z:N(x.per.z,-500,500,0),b:car(x.per.b)};
   for(const k in O(x.bit))if(/^(1?\d|2[0-3])[a-e]$/.test(k))b.bit[k]=1;for(const k in O(x.se)){const v=x.se[k];if(/^(1?\d|2[0-3])$/.test(k)&&Array.isArray(v))b.se[k]=[E(v[0],0,1e6),E(v[1],0,255)]}
   for(const k of GENTE){b.con[k]=E(O(x.con)[k],0,5);b.ha[k]=E(O(x.ha)[k],0,1e6)}
   if(Array.isArray(x.enc))b.enc=x.enc.filter(e=>e&&ENCARGOS.includes(e.k)&&/^\d+\.\d+\.\d$/.test(e.q)).slice(0,3).map(e=>({q:e.q,k:e.k,n:E(e.n,1,99),h:E(e.h,0,99),d:E(e.d,0,23),cr:E(e.cr,0,9999),lu:E(e.lu,0,999),f:E(e.f,0,3)}));
-  if(Array.isArray(x.fl))b.fl=[0,1,2].map(i=>{const q=x.fl[i];return q&&typeof q==='object'?{n:E(q.n,1,3),h:E(q.h,0,1e6)}:null});b.na=E(x.na,0,1e6);if(/^(nave|espacio|mundo|luna|puerto)$/.test(x.lu))b.lu=x.lu;b.gr=E(x.gr,-1,23);b.gc=E(x.gc,0,1e6);b.ab=E(x.ab,0,1e6);if(Array.isArray(x.pt)&&x.pt.length===3&&x.pt.every(k=>GENTE.includes(k))&&new Set(x.pt).size===3)b.pt=x.pt.slice();if(x.as&&typeof x.as==='object')b.as={s:E(x.as.s,0,23),c:E(x.as.c,0,1e6),n:E(x.as.n,1,40),h:E(x.as.h,0,40)};
+  if(Array.isArray(x.fl))b.fl=[0,1,2].map(i=>{const q=x.fl[i];return q&&typeof q==='object'?{n:E(q.n,1,3),h:E(q.h,0,1e6)}:null});b.na=E(x.na,0,1e6);if(/^(nave|espacio|mundo|luna|mar|puerto)$/.test(x.lu))b.lu=x.lu;b.gr=E(x.gr,-1,23);b.gc=E(x.gc,0,1e6);b.ab=E(x.ab,0,1e6);if(Array.isArray(x.pt)&&x.pt.length===3&&x.pt.every(k=>GENTE.includes(k))&&new Set(x.pt).size===3)b.pt=x.pt.slice();if(x.as&&typeof x.as==='object')b.as={s:E(x.as.s,0,23),c:E(x.as.c,0,1e6),n:E(x.as.n,1,40),h:E(x.as.h,0,40)};
+  if(Array.isArray(x.ve))b.ve=[1,E(x.ve[1],0,1),E(x.ve[2],0,1)];b.vk=E(x.vk,0,2);if(!b.ve[b.vk])b.vk=0;const LU=/^(1?\d|2[0-3])[ml]$/;for(const k in O(x.ca))if(LU.test(k))b.ca[k]=E(x.ca[k],0,3);
+  for(const k in O(x.ma))if(/^(1?\d|2[0-3])$/.test(k))b.ma[k]=E(x.ma[k],0,15);for(const k in O(x.ob))if(LU.test(k)&&Array.isArray(x.ob[k]))b.ob[k]=x.ob[k].filter(Array.isArray).slice(0,TOPE_OB).map(q=>[E(q[0],0,OBM.length-1),N(q[1],3,43),N(q[2],3,43)]);for(const k in O(x.ta))if(LU.test(k)&&Array.isArray(x.ta[k]))b.ta[k]=x.ta[k].slice(0,TOPE_TA).map(v=>E(v,0,46*46*2-1));
   if(Array.isArray(x.ech))b.ech=x.ech.filter(q=>/^\d+\.\d+\.\d$/.test(q)).slice(-12);return b}
 /* ---- Puestos: quién atiende motores, armas y escudos. La confianza hace mejor el puesto ---- */
 const PUESTOS=['mo','ar','es'],enPuesto=i=>{const k=S.abi.pt[i];return k&&disponible(k)?k:null},bonoPuesto=i=>enPuesto(i)?.04+apego(enPuesto(i))*.012:0;

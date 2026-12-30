@@ -167,3 +167,16 @@ sisNave: Motori|Armi|Scudi
 averiaT: Motori danneggiati|Armi danneggiate|Scudi danneggiati
 listoSis: Motori a posto|Armi a posto|Scudi a posto
 abVoz: Ho contato chi è entrato e chi è uscito. Il conto mi piace.|Lo scafo ha retto. Anch'io, quasi.|Nessuno è rimasto indietro. Mi basta.|Avete lottato senza sosta. Le macchine non hanno paura; voi sì, e avete continuato.|Questo non sarà in nessun trattato, ma lo ricorderò.|Ho sentito i loro ordini prima che entrassero. Venivano a prendermi.
+qr: Leggi questo riquadro con la fotocamera dell'altro telefono, copia il testo e incollalo lì.|Leggi con la fotocamera|Non è stato possibile usare la fotocamera. Copia il codice come testo.
+ve: Garage|Sali|Scendi|Si vincono con le medaglie di gara o si comprano. Medaglie: {0}|{0} medaglie|Spinta: lo stesso pulsante della schivata. Tira indietro la leva per frenare.|Ora hai: {0}|Togli ciò che è qui|Alza roccia|Chiude un passaggio o fa un muro|Qui non ci sta|Questo mondo non accetta altri cambiamenti|Va davanti alla macchina e sarà ancora lì al tuo ritorno.|Corri|Lascia la gara|Giro {0}/{1}|Tempo: {0} s|fuori
+vehN: Rondone|Mulattiere|Cava|Lamantino
+vehD: Il più veloce. Fluttua: il suolo che brucia non lo tocca.|Raccoglie i filoni al passaggio e indica cosa resta da registrare.|Apre la roccia davanti e costruisce.|Sommergibile. Porta aria e luce.
+carN: Circuito|A cronometro|L'ultimo esce
+carD: Tre giri contro tre rivali.|Due giri in solitaria. Il tempo decide la medaglia.|A ogni giro esce chi è ultimo.
+medN: Nessuna medaglia|Bronzo|Argento|Oro
+obmN: Giardino|Casa|Faro|Monumento
+obmD: Ecologia +2|Popolazione +4|Difesa +1|Morale +2
+mr: Immergersi|Risalire in superficie|Superficie|Aria|Resta poca aria. Cerca le bolle.|L'aria è finita e sei tornato su. Ciò che portavi è ancora laggiù.|Uscire a nuotare|Mare completo
+marN: Mare di corallo|Salamoia quieta|Lago di ferro|Laguna verde|Mare sotto il ghiaccio|Mare di sorgenti calde|Il mare senza sole
+marD: Sulla Terra circa metà dell'ossigeno nasce nell'acqua, grazie a esseri quasi invisibili.|L'acqua molto salata può restare liquida a decine di gradi sotto zero.|Su Marte ci sono argille e valli che si formano solo con l'acqua. Fu un mondo bagnato.|Certe alghe giganti crescono fino a mezzo metro al giorno.|Europa, luna di Giove, potrebbe avere sotto il ghiaccio più acqua di tutti gli oceani della Terra.|Accanto alle sorgenti calde dei fondali c'è vita che non dipende dalla luce del Sole.|Sulla Terra, ogni dieci metri d'acqua pesano come un'altra atmosfera intera.
+g_mar: Sott'acqua|Tieni d'occhio l'aria. Nel sommergibile dura; a nuoto finisce presto. Le bolle la riempiono.|Una corrente gira intorno al mare e ti porta se ci entri.|Qui non ci sono nemici. Ciò che non si spaventa resta registrato.

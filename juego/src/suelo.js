@@ -77,12 +77,12 @@ class Suelo{
     if(Control.pulso('vista')&&!this.fija){this.fp=!this.fp;S.fp=this.fp;Control.giro=0;this.modoRaton()}if(Control.pulso('cambio'))this.cambia();if(Control.pulso('bomba'))this.bomba();
     j.ca-=D;j.inv-=D;j.da-=D;j.dv-=D;j.sd+=D;this.sac*=.9;this.rojo=max(0,(this.rojo||0)-D);if(j.sd>3.2/(1+.5*m('recarga')))j.es=min(this.esMax,j.es+this.esMax*.28*(1+.35*m('recarga'))*D);if(m('satelite'))this.gira(D,m('satelite'));
     /* Mover: en primera persona el eje va con la mirada */
-    let mx=k.mx,my=k.my,bl=null,quiere=Control.esta('fuego');this._b=(this._b||0)-D;if(this._b<=0){this._b=.12;this.bl=this.blanco()}bl=this.bl&&this.bl.v>0?this.bl:null;
+    let mx=k.mx,my=k.my,bl=null,quiere=Control.esta('fuego');this._b=(this._b||0)-D;if(this._b<=0){this._b=.12;this.bl=this.blanco()}bl=!this.carro3&&this.bl&&this.bl.v>0?this.bl:null;
     if(this.fp){const fl=(Control.tec.ArrowRight?1:0)-(Control.tec.ArrowLeft?1:0);if(fl&&!Control.palos.m)mx=(Control.esta('der')?1:0)-(Control.esta('izq')?1:0);j.a+=Control.giro+(k.ax*3+fl*2.6)*D;Control.giro=0;if(bl){const d=difAng(j.a,Math.atan2(bl.y-j.y,bl.x-j.x));if(A.autoMira&&!k.ax&&!fl&&(Control.tactil||Control.pad)&&abs(d)<1.3)j.a+=d*min(1,4.5*D);if(A.autoFuego&&Control.tactil&&abs(d)<.16)quiere=true}const c=cos(j.a),s=sin(j.a),f=-my;[mx,my]=[f*c-mx*s,f*s+mx*c]}
     else{if(hyp(k.ax,k.ay)>.25){j.a=Math.atan2(k.ay,k.ax);quiere=true}else if(Control.raton&&!Control.tactil&&!Control.pad){j.a=Math.atan2(Control.raton.y-(this.py||0),Control.raton.x-(this.pxx||0))}else if(bl&&A.autoMira)j.a=Math.atan2(bl.y-j.y,bl.x-j.x);else if(hyp(mx,my)>.1)j.a=Math.atan2(my,mx);if(A.autoFuego&&bl&&(Control.tactil||Control.pad))quiere=true}
-    if(Control.pulso('dash')&&j.dv<=0){j.dv=H.dash;j.da=.17;const n=hyp(mx,my);j.dx=n>.1?mx/n:cos(j.a);j.dy=n>.1?my/n:sin(j.a);Son.ruido(.16,{v:.13,f:3000,baja:500})}
-    const vel=H.vel*(1+.12*m('pies'));if(j.da>0){this.mueve(j,j.dx*17*D,j.dy*17*D,.28);if(this.t*60%2<1)this.chispa(j.x,j.y,'#fff',.2);this.remata()}else{this.mueve(j,mx*vel*D,my*vel*D,.28);j.paso+=hyp(mx,my)*vel*D}
-    if(this.g[piso(j.y)*G+piso(j.x)]===3)this.dano(7);
+    if(this.carro3){this.conduce(D,mx,my);quiere=false}else{if(Control.pulso('dash')&&j.dv<=0){j.dv=H.dash;j.da=.17;const n=hyp(mx,my);j.dx=n>.1?mx/n:cos(j.a);j.dy=n>.1?my/n:sin(j.a);Son.ruido(.16,{v:.13,f:3000,baja:500})}
+    const vel=H.vel*(1+.12*m('pies'));if(j.da>0){this.mueve(j,j.dx*17*D,j.dy*17*D,.28);if(this.t*60%2<1)this.chispa(j.x,j.y,'#fff',.2);this.remata()}else{this.mueve(j,mx*vel*D,my*vel*D,.28);j.paso+=hyp(mx,my)*vel*D}}
+    if(this.g[piso(j.y)*G+piso(j.x)]===3&&!(this.carro3&&!this.carro3.k))this.dano(7);
     if(quiere&&j.ca<=0){const w=this.pw[j.w];j.ca=ARMAS[w].c/(1+.16*m('ritmo'));let a=j.a;if(this.fp&&bl){const d=difAng(j.a,Math.atan2(bl.y-j.y,bl.x-j.x));if(abs(d)<(A.autoMira?.2:.05))a+=d}this.dispara(w,j.x,j.y,a);this.re=.09;Son.tiro(w)}this.re=max(0,(this.re||0)-D);
     this.explora(D);this.enemigos(D);this.vuelo(D);this.objetos(D);this.polvo(D);this.meteMeta(D)}
   /* Lo recorrido queda en el mapa, y las rutas hacia quien juega se rehacen */
@@ -167,7 +167,7 @@ class Suelo{
     sp.sort((a,c)=>c.d-a.d);for(const s of sp){const t=F/s.d,ta=t*s.g,X0=W/2+s.l*t-ta/2,Y1=mit+t*(.5-s.al),Y0=Y1-ta,k=lim(1.15-s.d*.06,.3,1),p=s.bl?s.s.pb:s.s.p;for(let X=max(0,X0|0);X<min(W,X0+ta);X++){if(z[X]<s.d)continue;const N=s.s.c.width,u=((X-X0)/ta*N)|0;if(u<0||u>=N)continue;for(let Y=max(0,Y0|0);Y<min(HH,Y1);Y++){const v=((Y-Y0)/ta*N)|0;if(v<0||v>=N)continue;const c=p[v*N+u];if(c>>>24>128)b[Y*W+X]=som(c,k)}}}
     L.getContext('2d').putImageData(this.im,0,0);x.imageSmoothingEnabled=false;x.drawImage(L,0,0,w,h2)}
   /* El arma en la mano, en tinta */
-  arma3(x,w,h2,luz){const j=this.j;
+  arma3(x,w,h2,luz){if(this.carro3)return;const j=this.j;
     if(!luz){const u=min(w,h2)/420,bx=w*(A.zurdo?.38:.62)+sin(j.paso*1.5)*6*u,by=h2+(sin(j.paso*3)*4+(this.re||0)*160)*u,t=TRAJES[S.lleva.t]||TRAJES[0];x.save();x.translate(bx,by);x.scale(u*(A.zurdo?-1:1),u);x.lineJoin='round';x.lineWidth=5;x.strokeStyle='#1b2340';const pol=(c,...q)=>{x.fillStyle=c;x.beginPath();for(let i=0;i<q.length;i+=2)x.lineTo(q[i],q[i+1]);x.closePath();x.stroke();x.fill()};
     pol(t[2],70,10,120,10,80,-60,34,-50);pol('#59637a',-30,-130,0,-138,46,-44,14,-20);pol('#8fa0b8',-30,-130,-14,-134,28,-40,14,-20);pol(t[3],8,-60,40,-72,62,-26,30,-10);pol(C.a,-24,-116,-8,-120,-2,-104,-18,-100);if(this.re>0){x.fillStyle='#fff';x.beginPath();x.arc(-26,-142,16,0,TAU);x.fill();x.fillStyle=C.a;x.beginPath();x.arc(-26,-142,9,0,TAU);x.fill()}x.restore()}
     x.strokeStyle='#1b2340';x.lineWidth=5;const cr=()=>{x.beginPath();for(const[a,c]of[[1,0],[-1,0],[0,1],[0,-1]]){x.moveTo(w/2+a*6,h2/2+c*6);x.lineTo(w/2+a*14,h2/2+c*14)}x.stroke()};cr();x.strokeStyle='#fff';x.lineWidth=2;cr()}

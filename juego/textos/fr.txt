@@ -167,3 +167,16 @@ sisNave: Moteurs|Armes|Boucliers
 averiaT: Moteurs endommagés|Armes endommagées|Boucliers endommagés
 listoSis: Moteurs réparés|Armes réparées|Boucliers réparés
 abVoz: J'ai compté qui est entré et qui est sorti. Le compte me plaît.|La coque a tenu. Moi aussi, presque.|Personne n'est resté derrière. Cela me suffit.|Vous avez lutté sans arrêt. Les machines n'ont pas peur ; vous, si, et vous avez continué.|Cela ne figurera dans aucun traité, mais je m'en souviendrai.|J'ai entendu leurs ordres avant leur entrée. Ils venaient me prendre.
+qr: Lisez ce carré avec l'appareil photo de l'autre téléphone, copiez le texte et collez-le là-bas.|Lire avec l'appareil photo|Impossible d'utiliser l'appareil photo. Copiez le code sous forme de texte.
+ve: Garage|Monter|Descendre|S'obtiennent avec des médailles de course ou s'achètent. Médailles : {0}|{0} médailles|Impulsion : même bouton que l'esquive. Tirez le stick en arrière pour freiner.|Vous avez maintenant : {0}|Retirer ce qui est ici|Élever la roche|Ferme un passage ou fait un mur|Pas de place ici|Ce monde n'accepte plus de changements|Se pose devant la machine et y restera à votre retour.|Courir|Quitter la course|Tour {0}/{1}|Temps : {0} s|éliminé
+vehN: Martinet|Muletier|Carrière|Lamantin
+vehD: Le plus rapide. Il flotte : le sol brûlant ne l'atteint pas.|Ramasse les filons au passage et indique ce qui reste à répertorier.|Ouvre la roche devant et construit.|Submersible. Il porte de l'air et de la lumière.
+carN: Circuit|Contre la montre|Le dernier sort
+carD: Trois tours contre trois rivaux.|Deux tours en solitaire. Le temps décide de la médaille.|À chaque tour, le dernier sort.
+medN: Sans médaille|Bronze|Argent|Or
+obmN: Jardin|Maison|Phare|Monument
+obmD: Écologie +2|Population +4|Défense +1|Moral +2
+mr: Plonger|Remonter à la surface|Surface|Air|Il reste peu d'air. Cherchez des bulles.|Vous n'aviez plus d'air et vous êtes remonté. Ce que vous portiez est resté en bas.|Sortir nager|Mer complète
+marN: Mer de corail|Saumure immobile|Lac de fer|Lagune verte|Mer sous la glace|Mer aux sources chaudes|La mer sans soleil
+marD: Sur Terre, près de la moitié de l'oxygène est produite dans l'eau, par des êtres presque invisibles.|Une eau très salée peut rester liquide à des dizaines de degrés sous zéro.|Mars possède des argiles et des vallées qui ne se forment qu'avec de l'eau. Ce fut un monde humide.|Certaines algues géantes poussent d'un demi-mètre par jour.|Europe, lune de Jupiter, pourrait cacher sous sa glace plus d'eau que tous les océans de la Terre.|Près des sources chaudes du fond marin, une vie existe sans dépendre de la lumière du Soleil.|Sur Terre, chaque tranche de dix mètres d'eau pèse comme une atmosphère entière de plus.
+g_mar: Sous l'eau|Surveillez l'air. Il dure dans le submersible ; à la nage, il part vite. Les bulles le remplissent.|Un courant fait le tour de la mer et vous emporte si vous y entrez.|Ici, pas d'ennemis. Ce que vous n'effrayez pas est répertorié.

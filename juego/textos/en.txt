@@ -167,3 +167,16 @@ sisNave: Engines|Weapons|Shields
 averiaT: Engines damaged|Weapons damaged|Shields damaged
 listoSis: Engines working|Weapons working|Shields working
 abVoz: I counted those who came in and those who left. I like the count.|The hull held. So did I, almost.|No one was left behind. That is enough for me.|You fought without stopping. Machines feel no fear; you do, and you kept going.|This won't appear in any treaty, but I will remember it.|I heard their orders before they came in. They came to take me.
+qr: Read this square with the other phone's camera, copy the text and paste it there.|Read with the camera|The camera could not be used. Copy the code as text.
+ve: Garage|Get on|Get off|Earned with race medals or bought. Medals: {0}|{0} medals|Boost: same button as dodge. Pull the stick back to brake.|You now have: {0}|Remove what is here|Raise rock|Closes a pass or makes a wall|No room here|This world cannot take more changes|It goes in front of the machine and will still be there when you return.|Race|Leave the race|Lap {0}/{1}|Time: {0} s|out
+vehN: Swift|Drover|Quarry|Manatee
+vehD: The fastest. It hovers, so burning ground cannot touch it.|Picks up ore as it passes and points to what is left to record.|Breaks the rock ahead and builds.|Submersible. It carries air and light.
+carN: Circuit|Time trial|Last one out
+carD: Three laps against three rivals.|Two laps alone. Your time decides the medal.|Each lap, whoever is last is out.
+medN: No medal|Bronze|Silver|Gold
+obmN: Garden|House|Beacon|Monument
+obmD: Ecology +2|Population +4|Defence +1|Morale +2
+mr: Dive|Go up to the surface|Surface|Air|Air is running low. Look for bubbles.|You ran out of air and came up. What you were carrying is still down there.|Get out and swim|Sea complete
+marN: Coral sea|Still brine|Iron lake|Green lagoon|Sea under the ice|Sea of hot springs|The sunless sea
+marD: On Earth, about half of the oxygen is produced in the water, by beings almost too small to see.|Very salty water can stay liquid at tens of degrees below zero.|Mars has clays and valleys that only form with water. It was once a wet world.|Some giant seaweeds grow up to half a metre in a day.|Europa, a moon of Jupiter, may hold more water under its ice than all of Earth's oceans.|Beside hot springs on the sea floor there is life that does not depend on sunlight.|On Earth, every ten metres of water weigh on you like one more whole atmosphere.
+g_mar: Under water|Watch your air. It lasts in the submersible; swimming uses it fast. Bubbles refill it.|A current circles the sea and carries you if you enter it.|There are no enemies here. What you do not scare gets recorded.
