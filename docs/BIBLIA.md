@@ -15,7 +15,9 @@ Quieres salvar tu mundo y descubres que está en el lugar de otro.
 4. **Una era** (diez niveles): una viñeta, una decisión y un dato de ciencia.
 5. **El final**, según lo que decidiste. Después, niveles nuevos y la Expedición.
 
-## Las maneras de jugar
+## Un solo mundo
+No hay menú de modos (pedido del autor, 30‑dic). Cada manera de jugar es un lugar al que se llega volando o caminando, y al salir sigues donde estabas.
+
 | Manera | Vista | Qué se hace |
 |---|---|---|
 | **Espacio abierto** | Tercera persona, cabina, cenital y primera persona | Volar entre 24 sistemas, aterrizar, caminar tu nave, atracar y comerciar, sin misión ni reloj |
@@ -24,9 +26,9 @@ Quieres salvar tu mundo y descubres que está en el lugar de otro.
 | Planeta | Panorámica | Construir y mantener el equilibrio |
 | Galaxia | Mapa | Explorar, colonizar, comerciar, pactar o pelear |
 | Crónica | Novela gráfica y texto | Leer lo vivido |
-| Las Anclas | Oblicua | Bajar por salas con tres personajes, relevarse, usar cuatro habilidades por personaje, mejorar su equipo y apagar al guardián |
+| Las Anclas | Oblicua | Bajar por salas con tres personajes, relevarse, usar cuatro habilidades por personaje, mejorar su equipo y apagar al guardián. Solo, hasta tres personas en un equipo o dos equipos por wifi |
 | La Grieta | Oblicua | Limpiar salas cerradas, esquivar ráfagas con dibujo, recoger armas y comprar en el puesto. Quien cae empieza de nuevo |
-| Expedición | Cenital o primera persona | Se elige el camino piso a piso, los módulos se acumulan y hay reto del día y retos por código |
+| Nave a la deriva (Expedición) | Cenital o primera persona | Se elige el camino piso a piso, los módulos se acumulan y hay reto del día y retos por código |
 
 Cómo funciona cada una, explicado para jugar: `MODOS-DE-JUEGO.md`.
 

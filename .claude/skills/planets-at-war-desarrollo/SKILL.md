@@ -35,6 +35,7 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Reglas de Las Anclas y La Grieta (niveles, equipo, premios) | `juego/src/progreso.js` |
 | Salas, oleadas y botín de los dos modos | `juego/src/salas.js` |
 | Combate de cada modo y sus pantallas | `juego/src/anclas.js`, `grieta.js` y `modos.js` |
+| **Compañía en Las Anclas:** controles por persona, red directa por código y regalos | `juego/src/juntos.js`; se prueba con `JUNTOS=1 node tools/humo.mjs` |
 | Viñetas y planetas | `juego/src/dibujo.js` |
 | Menús | `juego/src/pantallas.js` |
 
@@ -50,4 +51,4 @@ Llave `planetsatwar.v4`. Se agregan campos con valor por defecto; nunca se borra
 `npm run construir && npm run prueba`. `npm run humo` antes de publicar; `LIBRE=cel:2 node tools/humo.mjs` corre solo una parte del espacio abierto. Si cambias vida, daño u oleadas de Las Anclas o La Grieta: `node tools/dificultad-modos.mjs`.
 
 ## Lo que no se negocia
-Sin internet, nada que se pague da ventaja, ninguna ciencia inventada presentada como real, y sin material ajeno.
+No hay menú de modos: todo es un lugar del mundo libre (`mundo()`, `lugaresDe()`). Sin internet, nada que se pague da ventaja, ninguna ciencia inventada presentada como real, y sin material ajeno.

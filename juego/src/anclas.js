@@ -11,7 +11,7 @@ class Anclas extends Salas{
   locales(){return this.gente().filter(u=>!u.mano||!u.mano.red)}
   sembrar(){const g=this.esq?this.gente():[];return g.length?g:[this.j]}
   quien(e){let m=this.j,md=1e9;for(const u of this.gente()){const d=hyp(u.x-e.x,u.y-e.y);if(d<md){md=d;m=u}}return m}
-  foco(){return this.varios?this.fo:this.j}
+  centro(){return this.varios?this.fo:this.j}
   get varios(){return this.esq.some(u=>u.mano&&!u.mano.red)}
   /* La cámara va al medio, y nadie puede irse de la pantalla que comparten */
   medio(D){if(!this.varios)return;const g=this.locales();if(!g.length)return;const X=g.map(u=>u.x),Y=g.map(u=>u.y),k=min(1,7*D);this.fo.x+=((max(...X)+min(...X))/2-this.fo.x)*k;this.fo.y+=((max(...Y)+min(...Y))/2-this.fo.y)*k}

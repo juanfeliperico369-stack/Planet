@@ -27,7 +27,7 @@ Vas a auditar **Planets At War** (estrategia, rol y acción espacial para una pe
 8. **Ortografía y tono en las nueve lenguas.** Revisa `juego/textos/`. En cada lengua busca faltas, frases traducidas al pie de la letra, género supuesto de quien juega y textos que se corten en pantalla. Entrega la lista: clave, texto actual, texto propuesto.
 9. **Rendimiento.** Cuadros por segundo con la CPU cuatro veces más lenta, memoria tras 20 minutos, trabajo por cuadro en los bucles de dibujo.
 10. **Código.** Duplicados, funciones muertas, nombres que confunden, errores callados.
-11. **Seguridad.** Importar una partida manipulada, `innerHTML` con texto ajeno, política de contenido, permisos de Android, WebView.
+11. **Seguridad.** Importar una partida manipulada y los mensajes de red local en `juego/src/juntos.js`, `innerHTML` con texto ajeno, política de contenido, permisos de Android, WebView.
 12. **Accesibilidad.** Un dedo, teclado, mando, daltonismo, contraste, texto grande, movimiento reducido, lector de pantalla en los menús.
 13. **Arte y sonido.** ¿Tiene voz propia? ¿Qué pantalla se ve genérica? ¿La música cansa?
 14. **Negocio.** ¿Molestan los anuncios? ¿Alguien pagaría US$ 5? ¿Por qué? Revisa los supuestos de `docs/GANANCIAS.md`.

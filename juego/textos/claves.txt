@@ -36,3 +36,4 @@ ab6: escoltas|escTxt|escCon|escMej|escRep|alaCae|asedio|asAqui|asFin|asTxt|e_ase
 ab7: alMundo|entrar|anclaDe|anclaDuerme|deriva
 ju: juntos|juntosTxt|personas|nPersonas|manoTec|manoDedos|manoFle|manoPad|faltaMando|conectado|desconectar|invitarWifi|unirse|esperaTxt|pausaInv|otraVer
 re: tuCodigo|suCodigo|conectar|esperando|compartir|seFue|sinRed
+da: darPieza|dar|teDieron|leDiste|noCabe|sinPiezas

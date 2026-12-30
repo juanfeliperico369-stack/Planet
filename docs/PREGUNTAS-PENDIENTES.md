@@ -13,7 +13,7 @@ Ninguna detiene el trabajo. Al lado está lo que se decidió mientras tanto.
 | 7 | ¿Quién revisa las lenguas? | Se escribieron con cuidado, pero nadie nativo las ha revisado |
 | 8 | ¿Precio en PC? | US$ 9,99 |
 | 9 | ¿El código sigue público? | Sí, con todos los derechos reservados. Los pasos para mudarlo están en `ARCHIVO-PRIVADO.md` |
-| 10 | ¿Quieres modo cooperativo dentro de Planets At War? | El juego de a dos vive en Duo Blaster. Meterlo aquí pide rehacer las cámaras |
+| 10 | ¿Quieres modo cooperativo dentro de Planets At War? | **Contestada el 30‑dic: sí.** Está en Las Anclas desde la 7.0.0 |
 | 11 | ¿Se conservan los nombres del proyecto de 2024? | Sí: Terranova, Kryon, Astra, Verdant, Erebos y los demás |
 | 12 | ¿De qué trata Water Eggs y dónde está? | No hay repositorio. Se dejó una puerta sin explicar: una esfera de agua con algo pequeño adentro |
 | 13 | ¿Apruebas los cuatro ecos propuestos en `PUENTE.md` para los otros juegos? | Escritos, sin poner en ningún juego |
