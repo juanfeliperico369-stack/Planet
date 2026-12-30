@@ -15,5 +15,5 @@ Ninguna detiene el trabajo. Al lado está lo que se decidió mientras tanto.
 | 9 | ¿El código sigue público? | Sí, con todos los derechos reservados. Los pasos para mudarlo están en `ARCHIVO-PRIVADO.md` |
 | 10 | ¿Quieres modo cooperativo dentro de Planets At War? | **Contestada el 30‑dic: sí.** Está en Las Anclas desde la 7.0.0 |
 | 11 | ¿Se conservan los nombres del proyecto de 2024? | Sí: Terranova, Kryon, Astra, Verdant, Erebos y los demás |
-| 12 | ¿De qué trata Water Eggs y dónde está? | No hay repositorio. Se dejó una puerta sin explicar: una esfera de agua con algo pequeño adentro |
+| 12 | ¿De qué trata Water Eggs y dónde está? | **Contestada el 30‑dic:** era «Easter eggs», un cambio del corrector. La esfera de agua queda como huevo de pascua propio |
 | 13 | ¿Apruebas los cuatro ecos propuestos en `PUENTE.md` para los otros juegos? | Escritos, sin poner en ningún juego |

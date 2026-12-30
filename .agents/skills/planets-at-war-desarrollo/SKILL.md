@@ -19,7 +19,8 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Una era, arma, edificio, avance o cosmético | `juego/src/datos.js` |
 | Precios, producción, potencias y premios | `juego/src/estado.js` |
 | Incursión, cenital o en primera persona | `juego/src/suelo.js` |
-| Naves | `juego/src/vuelo.js` |
+| Naves, averías, maniobra evasiva y escuadrillas | `juego/src/vuelo.js` |
+| Abordaje y puestos de la tripulación | `juego/src/abordaje.js` |
 | **Espacio abierto:** reglas (`S.abi`, se prueban en Node) | `juego/src/abierto.js` |
 | Vuelo libre, carta, botón de acción (`Acto`) y transiciones (`Paso`) | `juego/src/espacio.js` |
 | Superficie, nave por dentro, estación: `this.usa(clave,x,y,nombre,acción)` pone una cosa que se usa | `juego/src/lugares.js` |

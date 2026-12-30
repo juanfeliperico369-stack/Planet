@@ -1,5 +1,5 @@
 # Planets At War · cómo se juega
-*Versión 7.0.0 · 30 de diciembre de 2026. Los números salen del código; si difieren, manda el código.*
+*Versión 8.0.0 · 30 de diciembre de 2026. Los números salen del código; si difieren, manda el código.*
 
 **No hay menú de modos.** Hay un solo mundo: vuelas, llegas, entras, sales y sigues donde estabas. Es una sola partida, lo que ganas en un lugar sirve en los demás y nada de lo que se paga da ventaja.
 
@@ -27,6 +27,13 @@ La carta y la Galaxia dicen qué hay en cada sistema: el Ancla, la nave a la der
 - **El botón amarillo** (tecla E) hace lo que toque según lo que tengas cerca: aterrizar, atracar, saltar, investigar, saludar o recoger.
 - **Las barras** (tecla Q) reparten la energía entre motores, armas y escudos. Sirve también en los vuelos de la historia.
 - Los puntos junto al nombre del sistema dicen el **peligro**, de 0 a 5. Más lejos y en guerra hay más piratas y se paga mejor.
+
+- **Girar con el turbo** es una maniobra evasiva: por un instante nada te toca y los misiles te pierden.
+- **Averías.** Un golpe fuerte daña motores, armas o escudos. La barra dice cuánto falta para repararlo; enviarle energía lo acelera.
+- **Escuadrillas.** Tres o cinco naves en formación. Si tumbas la fila completa en menos de 16 segundos recuperas escudo y turbo.
+- **Abordaje.** A veces llega una lanzadera que no dispara: quiere pegarse a tu casco. Túmbala antes, o defiende tu nave a pie con la tripulación. Si caes, lo que llevabas te espera donde estabas.
+- **Dos rutas.** Hacia un sistema de peligro 3 o más: directo (hay emboscada y el botín sube 50 %) o en silencio (pasa un ciclo y nadie te espera).
+- **Puestos.** En el taller de tu nave decides quién atiende cada sistema. Entre más confianza, mejor rinde y más rápido repara.
 
 ### Qué se puede hacer
 | Actividad | Cómo funciona |

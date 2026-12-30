@@ -1,5 +1,5 @@
 <resources>
-    <color name="fondo">#0a1220</color>
+    <color name="fondo">#141c38</color>
     <style name="Tema" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/fondo</item><item name="android:colorAccent">#F6C65B</item>
         <item name="android:windowLayoutInDisplayCutoutMode" tools:targetApi="27" xmlns:tools="http://schemas.android.com/tools">shortEdges</item>

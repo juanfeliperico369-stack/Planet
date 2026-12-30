@@ -37,7 +37,9 @@
 | «Dibuja a los personajes, con caras reales y personalidad»: primero ilustración, de ahí sprites, 3D y 2D vectorial (29‑dic) | Completado en la 5.1.0 para los seis y la gente. El casco de quien juega sigue cerrado. Falta la opinión del autor |
 | Un mundo más vivo (29‑dic) | Completado en la 5.1.0: viento, huellas, animales, clima, sonido del lugar, rutinas y tráfico |
 | «La historia no es para niños, es madura y muy seria» (29‑dic) | Completado en la 5.2.0: gesto por escena y frases sin chistes, en nueve lenguas. **Falta** que el autor la lea |
-| Un puente entre los universos, cada historia independiente (29‑dic) | Completado en Planets At War 5.2.0 y Doc Element 7.1.1 (`PUENTE.md`). **En proceso:** los ecos de Space No Limits, God Of The Gods, Polarización y God of the Existence están escritos como propuesta; el autor decide. **Pendiente:** la historia de Water Eggs, que no tiene repositorio |
+| Un puente entre los universos, cada historia independiente (29‑dic) | Completado en Planets At War 5.2.0 y Doc Element 7.1.1 (`PUENTE.md`). **En proceso:** los ecos de Space No Limits, God Of The Gods, Polarización y God of the Existence están escritos como propuesta; el autor decide. «Water eggs» era «Easter eggs»: corregido el 30‑dic |
+| Estética más limpia: paz, misticismo y espiritualidad, amplia y realista, con menos contraste, sin volverse para niños (30‑dic) | Completado en la 8.0.0, «Vigilia»: `ARTE.md`. Falta la opinión del autor |
+| Aprender de *1945 Air Force* y *Space Crew* (30‑dic) | Completado en la 8.0.0: puestos de la tripulación, averías, abordajes, maniobra evasiva, escuadrillas en formación y ruta directa o en silencio. No se pudieron ver videos: se leyeron fichas, guías y reseñas (`INVESTIGACION.md`) |
 | Historia de novela gráfica con causa para cada cosa | Completado |
 | Todo se gana jugando | Completado |
 | Usar Motor City, Like Book o Industry Art como apoyo | No completado: no hicieron falta. Se conservó el método de un solo HTML y hay un traje de Medellín como guiño |

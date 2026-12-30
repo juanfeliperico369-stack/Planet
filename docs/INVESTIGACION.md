@@ -71,3 +71,19 @@ Son las referencias que nombra el documento original. Se leyeron artículos, res
 ## Fuentes
 1. [Endless Sky en Steam](https://store.steampowered.com/app/404410).
 2. [Korycansky y otros, 2001](https://arxiv.org/abs/astro-ph/0102126).
+
+## Tres referencias para la 8.0.0 (30‑dic)
+El autor pidió mirarlas y ver el juego en movimiento. **No se pudieron ver videos** y Google Play devolvió páginas vacías: lo de abajo sale de fichas, guías y reseñas escritas. Solo se tomaron ideas de mecánica; ni nombres, ni arte, ni textos, ni niveles.
+
+| Juego | Qué hace bien | Cómo quedó aquí |
+|---|---|---|
+| [Space Crew](https://store.steampowered.com/app/1176710/Space_Crew_Legendary_Edition/) ([Wikipedia](https://en.wikipedia.org/wiki/Space_Crew)) | La tripulación tiene puestos y hay que moverla cuando algo falla | Tres puestos (motores, armas, escudos). La confianza que ya ganabas conversando mejora cada uno |
+| | Averías en pleno combate | Un golpe fuerte daña un sistema. Quien está en el puesto lo repara, y más rápido si le envías energía |
+| | Los enemigos suben a bordo | La lanzadera se pega al casco y la pelea sigue a pie, en tu propia nave |
+| | Ruta corta y peligrosa, o larga y segura | Al saltar a un sistema de peligro 3 o más: directo, con emboscada y mejor paga, o en silencio, y pasa un ciclo |
+| [1945 Air Force](https://apps.apple.com/app/1460632826) | Oleadas en formación que se leen de un vistazo | Escuadrillas de tres o cinco. Tumbarla completa pronto devuelve escudo y turbo |
+
+**Lo que se dejó por fuera a propósito:** la muerte permanente de la tripulación (aquí perder nunca borra nada), la energía para poder jugar, los cofres pagados y las mejoras compradas.
+
+## De dónde sale la estética Vigilia
+El autor nombró *Stellaris*, *Eve Online*, *No Man's Sky*, *Zelda* y *Sky*. Se tomaron principios, no imágenes: escala (algo enorme y quieto junto a algo pequeño), aire entre lo cercano y lo lejano, un solo acento de color por escena, sombras de color en vez de negro, y silencio en la pantalla.

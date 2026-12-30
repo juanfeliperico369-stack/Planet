@@ -1,12 +1,20 @@
 # Planets At War · arte y sonido
 
-## La idea
-Novela gráfica de papel recortado. Planetas de círculos concéntricos, contornos de tinta y pocos colores planos. Todo se dibuja con código: no hay imágenes de terceros.
+## La idea: Vigilia (desde la 8.0.0)
+El cosmos es inmenso, está quieto y no te está mirando. Se ve como se ve un lugar sagrado: con distancia, luz que cae despacio y poco ruido. Es una historia adulta; la calma no la vuelve infantil.
+
+Cuatro reglas:
+1. **Aire.** Lo lejano se funde con el color del cielo. La escala se siente por la bruma, no por el tamaño.
+2. **Sin negro y sin blanco puro.** Las sombras son azul noche; las luces, marfil. El contraste se guarda para lo que informa: tú, un rival, un disparo.
+3. **Un acento por escena.** El resto son tonos vecinos.
+4. **Pantalla callada.** Líneas finas, paneles transparentes, nada que tiemble sin razón.
+
+Todo se dibuja con código: no hay imágenes de terceros. Las viñetas de la historia conservan la ilustración de los personajes.
 
 ## Color
 | Uso | Color |
 |---|---|
-| Noche, fondo | `#0a1220` |
+| Noche, fondo | `#141c38` |
 | Coral, protagonista y acción | `#f0644b` |
 | Turquesa, aliados y calma | `#5cc4c0` |
 | Crema, papel y texto | `#f6e9d2` |
@@ -20,7 +28,8 @@ Unbounded para títulos y Sofia Sans Semi Condensed para leer. En japonés, chin
 ## Los estilos que conviven
 | Dónde | Estilo |
 |---|---|
-| Portada, planetas y viñetas | Vectorial de papel |
+| Portada y planetas | Cielo profundo, mundos con atmósfera y anillos finos |
+| Viñetas | Ilustración vectorial |
 | Incursión desde arriba | 3D con materiales y luz. En calidad baja, píxel |
 | Incursión en primera persona | 3D con materiales y luz. En calidad baja, 3D por rayos |
 | Naves | 3D de caras planas, con luz y paneles |
@@ -40,7 +49,7 @@ El orden no se cambia: **ilustración → vectorial, píxel y 3D**. Para retocar
 Lo que hace única a cada cara: Nahia, pecas, lunar y el lápiz de medir en el moño; Cabo, pantalla, curita y antena con resorte; Sool, tercer ojo y savia bajo la piel; Varek, cicatriz y ojeras de quien ya no duerme; Ilán, ceja en alto, monóculo y media sonrisa; Eco, dos memorias en un rostro partido.
 
 ## La luz
-La luz sirve al papel, no lo reemplaza: contornos de tinta, planetas de círculos y figuras de píxel siguen ahí, ahora con volumen. Todo se calcula con código, sin imágenes. Si algo impide leer un rival, un disparo o un aviso, se baja la luz. La tabla de recursos está en `PLAN-VIVO.md`.
+La luz manda: una fuente principal, niebla del color del cielo y un velo suave que baja el contraste en lo lejano (`uVn` y `uLe` en `comun/luz.js`). En calidad baja queda el dibujo clásico, con la misma paleta y contorno azul noche. Todo se calcula con código, sin imágenes. Si algo impide leer un rival, un disparo o un aviso, se baja la luz. La tabla de recursos está en `PLAN-VIVO.md`.
 
 ## Sonido
 La música se genera al jugar: cada era tiene su escala, su tono y su velocidad. El combate agrega pulso. No hay archivos de audio.
@@ -52,4 +61,4 @@ Logos ajenos, neón morado, texto sobre lo que hay que mirar, sangre, ni un plan
 Un planeta de seis anillos con dos mundos en la misma órbita. Sale de `tools/iconos-propios.mjs`.
 
 ## Si se encarga arte a una IA o a una persona
-> Ilustración vectorial de papel recortado, novela gráfica de ciencia ficción serena. Planetas de círculos concéntricos desplazados. Contorno de tinta grueso. Paleta: azul noche #0a1220, coral #f0644b, turquesa #5cc4c0, crema #f6e9d2 y miel #f6c65b. Sin texto, sin logos, sin degradados brillantes y sin imitar a ningún artista ni juego.
+> Ciencia ficción serena y contemplativa, para adultos. Un mundo enorme con atmósfera fina, una figura muy pequeña y mucho cielo. Bruma, luz suave de un solo lado, sombras de color, sin negro puro ni contornos. Paleta: azul noche #141c38, coral #f0644b, turquesa #5cc4c0, crema #f6e9d2 y miel #f6c65b. Sin texto, sin logos, sin degradados brillantes y sin imitar a ningún artista ni juego.
