@@ -51,6 +51,9 @@ El juego no recoge datos. Se usan los números que ya dan las tiendas: visitas a
 | Google exige verificar a quien reparte APK por fuera de Play [5] | Verificar la cuenta de desarrollador en 2027, o antes si se reparte en Brasil |
 | Traducciones con errores | Revisión nativa por lengua antes de cobrar en ese país |
 
+## Financiación colectiva
+El plan de 2024 la nombra (Kickstarter). Sirve si ya hay comunidad: sin gente que siga el juego, una campaña suele quedarse corta y se nota en público. **Propuesta:** decidirlo después de las primeras treinta personas jugando, y ofrecer solo cosas que no dan ventaja: libro de arte, banda sonora y nombres en los créditos. Hay que revisar antes si Colombia puede abrir campañas en la plataforma elegida.
+
 ## Ampliar después
 Expansión grande, objetos físicos (impresiones de las viñetas, camisetas, stickers) y banda sonora. La venta entre jugadores del plan de 2024 **se deja por fuera**: pide servidores, vigilancia y reglas de menores de edad, y choca con el juego sin internet.
 

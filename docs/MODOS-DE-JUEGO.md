@@ -1,5 +1,5 @@
 # Planets At War · cómo se juega
-*Versión 8.0.0 · 30 de diciembre de 2026. Los números salen del código; si difieren, manda el código.*
+*Versión 8.1.0 · 30 de diciembre de 2026. Los números salen del código; si difieren, manda el código.*
 
 **No hay menú de modos.** Hay un solo mundo: vuelas, llegas, entras, sales y sigues donde estabas. Es una sola partida, lo que ganas en un lugar sirve en los demás y nada de lo que se paga da ventaja.
 
@@ -52,6 +52,27 @@ La carta y la Galaxia dicen qué hay en cada sistema: el Ancla, la nave a la der
 - **Los animales se registran si te acercas despacio.** Si los asustas, se van.
 - Cada mundo tiene cinco cosas por conocer, y la bitácora guarda sus nombres: 120 en total.
 - Si el mundo no es de nadie y es vecino tuyo, puedes fundar allí una colonia (90 créditos, 60 de mineral y 40 de alimento).
+
+### Vehículos
+En la cochera de cada mundo o luna se monta. En carrera o de paseo, el mismo mando.
+
+| Vehículo | Para qué | Cómo se gana |
+|---|---|---|
+| **Vencejo** | Rápido y flota: el suelo que quema no lo afecta | Desde el principio |
+| **Arriero** | Recoge las vetas al pasar y señala lo que falta por registrar | 180 créditos y 120 de mineral, o 6 puntos de medalla |
+| **Cantera** | Abre roca, la levanta y construye: jardín, casa, faro y monumento | 260 créditos y 200 de mineral, o 14 puntos de medalla |
+
+Lo que construyes o cambias en el terreno sigue ahí al volver: hasta 24 obras y 200 cambios de terreno por lugar.
+
+### Carreras
+Hay una en cada mundo y una en cada luna: 48. **Vuelta** es contra tres rivales, **Contrarreloj** contra el tiempo y en **El último sale** cada vuelta deja a alguien por fuera. Oro vale 3 puntos, plata 2 y bronce 1. Una carrera peor no borra la mejor.
+
+### Los mares
+Cada mundo tiene una orilla. Al bucear entras a su mar, que depende del clima: coral, salmuera, lago de hierro, laguna, bajo el hielo, fuentes calientes o sin sol.
+- Vas en el **Manatí**, un sumergible con luz, o sales a nadar. El aire dura mucho más adentro. Las burbujas del fondo lo llenan.
+- Una corriente rodea el mar y te lleva si entras en ella.
+- No hay enemigos. Hay cuatro cosas por registrar: dos animales, un coral y una ruina.
+- Si se acaba el aire, sales a la superficie y la carga se queda abajo, esperándote.
 
 ### Tu nave por dentro
 Se camina. El timón la pilota, la mesa muestra la galaxia, otra lleva la historia, el tablero maneja tu planeta, el taller mejora bodega, motores, casco y sensores, el laboratorio convierte hallazgos en ciencia y abre el Aula, la bodega guarda el mineral, la litera pasa un ciclo y la puerta lleva al hangar. **Tu tripulación vive ahí:** cada persona conversa una vez por ciclo, y su confianza da una ayuda pequeña afuera.

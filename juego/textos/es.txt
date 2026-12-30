@@ -167,3 +167,16 @@ sisNave: Motores|Armas|Escudos
 averiaT: Motores averiados|Armas averiadas|Escudos averiados
 listoSis: Motores en orden|Armas en orden|Escudos en orden
 abVoz: Conté a los que entraron y a los que salieron. Me gusta la cuenta.|El casco aguantó. Yo también, casi.|Nadie quedó atrás. Con eso me basta.|Pelearon sin miedo. Las máquinas no lo tienen; ustedes sí, y siguieron.|Esto no saldrá en ningún tratado, pero lo voy a recordar.|Escuché sus órdenes antes de que entraran. Venían a llevarme.
+qr: Lee este cuadro con la cámara del otro teléfono, copia el texto y pégalo allá.|Leer con la cámara|No se pudo usar la cámara. Copia el código como texto.
+ve: Garaje|Subir|Bajar|Se ganan con medallas de carrera o se compran. Medallas: {0}|{0} medallas|Impulso: el mismo botón de esquivar. Frena echando la palanca hacia atrás.|Ahora tienes: {0}|Retirar lo de aquí|Levantar roca|Cierra un paso o hace un muro|Aquí no cabe|Este mundo no admite más cambios|Queda delante de la máquina y sigue ahí cuando vuelvas.|Correr|Dejar la carrera|Vuelta {0}/{1}|Tiempo: {0} s|fuera
+vehN: Vencejo|Arriero|Cantera|Manatí
+vehD: El más rápido. Flota: el suelo que quema no lo toca.|Recoge las vetas al pasar y señala lo que falta por registrar.|Abre la roca de frente y construye.|Sumergible. Lleva aire y luz.
+carN: Vuelta|Contrarreloj|El último sale
+carD: Tres vueltas contra tres rivales.|Dos vueltas sin nadie más. El tiempo decide la medalla.|En cada vuelta sale quien va de último.
+medN: Sin medalla|Bronce|Plata|Oro
+obmN: Jardín|Casa|Faro|Monumento
+obmD: Ecología +2|Población +4|Defensa +1|Ánimo +2
+mr: Bucear|Salir a la superficie|Superficie|Aire|Queda poco aire. Busca burbujas.|Te quedaste sin aire y saliste. Lo que llevabas sigue allá abajo.|Salir a nadar|Mar completo
+marN: Mar de coral|Salmuera quieta|Lago de hierro|Laguna verde|Mar bajo el hielo|Mar de fuentes calientes|El mar sin sol
+marD: En la Tierra, cerca de la mitad del oxígeno se produce en el agua, gracias a seres que casi no se ven.|El agua muy salada puede seguir líquida a decenas de grados bajo cero.|En Marte hay arcillas y valles que solo se forman con agua. El suyo fue un mundo mojado.|Hay algas gigantes que crecen hasta medio metro en un día.|Europa, luna de Júpiter, podría guardar bajo su hielo más agua que todos los océanos de la Tierra.|Junto a las fuentes calientes del fondo del mar hay vida que no depende de la luz del Sol.|En la Tierra, cada diez metros de agua pesan sobre ti como otra atmósfera completa.
+g_mar: Bajo el agua|Mira el aire. En el sumergible dura; nadando se acaba pronto. Las burbujas lo llenan.|La corriente rodea el mar y te lleva si entras en ella.|Aquí no hay enemigos. Lo que no se asusta, queda registrado.

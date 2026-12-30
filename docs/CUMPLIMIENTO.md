@@ -1,5 +1,5 @@
 # Planets At War · lo pedido y dónde está
-*Versión 8.0.0 · 30 de diciembre de 2026. Revisado contra el documento de 2024 («Trabajo final») y el encargo inicial.*
+*Versión 8.1.0 · 30 de diciembre de 2026. Revisado contra el documento de 2024 («Trabajo final») y el encargo inicial.*
 
 **Hecho** = está en el juego y se revisó por máquina. **Alternativa** = lo original pide servidores y aquí se resuelve sin ellos. **Falta** = depende de algo que no está en el código.
 
@@ -13,6 +13,9 @@
 | Rol | Hecho | Decisiones por era, tripulación con confianza, niveles, equipo y rangos |
 | Mundo abierto y exploración espacial | Hecho | 24 sistemas, planetas, lunas, estaciones y tu nave por dentro |
 | Creación de bases y colonias | Hecho | Diez edificios; fundas colonias aterrizando |
+| Vehículos y carreras | Hecho en la 8.1.0 | Tres vehículos y 48 carreras |
+| Construir y cambiar el terreno a mano | Hecho en la 8.1.0 | La Cantera |
+| Explorar mares | Hecho en la 8.1.0 | Siete clases de mar, uno en cada mundo |
 | Flotas para defender lo tuyo | Hecho | Astillero, escudo, escoltas y asedios que se levantan volando |
 | Roguelite | Hecho | Grieta y nave a la deriva |
 | Aventura y misterio | Hecho | Historia de cien niveles y tres finales; señales, reliquias y bitácora |
@@ -78,5 +81,19 @@
 | Arte | `ARTE.md` |
 | Todo en un solo HTML | `npm run documentos` |
 
-## 7. Lo que nadie ha comprobado todavía
+## 7. Lo que está en el documento y todavía falta
+Releído entero el 30 de diciembre, con sus dos imágenes.
+
+| Pedido | Qué hay | Qué falta |
+|---|---|---|
+| Supervivencia | Aire bajo el agua y suelo que quema | Frío, calor y aire en la superficie de los mundos |
+| Cyberpunk y steampunk | Nada con ese aire | Mundos o ciudades con esos estilos |
+| Otras galaxias «y posiblemente universos» | Una galaxia de 24 sistemas | Viajar a otra |
+| Cultivar, por la referencia de *Stardew Valley* | Jardines como obra y granjas en el planeta | Sembrar, cuidar y cosechar a mano |
+| Kickstarter y crowdfunding | Escrito en el plan de negocio | Que el autor decida si se hace |
+| Logo del equipo «ID Project» | Se usa OneZero (Infinite Tree) | Que el autor diga si ese nombre sigue |
+| Gráficos «brillantes y vibrantes» | Cedió ante el pedido posterior de una estética limpia y serena | Nada: manda lo último |
+| Precio de US$ 10 en PC | Cedió ante el encargo posterior: US$ 5 | Nada: manda lo último |
+
+## 8. Lo que nadie ha comprobado todavía
 Celulares reales, iPhone, mandos reales, dos teléfonos conectados por wifi de verdad (se probó entre dos navegadores en una misma máquina) y gente jugando varias horas.

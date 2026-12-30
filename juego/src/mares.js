@@ -1,0 +1,43 @@
+/* Los mares. Se entra por la orilla que hay en cada mundo. Abajo no hay máquinas: hay vida, ruinas y aire que cuidar.
+   Las paletas van con clave de texto, no con número, para que las diez eras sigan siendo diez */
+[[['#0f3350','#2f7f95','#cfe6d2','#f2a08a'],3],[['#1d2447','#56679a','#b9c7dc','#b9e3f0'],6],[['#3a2836','#8a6a62','#dcbf98','#7fd0c4'],0],[['#103c3a','#3f8a72','#c8dca0','#f0d27c'],3],[['#0f2148','#3f6aa0','#d6ecf6','#a9c4ff'],6],[['#4a2740','#a8626a','#f3cf9a','#ff9a5a'],5],[['#0c1430','#2f4a7a','#8fb8d8','#cbb0ef'],6]].forEach(([c,bio],i)=>{ERAS['m'+i]={m:'',bio,c,mu:[['lidia','menor','dorica','lidia','penta','frigia','penta'][i],[110,98,103.8,116.5,92.5,110,87.3][i],56]}});
+VEH.push({k:'manat',v:6.2,ac:7,gi:2.9,ag:3.2,c:null,m:1e9});
+const VISTAM=['mfau','motr','mflo','mrel'],vioMar=(s,k)=>!!((S.abi.ma[s.id]||0)&1<<VISTAM.indexOf(k)),marDe=s=>ERAS[eraSis(s)].bio;
+class Mar extends Tierra{
+  constructor(o){const H=heroe();super({...o,t:'mar',hero:{...H,vel:H.vel*.7}});this.clima=[70,.013,'#d6f1f5',-.2,.75,.05];this.ox=100;this.nado=(q,raiz)=>this.nada(q,raiz);this.monta(3)}
+  huella(){}
+  taller3(){}
+  vio(k){return vioMar(this.s,k)}
+  faunaDe(){return[this.s.id%2?'pez':'raya','medusa']}
+  poblar(){const r=this.r,I=this.ini,s=this.s;this.pel=0;const t=TRAJES[S.lleva.t]||TRAJES[0];this.mio=casco((NAVES[S.lleva.n]||NAVES[0])[2],t[2],t[3],t[4]);this.usa('sube',I.x,I.y-2,T('emerger'),()=>this.sube(),{so:0,al:1.6,alt:1.9,e2:1.8});
+    for(let i=0;i<9;i++){const ri=i%3===2;this.usa(ri?'vetar':'veta',0,0,T('extraer'),c=>this.pica(c),{...this.claro(4),ri,q:3,al:1.3,n0:r.n(5,8)})}
+    for(let i=0;i<14;i++)this.usa('coral',0,0,T('registrar'),c=>this.mide(c,'mflo'),{...this.claro(3,22,2.2),vi:'mflo',al:1.2,g:r.n(1.1,1.9),gi:r()*6,ti:i%3,e2:1.4});
+    for(let i=0;i<7;i++)this.usa('burb',0,0,null,null,{...this.claro(6,22,6),g:1.4,e2:1.2});
+    const re=this.claro(13,21,4);this.usa('reliquia',re.x,re.y,T('examinar'),c=>this.mide(c,'mrel'),{vi:'mrel',al:1.6,so:0,alt:2,e2:1.7,g:1.7});for(let i=0;i<2;i++)this.cosas.push({k:'cofre',...this.claro(9,22,4)});
+    this.usa('estatua',re.x+1.9,re.y+.6,null,null,{so:.45,g:1.6,e2:1.7});this.caido3('mar')}
+  mide(c,k){if(this.vio(k)&&k!=='mrel')return aviso(nombreVista(this.s,k));this.esc={c,t:0,m:1.1,f:()=>{if(!this.vio(k))this.nota(k,c);if(k==='mrel')this.pideRel(c)}}}
+  nota(k,c){if(this.vio(k))return;const id=this.s.id,ci=Math.round(11*(1+tec('explora')));S.abi.ma[id]=(S.abi.ma[id]||0)|1<<VISTAM.indexOf(k);suma({ci});S.luces+=S.abi.ma[id]===15?15:4;cuentaEnc('registro');guardar();Son.bien();if(c)for(let i=0;i<14;i++)this.chispa(c.x,c.y,C.a,1.2);this.reg={n:nombreVista(this.s,k),k,ci,t:4};if(S.abi.ma[id]===15)aviso(T('marTodo')+' · +15 '+T('luces'))}
+  monta(k,a){super.monta(k,a);this.cosas=this.cosas.filter(c=>c.k!=='carro')}
+  baja3(){super.baja3();if(!this.carro3)this.gente3=this.nado}
+  accion0(){return this.carro3&&!this.fin?{t:T('nadar'),f:()=>this.baja3()}:null}
+  sube(){this.vete('iris',()=>{guardar();emerge()})}
+  salidas(){return[[T('emerger'),()=>this.sube()]]}
+  /* El aire: dentro del sumergible dura; nadando se va rápido. Las burbujas y la salida lo devuelven. Quedarse sin aire no quita nada: sales, y lo que llevabas te espera abajo */
+  paso(D){super.paso(D);if(this.fin||this.tr||this.pausa)return;const j=this.j,al=this.cosas.some(c=>(c.k==='burb'||c.k==='sube')&&hyp(c.x-j.x,c.y-j.y)<1.7),o0=this.ox;this.ox=al?min(100,this.ox+34*D):A.escudo?this.ox:this.ox-(this.carro3?.62:2.1)*D;if(al&&o0<96&&this.t*5%1<D*5)Son.nota(azar.n(500,900),.12,{v:.04,baja:1300});
+    if(o0>=25&&this.ox<25){aviso(T('pocoAire'));Son.nota(220,.5,{v:.14,baja:150})}if(this.ox<=0){this.ox=0;pierde('mar',S.abi.bod,{x:j.x,y:j.y,z:0});S.abi.bod={mi:0,ci:0,re:0};guardar();this.vete('iris',()=>{emerge();aviso(T('sinAire'))})}
+    /* La corriente: un anillo que empuja y ahorra camino */
+    let b=0,d=99;this.pista.forEach((p,i)=>{const l=hyp(p.x-j.x,p.y-j.y);if(l<d){d=l;b=i}});if(d<2.1&&!al){const p=this.pista[b],q=this.pista[(b+1)%NP],l=hyp(q.x-p.x,q.y-p.y)||1;this.mueve(j,(q.x-p.x)/l*2.3*D,(q.y-p.y)/l*2.3*D,.3)}}
+  rastro(){const j=this.j,l=this.cosas.filter(c=>this.ox<45?c.k==='burb'||c.k==='sube':c.f&&(c.vi&&!this.vio(c.vi)||c.ri));let b=null,d=99;for(const c of l){const q=hyp(c.x-j.x,c.y-j.y);if(q<d){d=q;b=c}}return b}
+  nada(o,raiz){if(this.fp)return;const j=this.j,v=hyp(j.x-(this._nx??j.x),j.y-(this._ny??j.y))>.004?1:0;this._nx=j.x;this._ny=j.y;this._ni=mez(this._ni||0,v,.08);const an=Cuerpos.an(j,j.x,j.y,this.t,1.5,5.4);o.push(...Cuerpos.heroe(por(raiz(j.x,j.y,1.4,.42+(A.calma?0:sin(this.t*1.7)*.07),PI/2-j.a),mate(0,0,0,0,-this._ni*.95,0)),j,this.t,this.re,{an,a:j.a,ar:this.pw[j.w],g:1.5,des:true},240/255,j.inv>0&&this.t*20%2<1?.4:0))}
+  veh3(o){super.veh3(o);const t=this.t,m=this.carro3;if(m)o.luces.unshift({x:m.x+cos(m.a)*1.9,y:.8,z:m.y+sin(m.a)*1.9,r:5.5,c:[3.4,3.6,3.2]});for(const c of this.cosas){if(o.lej(c.x,c.y))continue;if(c.k==='burb')for(let k=0;k<9;k++){const q=(t*.4+k/9)%1;o.haz(c.x+sin(k*2.4+t)*.2*(1+q),.15+q*2.3,c.y+cos(k*2.1+t)*.2*(1+q),.035+.05*(k%3)/2,o.caz,2.2*(1-q))}if(c.k==='sube')for(let k=0;k<26;k++){const a=k*2.4,q=(t*.22+k/26)%1;o.haz(c.x+cos(a)*.75,q*3.4,c.y+sin(a)*.75,.05,o.caz,2*(1-q),0,.3,0)}}
+    this.pista.forEach((p,i)=>{if(o.lej(p.x,p.y))return;const q=this.pista[(i+1)%NP],l=hyp(q.x-p.x,q.y-p.y)||1,X=(q.x-p.x)/l,Y=(q.y-p.y)/l;for(let k=0;k<4;k++){const f=(t*.9+k/4+i*.37)%1,e=sin(i*3.1+k*2.3)*1.7;o.haz(p.x+X*f*l-Y*e,.35+.3*(k%3),p.y+Y*f*l+X*e,.03,o.caz,1.5*sin(f*PI),X*.55,0,Y*.55)}})}
+  hud(x,w,h2){const t=this.t,E=ERAS[this.era].c,g=x.createLinearGradient(0,0,0,h2),q=A.calma?0:t;x.save();g.addColorStop(0,'rgba(205,240,245,.2)');g.addColorStop(.45,'rgba(120,190,205,.05)');g.addColorStop(1,E[0]+'8c');x.fillStyle=g;x.fillRect(0,0,w,h2);x.globalCompositeOperation='lighter';for(let i=0;i<5;i++){const X=w*(.08+i*.21)+sin(q*.23+i*1.9)*w*.07,A1=w*(.05+.03*(i%3));x.globalAlpha=.05+.035*sin(q*.5+i*2.2);const r=x.createLinearGradient(0,0,0,h2*.8);r.addColorStop(0,'#dff7f5');r.addColorStop(1,'rgba(223,247,245,0)');x.fillStyle=r;x.beginPath();x.moveTo(X,0);x.lineTo(X+A1,0);x.lineTo(X+A1*2.6-w*.16,h2*.8);x.lineTo(X-w*.2,h2*.8);x.fill()}x.restore();
+    super.hud(x,w,h2);if(this.fin)return;const ba=this.ox<25;barraHud(x,w-104,160,90,7,this.ox/100,ba&&t*3%1<.5?'#fff':ba?C.r:'#bfe9f2');x.font='700 13px '+LET;x.textAlign='right';textoHud(x,T('oxigeno')+' '+Math.ceil(this.ox)+' %',w-14,153,ba?C.r:'#dff7f5')}
+}
+/* De vuelta arriba, junto a la orilla */
+function emerge(){const j=pisa('mundo'),o=j.cosas.find(c=>c.k==='orilla');if(o)for(let a=0;a<12;a++){const x=o.x+cos(PI/2+a*TAU/12)*2.3,y=o.y+sin(PI/2+a*TAU/12)*2.3;if(!j.choca(x,y,.35)){j.j.x=x;j.j.y=y;break}}return j}
+{const antes=Cuerpos.cosa;Cuerpos.cosa=function(R,k,t,K,id,ex={}){if(!/^(orilla|coral|burb|sube)$/.test(k))return antes.call(Cuerpos,R,k,t,K,id,ex);if(k==='sube')return[];const L=[],P=(z,f,M=UNO,i=0)=>L.push({m:Cuerpos.pieza(K,k,z,f),M:por(R,M),id:id+i*2/255,fl:0,et:2,...ex}),co=lineal(C.o),pie=[.55,.54,.5],q=A.calma?0:t;
+  if(k==='orilla'){P('c',F=>{const r=Azar(21);for(let i=0;i<15;i++){const a=i*TAU/15,l=1.02+r.n(-.05,.07);F.masa([cos(a)*l,.03,sin(a)*l],[r.n(.13,.22),r.n(.07,.16),r.n(.12,.2)],.7,.8,pie.map(v=>v*r.n(.7,1.1)),[1,0,0,0],giraY(a),10,7)}});P('a',F=>F.torno([0,.03,0],[0,.05,0],[[1.04,0],[1.04,1],[.001,1]],[.06,.26,.34],[2,.75,.06,0],36));P('o',F=>{for(const r of[.3,.62])F.torno([0,0,0],[0,.004,0],[[r,0],[r+.025,.5],[r,1],[r-.012,.5],[r,0]],[.6,.9,.95],mLu(.8),34)},mate(0,.054,0,0,0,0,.75+.25*((q*.3)%1)),1)}
+  else if(k==='burb')P('c',F=>{const r=Azar(5);for(let i=0;i<7;i++){const a=i*TAU/7;F.punta(cos(a)*.2,0,sin(a)*.2,.13,r.n(.15,.4),7,pie.map(v=>v*.8),[1,0,0,0],-cos(a)*.08,-sin(a)*.08)}F.masa([0,.08,0],[.12,.03,.12],1,1,[.7,.95,1],mLu(1),null,12,6)});
+  else P('c',(F,c)=>{const r=Azar(33),a1=c.ac,a2=mezLin(c.ac,co,.5),a3=mezLin(c.ac,[.9,.5,.8],.5),ra=(x,y,z,dx,dz,l,n,col)=>{const X=x+dx*l,Y=y+l*.8,Z=z+dz*l;F.tubo([x,y,z],[X,Y,Z],.03*(n+1)/3,.02*(n+1)/3,col,[7.2,0,.08,.4],7);if(n)for(const s of[-1,1])ra(X,Y,Z,dx*.5+s*r.n(.3,.6),dz*.5+r.n(-.5,.5),l*.72,n-1,col);else F.masa([X,Y,Z],[.022,.022,.022],1,1,[.95,.9,.8],mLu(.7),null,6,5)};F.masa([0,.03,0],[.3,.08,.26],.8,.9,pie.map(v=>v*.7),[1,0,0,0],null,12,7);ra(-.08,.06,0,-.2,.1,.24,3,a1);ra(.13,.06,.06,.25,.1,.18,2,a3);F.masa([.12,.12,-.12],[.12,.1,.12],1,1,a2,[7.4,0,.12,.5],null,14,10);for(let i=0;i<6;i++){const a=i*1.05,l=r.n(.4,.75);F.tela((u,v)=>[-.16+cos(a)*.12+u*.035*(1-v)+.06*sin(v*4+i)*v,.05+v*l,sin(a)*.14+.05*cos(v*3+i)*v],2,8,mezLin(lineal('#4f9f5f'),c.ac,.25),[5,0,0,1])}},mate(0,0,0,0,sin(q*.9)*.03,sin(q*.7)*.03));
+  return L}}

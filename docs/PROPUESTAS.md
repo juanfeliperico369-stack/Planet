@@ -14,6 +14,9 @@
 ## Ideas para después, por valor
 | Idea | Qué aporta | Esfuerzo |
 |---|---|---|
+| **Supervivencia según el clima**: frío, calor y aire en cada mundo | Está en el documento original | Medio |
+| **Otra galaxia**, con mundos cyberpunk y steampunk | Está en el documento original | Grande |
+| **Huerta a mano** | Está en las referencias | Medio |
 | **Expansión 1: «La fila»**. Los mundos que Erebos desplazó antes | Diez eras hacia atrás en el tiempo y un cuarto final | Grande |
 | **Expansión 2: «Los que mueven»**. Se juega del lado de los Primeros | Mover planetas como rompecabezas de órbitas | Grande |
 | Compañía también en el espacio abierto: dos naves en el mismo sistema por wifi | Usa la red de Las Anclas | Grande |

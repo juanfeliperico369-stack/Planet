@@ -32,6 +32,8 @@ JavaScript plano que `tools/construir.mjs` une en un solo HTML, en el orden de `
 | Sprites de píxel sacados de la ilustración | `juego/src/sprites.js` |
 | Personajes: medidas, trajes, pelo y armas | `juego/src/figuras.js` |
 | Personajes: marcha, gestos, ánimo y caras (`Cuerpos.emo(u,'feliz',2)`) | `juego/src/vida.js` |
+| Vehículos, carreras y obras: reglas (Node) y mundo. El vehículo montado es `this.carro3` (`this.mon` son las monedas de La Grieta) | `juego/src/carreras.js`, `juego/src/vehiculos.js` |
+| Mares: `pisa('mar')`, clase `Mar`, paletas con clave de texto para no alargar `ERAS` | `juego/src/mares.js` |
 | Mundo vivo: viento, animales, clima, sonido del lugar, frases (`this.dice(u,k)`), mantas y convoy | `juego/src/vivo.js`. No puede cambiar las reglas: `humo` lo revisa |
 | Reglas de Las Anclas y La Grieta (niveles, equipo, premios) | `juego/src/progreso.js` |
 | Salas, oleadas y botín de los dos modos | `juego/src/salas.js` |

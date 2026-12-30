@@ -21,6 +21,8 @@ No hay menú de modos (pedido del autor, 30‑dic). Cada manera de jugar es un l
 | Manera | Vista | Qué se hace |
 |---|---|---|
 | **Espacio abierto** | Tercera persona, cabina, cenital y primera persona | Volar entre 24 sistemas, aterrizar, caminar tu nave, atracar y comerciar, sin misión ni reloj |
+| Carreras y vehículos | Cenital y primera persona | Correr 48 pistas, recoger vetas, abrir roca y dejar obras |
+| Los mares | Cenital y primera persona | Bucear en siete clases de mar, sin enemigos, cuidando el aire |
 | Incursión | Cenital o primera persona, se cambia cuando quieras | Apagar máquinas, juntar fragmentos, rescatar gente, resistir, vencer guardianes |
 | Vuelo | Tercera persona | Cazar, escoltar, cruzar aros, naves nodriza |
 | Planeta | Panorámica | Construir y mantener el equilibrio |
